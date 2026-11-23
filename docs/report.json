@@ -1,5 +1,5 @@
 {
-  "sources_total": 98,
+  "sources_total": 99,
   "sources_working": 91,
   "packages": 549,
   "failed": [
@@ -10,6 +10,10 @@
     {
       "url": "https://dude-stash.github.io/ultimate-stash-plugins/main/index.yml",
       "error": "404 Client Error: Not Found for url: https://dude-stash.github.io/ultimate-stash-plugins/main/index.yml"
+    },
+    {
+      "url": "https://imerilaner.github.io/stashapp-plugins/main/index.yml",
+      "error": "404 Client Error: Not Found for url: https://imerilaner.github.io/stashapp-plugins/main/index.yml"
     },
     {
       "url": "https://raw.githubusercontent.com/Servbot91/Ascension/main/plugins/manifest.yml",
