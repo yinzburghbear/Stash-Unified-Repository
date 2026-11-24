@@ -4210,10 +4210,10 @@
   metadata:
     description: A TikTok-like vertical scroller interface for Stash. Forked from
       Stash Reels.
-  version: 2.37.0
-  date: 2026-11-11 00:43:35
-  path: https://github.com/secondfolder/stash-tv/releases/download/v2.37.0/stash-tv-2.37.0.zip
-  sha256: e0bdec0f779d2abccb37c149727d3440fa7cdb41becf6de4be7a0e88cf31524d
+  version: 2.38.0
+  date: 2026-11-24 08:43:57
+  path: https://github.com/secondfolder/stash-tv/releases/download/v2.38.0/stash-tv-2.38.0.zip
+  sha256: da3c327db85b37377f472a532186b21e902ade0e70874468bea9563a96b85059
 - id: stashUIPluginExample
   name: Stash UI Plugin Example
   metadata:
