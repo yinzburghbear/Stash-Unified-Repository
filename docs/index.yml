@@ -94,7 +94,7 @@
   version: 0.4.1
   date: '2026-11-25 12:44:53'
   path: https://allisless0.gitlab.io/stash-plugins/main/ArchiveToolkit.zip
-  sha256: 70beb89c9974bc0e0b21a66391fc8292fc02e294a93ae0f2b219072733d4bb48
+  sha256: 465539469fe89010635ae7e96f2b54853d8af17a273c6a6d2e7e54bbf02719c6
   metadata:
     description: 'Which organized scenes are in their final archive format, and moves
       them there: a smarter Librarian. A scan (a Stash task that only reads, a page
@@ -425,7 +425,7 @@
   version: 1.6.3
   date: '2026-11-25 12:44:53'
   path: https://allisless0.gitlab.io/stash-plugins/main/Collections.zip
-  sha256: 63e1f9bf545af62ef2c75fe9f5952736db2741614b54e1b1f413cf467ef8e8ae
+  sha256: c28caf08efb3b23639ca190e60ce45d196489035e332494a80fbffdf4b62483d
   metadata:
     description: 'Give a studio its own tab in the top bar, sorted by O count, and
       keep it out of the main Scenes list. Optional round scores for Cock Hero videos:
@@ -634,7 +634,7 @@
   version: 0.16.2
   date: '2026-11-25 12:44:53'
   path: https://allisless0.gitlab.io/stash-plugins/main/DownloadsToolkit.zip
-  sha256: 0616a54087a9d0816866290606a7444576535ac2b57bcaaf60b73f3fd40ba26d
+  sha256: 459c5641bfeb1293954624b68b05004e10ee6f6cc1970ace1671af989cae3b46
   metadata:
     description: 'Gets a scene a performer''s Catalog lists as missing, through Whisparr
       v3 and qBittorrent (and Prowlarr''s wider search, optional), and brings it into
@@ -905,7 +905,7 @@
   version: 1.14.0
   date: '2026-11-25 12:44:53'
   path: https://allisless0.gitlab.io/stash-plugins/main/Flexoki.zip
-  sha256: 8cf46be19af63cd007c26868d0be13a82e791144e66c4f43bd359c2b77fbe4b5
+  sha256: 0c89a4510780713d55ef87017fe338dccd702d1ce117f4b503789520ce8f4525
   metadata:
     description: 'A warm ink-and-paper theme for Stash, built on Steph Ango''s Flexoki
       palette: every colour in Stash''s interface remapped, with depth (raised cards
@@ -985,7 +985,7 @@
   version: 0.9.1
   date: '2026-11-25 12:44:53'
   path: https://allisless0.gitlab.io/stash-plugins/main/GalleriesToolkit.zip
-  sha256: 2f105f3c82bb1c9db9a8bf4fdfbba3d96d8fd5a8ea583ea84c638f2118a3bad2
+  sha256: ba91d5052a28beb132a6241790d2ec5aaf52047ab91f0538b22c07a0e3d8a1b1
   metadata:
     description: Fills in image galleries downloaded as folders. A background scan
       reads each folder (site, post, title, the performers and studios you have, the
@@ -1432,7 +1432,7 @@
   version: 2.16.1
   date: '2026-11-25 12:44:53'
   path: https://allisless0.gitlab.io/stash-plugins/main/Insights.zip
-  sha256: 0135b45f2b6daabad70625659045d7789678f77e42107c77f200fc87417314f2
+  sha256: 6545ccb80859b68bcc32af7046447f0e310a62826d2eb98139a3243e86914c1a
   metadata:
     description: 'A stats dashboard on Stash''s Stats page, in six tabs: You (O''s,
       streaks, a year calendar, watch time, what works for you by performer and scene
@@ -1462,10 +1462,10 @@
   sha256: 8adcd9cac46cf9a8b8e7a525e0e1f4db4b56e407683d5693f50109a32bee6c66
 - id: IntifaceSync
   name: Intiface Sync
-  version: 1.77-vibe
-  date: '2026-11-26 16:43:45'
+  version: 1.78-vibe
+  date: '2026-11-27 17:29:26'
   path: https://allisless0.gitlab.io/stash-plugins/main/IntifaceSync.zip
-  sha256: 7bec8319bd781e7bb8020fbf1288c6934163f2266293e2bd62ebf07928b33a85
+  sha256: 06ea5d2ead116432681cf0c66350b0399066e2914ae898978d87070cb74d677f
   metadata:
     description: Syncs Funscripts with Buttplug.io / Intiface Central / TheHandy devices.
       Vibe fork adds support for vibrating (scalar) toys such as Lovense.
@@ -1566,7 +1566,7 @@
   version: 2.27.4
   date: '2026-11-26 16:43:45'
   path: https://allisless0.gitlab.io/stash-plugins/main/Lockdown.zip
-  sha256: 47c9d556980b642a0413f0b70a389d699ca68c414b358e319ef11bd142e53bbc
+  sha256: 98fa2ca106831ee8518f996b4c357c63b8c4a95f64cbdfea80a3b8de8980a879
   metadata:
     description: 'Lock Stash to a performer (or 2 to 4 together), a studio, or one
       or more tags (on the scenes or on their performers) until you get out (cards
@@ -1764,7 +1764,7 @@
   version: 1.9.1
   date: '2026-11-25 12:44:53'
   path: https://allisless0.gitlab.io/stash-plugins/main/Movies.zip
-  sha256: 83181065bf66990e2b531956204b2d180e6b2e4fdded419caafc9dcc3fa8da55
+  sha256: e56668c7d65aa7c488b7e1140364ab76f9ba9758af4aafc10039bcd981e936bb
   metadata:
     description: 'Turns your scenes into movies. Scans for the movie each scene belongs
       to, then makes the ready ones in one go: covers, details, numbered scenes. Fills
@@ -2223,7 +2223,7 @@
   version: 0.32.2
   date: '2026-11-25 12:44:53'
   path: https://allisless0.gitlab.io/stash-plugins/main/PerformersToolkit.zip
-  sha256: 979cfded90d3b914d1b3d60164fb11b71cc0bedcbfbcd09826f99d23b7a39437
+  sha256: d8d0a09c9a973f31cdcf61b4b0380c2807aa98cd0b175a9baf6924a444cc1a4c
   metadata:
     description: 'Your performers, complete. On each performer''s page: watch time,
       their rank among your performers and when you last watched them under the name,
@@ -2374,7 +2374,7 @@
   version: 1.22.4
   date: '2026-11-25 12:44:53'
   path: https://allisless0.gitlab.io/stash-plugins/main/QuickTools.zip
-  sha256: 9ece2d1d2e6e47bf351bea28eca386662e70efd2badadb51ffd2a4ad0cfa9e79
+  sha256: d8724d21304bd4f8f73c2a67ddbee469d782b6f62c359e8beab4e334044852ad
   metadata:
     description: Keyboard and mouse shortcuts for the scene player and performer pages.
       R rates, M adds a marker (Shift+M a range, Z or U undoes), D marks the scene
@@ -2477,7 +2477,7 @@
   version: 0.3.4
   date: '2026-11-25 12:44:53'
   path: https://allisless0.gitlab.io/stash-plugins/main/RatingsToolkit.zip
-  sha256: 45539b60be49ee824de3a63ec28a4b5e56723f67fb65b514b69114d8ec24fa9d
+  sha256: 01efe457679c5114510776adb11a878cb34c4e243bd1916d9b3ddc3329127b68
   metadata:
     description: 'Rate performers on a few criteria of your own (Face, Body, Passion,
       Charisma, Consistency, Range by default; groups, weights and what each level
@@ -2834,7 +2834,7 @@
   version: 0.27.1
   date: '2026-11-25 12:44:53'
   path: https://allisless0.gitlab.io/stash-plugins/main/SceneToolkit.zip
-  sha256: 9528dbf35517f361aa08dfc25347813b343ccca577a5a47dbfee523138c132c5
+  sha256: a86933eaac2ebb80470952663a7464cc509b5c2e1cb814c5c9a607d98264ca59
   metadata:
     description: 'Finds details for scenes without a match: by fingerprint first,
       then by what the file name says. Scan in the background, then review: the ready
@@ -3359,7 +3359,7 @@
   version: 0.10.1
   date: '2026-11-25 12:44:53'
   path: https://allisless0.gitlab.io/stash-plugins/main/Slideshow.zip
-  sha256: dccc33260d692ae482410a367a9e6c8897956961e9be773e888cc7cfa1aacde2
+  sha256: cc7ce1dde775b52d211d38fd17362831533b9ee872e79ad3bdeb08e0339ad6ce
   metadata:
     description: 'Plays pictures full screen, one at a time, on a timer (3, 5, 8 or
       12 seconds, or by hand) with a quick dissolve between them: a Play pictures
@@ -4517,7 +4517,7 @@
   version: 0.10.2
   date: '2026-11-25 12:44:53'
   path: https://allisless0.gitlab.io/stash-plugins/main/StudiosToolkit.zip
-  sha256: 43634bba94e3b61091c0db361a8c63cf9c4eaebffa4a202d7b97bef2f9c2eeca
+  sha256: 390e11127b639ad65de06358ddc1fc839f45ebf12c876761f6833c8a1fcb57b8
   metadata:
     description: 'Your studios, complete. On each studio''s page: its scenes, watch
       time, O''s and its rank among your studios under the name, and a Catalog tab
@@ -4532,7 +4532,7 @@
   version: 1.1.26
   date: '2026-11-25 12:44:53'
   path: https://allisless0.gitlab.io/stash-plugins/main/SuiteData.zip
-  sha256: 4757ffe892dcf63363c90c120323ae228cf8d1f11af7f0d7fbadd7d3617637d7
+  sha256: 5aa2d75a02ccfde0e6e5d2d51b2a06d6a66da3c47c96c4b0d3c8a6f9277ff4b2
   metadata:
     description: 'One safe place for what the suite''s plugins remember: Todo''s tasks,
       Lockdown''s history, watch time, toolkit histories and undo logs, hidden lists,
@@ -4765,7 +4765,7 @@
   version: 1.9.1
   date: '2026-11-25 12:44:53'
   path: https://allisless0.gitlab.io/stash-plugins/main/TagAtlas.zip
-  sha256: 2f8d24cd663a327f06d4a6d6758d58a667087a264efb74023a427cfb283ec1fa
+  sha256: c0c83cc126f3b149ce4dff9174463a1ea04f10b8950192c8b6e864f7e5e6f339
   metadata:
     description: 'Makes a messy tag list usable again. A background scan asks StashDB
       what each tag means; then you fill in the sure ones in one go (description,
@@ -4784,7 +4784,7 @@
   version: 0.7.1
   date: '2026-11-25 12:44:53'
   path: https://allisless0.gitlab.io/stash-plugins/main/TasksToolkit.zip
-  sha256: f3d79d4aa0631c02d308c642ff3cdd012bfeeff7b5cf998f06568355c34d1494
+  sha256: eaad8ffed1eb217f444a9b45ba0b1325a4262602d1713ed0179f9ff5b1be8995
   metadata:
     description: 'Keeps Stash maintained for you. Turn on Autopilot (the Auto switch
       beside the Tasks button) and Stash scans new files, makes covers and phashes,
@@ -5014,7 +5014,7 @@
   version: 1.9.1
   date: '2026-11-25 12:44:53'
   path: https://allisless0.gitlab.io/stash-plugins/main/Todo.zip
-  sha256: 0048798f19ab0377b53b7053eb59cacdb2265332c8c1fad5c4f94815c5777e53
+  sha256: 292fda37115d6c3d62444e1b07638c1e2b9dd4b2fd69491682355bbcb9eefcdd
   metadata:
     description: A simple task list behind a Todo button in the top bar. Tasks link
       to the scene, performer, studio, tag, gallery or group (movie) page you wrote
