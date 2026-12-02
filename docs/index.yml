@@ -63,7 +63,7 @@
   version: 3.1.1-a23e4c8
   date: 2026-08-26 09:53:55
   path: https://ordureconnoisseur.github.io/plugins/main/advancedRating.zip
-  sha256: f1ba742594ad11be1e88cafca34452dda6ca14c17cbd157ec47c2b78d6b52fc2
+  sha256: 449803a10ecc6ff5af80533d4b3dfee9192b0d26efc27448465fb76de0abb4bb
 - id: stashAppAdvancedRating
   name: Advanced Rating System
   metadata:
@@ -244,7 +244,7 @@
   version: 0.14.2-c87177c
   date: 2026-09-06 21:28:26
   path: https://ordureconnoisseur.github.io/plugins/main/binge.zip
-  sha256: b1af2ca42a8258c7a3c95388ab48a0e66cede18b599c9b550a2549e106ad493b
+  sha256: 9aeb97c1cb840da0600ea6bbc76c8306daf63ea409d5afc947f9549974ee98f0
 - id: bracketTags
   name: Bracket Tags
   metadata:
@@ -261,7 +261,7 @@
   version: 1.1.3-4b6a95a
   date: 2026-07-13 21:54:01
   path: https://yinzburghbear.github.io/solid-guacamole/main/BulkGEVIPerformerScrape.zip
-  sha256: a7fef307327c907bcb199de8b0fbb179ff4f4c13253a69c26234529ab222a0f1
+  sha256: f5e23e1c7d54908dbfed3d96d14f3e909d71dde9085bef87723869363d607932
 - id: BulkImageScrape
   name: Bulk Image Scrape
   metadata:
@@ -522,7 +522,7 @@
   version: 1.0.3-037ccab
   date: 2026-08-05 22:47:25
   path: https://yinzburghbear.github.io/solid-guacamole/main/dark-mode-theme.zip
-  sha256: 5147021b512f8a016434530ff6d619fbadb7762d153196c2425a08bcec7bcd3a
+  sha256: e076eea53ca12eb61daab038842a058222034c965d622def2f94fe241d1c6c59
 - id: opie_decadeTagger
   name: Decade Tagger
   metadata:
@@ -1194,7 +1194,7 @@
   version: 1.0.0-beta3-1823dbe
   date: 2026-07-29 12:44:32
   path: https://yinzburghbear.github.io/solid-guacamole/main/graphite.zip
-  sha256: 3c9d5ca0c4ec14881199883597adab7bb0f92e2153c7725877c48a100e8f99c1
+  sha256: fc445026e8136bd730370175f04fa02948d530470d66a60e6763270c5ca2521e
 - id: group-cover-darwin-amd64
   name: Group Cover (darwin-amd64)
   version: 0.3.0
@@ -1891,7 +1891,7 @@
   version: 1.1.0-97f546e
   date: 2026-07-15 17:28:07
   path: https://yinzburghbear.github.io/solid-guacamole/main/normalizePerformerFields.zip
-  sha256: ebb8e3880f219b4448824f9dffaaa098e8d81e2c2ab9fd2c820d6b72a558e37c
+  sha256: 6d292d0f197e8267df27156bd514ee20a75b1a6002d8423b49f2baf1a9d2a736
 - id: noto-color-emoji
   name: noto-color-emoji
   metadata:
@@ -2049,7 +2049,7 @@
   version: 0.1.0-32c324a
   date: 2026-08-06 20:58:21
   path: https://yinzburghbear.github.io/solid-guacamole/main/opie_performerCircumcisedBadge.zip
-  sha256: e7f64f9e53c87c7e62d72d9b7d25ca0270f1324d8c28789e556bec59a0eea10c
+  sha256: 172bd16a9ac2fc4f3915540576442c0025c9e36a4dc176bcf881b4fdf0f0015d
 - id: PerformerDetailsExtended
   name: Performer Details Extended
   metadata:
@@ -2515,16 +2515,16 @@
   version: 0.5.2-4714d1d
   date: 2026-08-24 13:52:52
   path: https://ordureconnoisseur.github.io/plugins/main/refract-cards.zip
-  sha256: 863ad4374c3bfffeb16c0f337a62b3b402c31b7b098b8991ea259cf077fe6767
+  sha256: 4d06564a1647392e8465ef1001ae4b4904eb2c441791c99b914e01f7d556a01d
 - id: refract
   name: Refract Theme
   metadata:
     description: Liquid-glass theme for Stash. Frosted glass panels, floating navbar,
       dark base, configurable accent.
-  version: 1.25.2-2b05288
-  date: 2026-11-30 20:56:59
+  version: 1.25.3-00b4a00
+  date: 2026-12-01 20:47:34
   path: https://ordureconnoisseur.github.io/plugins/main/refract.zip
-  sha256: 06df4d183092e4325b5defd60ff65aa5215b1e6092af493a7110459f1e03347f
+  sha256: 32c73e6516c316ae1ff76d2b34cc1d95c1a3ccc46bbef408c4d788b98dca6d01
 - id: untagRedundantTags
   name: Remove redundant parent tags from tagged objects
   metadata:
@@ -2635,7 +2635,7 @@
   version: 1.1.0-9ee5e0c
   date: 2026-08-27 14:03:19
   path: https://yinzburghbear.github.io/solid-guacamole/main/scanImageScrape.zip
-  sha256: 4dff1092072b1bf811e73f2e307fa24ff662778e9b526ca951b6dd3968312ee3
+  sha256: fa400b9437fc1fd4368aa86002e072bb52b4974ace1c91b79eac41848261b6a4
 - id: sceneCodeSearch
   name: Scene Code Search
   version: 1.0.0
@@ -3816,7 +3816,7 @@
   version: 3.14.9-d59a2c1
   date: 2026-11-21 18:30:36
   path: https://ordureconnoisseur.github.io/plugins/main/multiView.zip
-  sha256: 6d01567e7bb038784bdd7893ead2f5f527c01448e419f225b66dd849b0e354bd
+  sha256: 5169dc6ee61a16c206483cd90a5cc13e4c877d932ed497676f02e83a511f329d
 - id: stashNewPerformerFilterButton
   name: Stash New Performer Filter Button
   metadata:
@@ -4211,10 +4211,10 @@
   metadata:
     description: A TikTok-like vertical scroller interface for Stash. Forked from
       Stash Reels.
-  version: 3.2.0
-  date: 2026-11-30 13:39:40
-  path: https://github.com/secondfolder/stash-tv/releases/download/v3.2.0/stash-tv-3.2.0.zip
-  sha256: 3d2a23497fba63a2691df30cc53941f5d9d5cfecc28c1179849cff870350876d
+  version: 3.3.0
+  date: 2026-12-01 07:06:23
+  path: https://github.com/secondfolder/stash-tv/releases/download/v3.3.0/stash-tv-3.3.0.zip
+  sha256: dff2480e054583096a47da3d2fe0ffc66e105881aba245010db948dbfda00f75
 - id: stashUIPluginExample
   name: Stash UI Plugin Example
   metadata:
