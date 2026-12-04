@@ -1,6 +1,6 @@
 {
   "sources_total": 99,
-  "sources_working": 91,
+  "sources_working": 90,
   "packages": 549,
   "failed": [
     {
@@ -30,6 +30,10 @@
     {
       "url": "https://raw.githubusercontent.com/evolite/stashgifs/master/index.yml",
       "error": "404 Client Error: Not Found for url: https://raw.githubusercontent.com/evolite/stashgifs/master/index.yml"
+    },
+    {
+      "url": "https://surging9143.codeberg.page/index.yml",
+      "error": "404 Client Error: Not Found for url: https://surging9143.codeberg.page/index.yml"
     },
     {
       "url": "https://thismanyboyfriends2.github.io/stash-plugins/main/index.yml",
