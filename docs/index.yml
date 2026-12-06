@@ -354,7 +354,7 @@
   version: 0.1.0-281588e
   date: 2026-03-07 02:53:03
   path: https://kokkeng1.github.io/stash_plugin_custom/ClaudeViewer.zip
-  sha256: 7776511bffcab0721eff2e6ddf7943490556d160759966ed516a764886926722
+  sha256: 778eb62e3510f75c1c4548f95f80d3ee47c9596249f2ce7dd8a237eb30672b3b
 - id: clean_details
   name: Clean Scene Details
   metadata:
@@ -848,7 +848,7 @@
   version: 1.0-cf5c129
   date: 2026-03-07 07:31:35
   path: https://kokkeng1.github.io/stash_plugin_custom/FilenameAutoTagger.zip
-  sha256: 45bf5cbce4421704d308f70d508b4839185a517eb1643ba58c748973dd5d8ae7
+  sha256: 4a1b5b9ec08789273307d9da82a2374adacdacf73bbc4c4e24a9ab2e19694155
 - id: findFileErrors
   name: Find File Errors
   metadata:
@@ -1609,10 +1609,10 @@
   name: Manga Utilities
   metadata:
     description: Manga viewing UX improvements
-  version: 1.1.0-4ca7a04
-  date: 2026-12-05 11:09:46
+  version: 1.1.0-5f6e58e
+  date: 2026-12-05 18:55:12
   path: https://kokkeng1.github.io/stash_plugin_custom/kokkengMangaViewer.zip
-  sha256: 406ef4c4d49b67b601348ce712d09371cc8596dd66383ec5495581931377153f
+  sha256: e546f201f4c4cd7937685bae8fb94b67b8c0d9f3b762d7539a3693d32c7cc191
 - id: markerDeleteButton
   name: Marker Delete Button
   metadata:
@@ -1777,10 +1777,10 @@
     description: VR headset device pairing and authenticated stream proxy for Stash.
       Pairs headsets via a short-lived numeric code, issues UUID device tokens, and
       proxies both GraphQL and video streams so your API key never leaves the server.
-  version: 0.7.0-0c0f093
-  date: 2026-12-05 10:02:06
+  version: 0.7.0-d7816de
+  date: 2026-12-06 11:47:50
   path: https://mrtoadx.github.io/MRStashRepository/main/MRStashDeviceAuth.zip
-  sha256: 778d1f0f5e2f1a177f576f70a025e797513aa45c710e365a94e5b30e7436ec89
+  sha256: 02a484e9ef1f523403c75ae6b8020d0907aac360fbf7bd61989737f712e52111
 - id: MRStashDupManager
   name: MRStashDupManager
   metadata:
@@ -1788,7 +1788,7 @@
   version: 1.1.0-3a949ff
   date: 2026-11-15 19:31:57
   path: https://mrtoadx.github.io/MRStashRepository/main/MRStashDupManager.zip
-  sha256: ce47b45ffe95580c199ac67e90026580f3c20662cb2c827fc0036e42379dc3d5
+  sha256: 718009c0b0a16c16bc4efb421b36266ed104249302bcf8687f9004ebac5de1f1
 - id: MRStashSanitize
   name: MRStashSanitize
   metadata:
@@ -1796,7 +1796,7 @@
   version: 1.0.0-110f053
   date: 2026-10-27 03:15:15
   path: https://mrtoadx.github.io/MRStashRepository/main/MRStashSanitize.zip
-  sha256: 2e4daa3ff2b8eff37457cb91478af9149be06c70d016b2d8adc1be7a511df52b
+  sha256: 825b51a3a0e8d9d370a9adde69f1da5459d436740df3aef2caa68db9f625bc2b
 - id: MRStashTranscode
   name: MRStashTranscode
   metadata:
@@ -1805,7 +1805,7 @@
   version: 1.3.0-110f053
   date: 2026-10-27 03:15:15
   path: https://mrtoadx.github.io/MRStashRepository/main/MRStashTranscode.zip
-  sha256: 6d8cf4b56d6d2c86541faf5b2058cdb75a3872f045a645fbe7de65bd9264e1f2
+  sha256: 4b66130a16cfc93627bc009c4bac5c9bc96134acf54da7a39e901cf6ec1c51cd
 - id: MRStashVRTagger
   name: MRStashVRTagger
   metadata:
@@ -1815,7 +1815,7 @@
   version: 1.0.0-44fbb46
   date: 2026-11-16 02:31:56
   path: https://mrtoadx.github.io/MRStashRepository/main/MRStashVRTagger.zip
-  sha256: 8b902749ac2b2977bb6be8e728e9c581a71b8dba32964371227c9d3e62f3e563
+  sha256: ebd639682c3a63cd24845b6c50819acd82d3514a291806068a435d31be8626de
 - id: MyStashTheme
   name: My Stash Theme
   metadata:
@@ -3028,7 +3028,7 @@
   version: 1.0.0-df455b4
   date: 2026-03-07 19:25:15
   path: https://kokkeng1.github.io/stash_plugin_custom/SimpleLightbox.zip
-  sha256: 3d9ae3861124d355c65e8eef11fa8dd3cf23f79b0279971b5b552b5cc8924189
+  sha256: 3c5a051b9c66b175b97e505189c90f12f90b980a96949ad1cdca835743a68906
 - id: ratingBanners
   name: Simple Rating Banners
   metadata:
@@ -3402,7 +3402,7 @@
   version: 1.1-da56467
   date: 2026-10-10 05:18:07
   path: https://kokkeng1.github.io/stash_plugin_custom/softDelete.zip
-  sha256: 1402798780d99fa006ccf457bb99e38afaea683872b8a85500a4591e460a0396
+  sha256: 28096ccb62f867a202cc674285e46629848301e0e744521fe5754014edb0e548
 - id: stashSortPerformerURLs
   name: Sort Performer URLs
   metadata:
@@ -4393,10 +4393,10 @@
   name: StashGifs
   metadata:
     description: Social Media style browsing experience
-  version: 7.29.0
-  date: '2026-12-04 07:53:07'
-  path: https://github.com/evolite/stashgifs/releases/download/v7.29.0/stashgifs.zip
-  sha256: 0d7104aabd803dc92b7109e65d0d6d29fbff4f3b26b08be3b56b86e3574842a2
+  version: 7.30.0
+  date: '2026-12-06 05:50:37'
+  path: https://github.com/evolite/stashgifs/releases/download/v7.30.0/stashgifs.zip
+  sha256: 016f1ff6f9aa16c54f6b7f5d157aa65671d48d43e9bc187758ea5b59446069b4
 - id: stashlist-sync
   name: stashlist-sync
   metadata:
@@ -4768,7 +4768,7 @@
   version: 0.1.0-81dc44c
   date: 2026-03-08 15:14:11
   path: https://kokkeng1.github.io/stash_plugin_custom/tagsPanel.zip
-  sha256: de7a1fea32b5d8d0eb633f44fddbf609322d485c181156d9f19e7f4190b2835d
+  sha256: 2c638b86472e77c41d2ee481eff90895b1b8d800f93a81bbf5deb7c02949ff3e
 - id: TagAtlas
   name: Tags Toolkit
   version: 1.9.2
