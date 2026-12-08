@@ -60,10 +60,10 @@
       weights, and descriptions in the plugin settings panel. Replaces the separate
       Advanced Scene Rating and Advanced Performer Rating plugins; existing settings
       are imported automatically on first run.
-  version: 3.1.1-a23e4c8
-  date: 2026-08-26 09:53:55
+  version: 3.3.0-0390334
+  date: 2026-12-08 20:56:47
   path: https://ordureconnoisseur.github.io/plugins/main/advancedRating.zip
-  sha256: 07672aac025de8278555d56ea208d50ce3b3932aa3063194a44e87dbd5c400fd
+  sha256: 246ca174c182785cb487a75dbd85a6762d10e5fc5f614cbaed71e0b15c056d8c
 - id: stashAppAdvancedRating
   name: Advanced Rating System
   metadata:
@@ -244,7 +244,7 @@
   version: 0.14.2-c87177c
   date: 2026-09-06 21:28:26
   path: https://ordureconnoisseur.github.io/plugins/main/binge.zip
-  sha256: 4f4bd2b22ccea844425d5d21248105cd8dc02cf492dea00b728ce0a56b2b209f
+  sha256: 221a36cef6bc9773303a31bb06a9df956cdf98aadd388ebec2eb847bcdcd5219
 - id: bracketTags
   name: Bracket Tags
   metadata:
@@ -354,7 +354,7 @@
   version: 0.1.0-281588e
   date: 2026-03-07 02:53:03
   path: https://kokkeng1.github.io/stash_plugin_custom/ClaudeViewer.zip
-  sha256: 383624fa930d957e383af8f65f42c17ce611b1b69fcd14b3dc360b5761d547f9
+  sha256: 200b3f9fe7673d638a3ea35b88071bd7a721974b5642eb075ae7c9cbac3980f9
 - id: clean_details
   name: Clean Scene Details
   metadata:
@@ -848,7 +848,7 @@
   version: 1.0-cf5c129
   date: 2026-03-07 07:31:35
   path: https://kokkeng1.github.io/stash_plugin_custom/FilenameAutoTagger.zip
-  sha256: 04b1e551f9a5d596bd60a6d6f0fb4a7bd34f5762adfe913e08a919c3240ddb17
+  sha256: e81130ae06ad5c3baaf5bcdaec2f7acbb3b5e1a18f33384b519718dad5c6aad6
 - id: findFileErrors
   name: Find File Errors
   metadata:
@@ -1619,10 +1619,10 @@
   name: Manga Utilities
   metadata:
     description: Manga viewing UX improvements
-  version: 1.1.0-a98bc1b
-  date: 2026-12-07 12:58:16
+  version: 1.1.0-01bc932
+  date: 2026-12-08 17:29:20
   path: https://kokkeng1.github.io/stash_plugin_custom/kokkengMangaViewer.zip
-  sha256: e39e91fedfa0d2cd440bc4389a3a10c61e1507cdd0d0697c5a172505c6528008
+  sha256: dc32f1b7cd6ddce267f7a7193c51154d44b461881b57d1fa19a6391ac95d43bd
 - id: markerDeleteButton
   name: Marker Delete Button
   metadata:
@@ -2527,16 +2527,16 @@
   version: 0.5.2-4714d1d
   date: 2026-08-24 13:52:52
   path: https://ordureconnoisseur.github.io/plugins/main/refract-cards.zip
-  sha256: 764a2d7f8a4c859a93c4846cea5e5800f91bae27ad4e0b3173e79892079d1a3e
+  sha256: 7a9e0f1c225de35622989a37e27e3c5a694300b27a75b6398ec5881bd8995d9c
 - id: refract
   name: Refract Theme
   metadata:
     description: Liquid-glass theme for Stash. Frosted glass panels, floating navbar,
       dark base, configurable accent.
-  version: 1.25.4-1df2fc1
-  date: 2026-12-03 20:12:44
+  version: 1.26.0-1d6b3f0
+  date: 2026-12-08 16:58:25
   path: https://ordureconnoisseur.github.io/plugins/main/refract.zip
-  sha256: e857a9882e64030e73da8f1396fe3546ef62998788ecea09de4e538baecc1f4e
+  sha256: 8363c59ba0b30a9eaf623c15df762323cb003bd5672d61ac3cc87137494711e7
 - id: untagRedundantTags
   name: Remove redundant parent tags from tagged objects
   metadata:
@@ -3038,7 +3038,7 @@
   version: 1.0.0-df455b4
   date: 2026-03-07 19:25:15
   path: https://kokkeng1.github.io/stash_plugin_custom/SimpleLightbox.zip
-  sha256: bc00cf0a6014838ef34e13d59e28d83ad616b56e84e6556e58a3a7c4a8f698ce
+  sha256: cbdaf489097b3cdbfff3ab1cdc9dc139413ebeb7a3b620e79acbc9d03b9c5f58
 - id: ratingBanners
   name: Simple Rating Banners
   metadata:
@@ -3412,7 +3412,7 @@
   version: 1.1-99d0b31
   date: 2026-12-07 06:03:02
   path: https://kokkeng1.github.io/stash_plugin_custom/softDelete.zip
-  sha256: fcd09be64a6b066a6bfc0da0f9bea4f4ec9daa41a07cf78aecb75914b6c4ce15
+  sha256: d2e7fba28737db6fdb2469711057d4663bdec7f3f57cb5da03a9f6a8bf044d04
 - id: stashSortPerformerURLs
   name: Sort Performer URLs
   metadata:
@@ -3829,12 +3829,12 @@
 - id: multiView
   name: Stash Multiview
   metadata:
-    description: Queue scenes and live search filters, watch up to 16 simultaneously.
-      Filter slots auto-cycle through matching scenes.
-  version: 3.14.9-d59a2c1
-  date: 2026-11-21 18:30:36
+    description: Put scenes and live search filters on a wall and watch up to 16 at
+      once. Moving tiles go on through the scenes a search matches.
+  version: 3.17.0-8a5c9e5
+  date: 2026-12-08 16:49:52
   path: https://ordureconnoisseur.github.io/plugins/main/multiView.zip
-  sha256: 8cce7f6a96b0de6d23b70147b2a1deb10b015c64ef250e4c89c91ae3a890b2b0
+  sha256: 57e4fccee8d908521abcf58d87f0496bfd5d7fc95774973de254bfd81536da0f
 - id: stashNewPerformerFilterButton
   name: Stash New Performer Filter Button
   metadata:
@@ -4778,7 +4778,7 @@
   version: 0.1.0-81dc44c
   date: 2026-03-08 15:14:11
   path: https://kokkeng1.github.io/stash_plugin_custom/tagsPanel.zip
-  sha256: 3d3584d0514e3baff2fc67e84650aaf84ef4a22f39d30bc758f2cf783ce28d41
+  sha256: 42380dbee84c94422f71b0fb3eb4317965751cf4a739abae199efdee8aff2f7e
 - id: TagAtlas
   name: Tags Toolkit
   version: 1.9.4
@@ -5267,7 +5267,7 @@
     description: ì§ê¸ ë³´ë ììÂ·ê°¤ë¬ë¦¬ ìª½Â·ì´ë¯¸ì§ë¥¼ ì´ PC ì ë©ì´ë íë¡ê·¸ë¨(127.0.0.1:8766)ì
       ìë¦¬ê³ , ë©ì´ëê° ìí¨ íë©´ ì´ëÂ·ì¬ì ì¡°ìì ë°ì í©ëë¤. ëêµ¬ ìë²(stash_mcp.py)ë
       ë©ì´ë íë¡ê·¸ë¨ì´ ëìëë¤. ë¡ì»¬ ì ì©
-  version: 0.2.0-739b78a
-  date: 2026-12-07 15:11:36
+  version: 0.2.0-3f3c039
+  date: 2026-12-08 15:38:07
   path: https://kokkeng1.github.io/stash_plugin_custom/StashMCP.zip
-  sha256: 162f5b7e5c6f4a400fb45a93339f346a2dcfe0cad38eee45e2259ba9bd221de9
+  sha256: 9b4f08daa9ee3fa414d6d767394e4642bb092f9bdb1acf2c171b905aded7eb38
