@@ -63,7 +63,7 @@
   version: 3.3.0-0390334
   date: 2026-12-08 20:56:47
   path: https://ordureconnoisseur.github.io/plugins/main/advancedRating.zip
-  sha256: 640248e89c232d3bec0def606826948c34e91ceb8e3d3b3dc0c7492d80afae8c
+  sha256: 2618a56c2eb637b6708389eea164f73e58691e2b993d6fad4a6597fa39433d1b
 - id: stashAppAdvancedRating
   name: Advanced Rating System
   metadata:
@@ -244,7 +244,7 @@
   version: 0.14.3-581fac0
   date: 2026-12-09 21:13:43
   path: https://ordureconnoisseur.github.io/plugins/main/binge.zip
-  sha256: 651d8cb2d291051470c7d75d7ff69f45b2068824659fbf3db23a20ee80a1589f
+  sha256: 45f51dd910e15ff70af3a7d4a014b9611cecc28d980a214b7c2d63d6f767148a
 - id: bracketTags
   name: Bracket Tags
   metadata:
@@ -261,7 +261,7 @@
   version: 1.1.3-4b6a95a
   date: 2026-07-13 21:54:01
   path: https://yinzburghbear.github.io/solid-guacamole/main/BulkGEVIPerformerScrape.zip
-  sha256: f5e23e1c7d54908dbfed3d96d14f3e909d71dde9085bef87723869363d607932
+  sha256: 351adb6a07283922f729c6d5c2d772c9f99971f7509b79680566975cbc95e374
 - id: BulkImageScrape
   name: Bulk Image Scrape
   metadata:
@@ -522,7 +522,7 @@
   version: 1.0.3-037ccab
   date: 2026-08-05 22:47:25
   path: https://yinzburghbear.github.io/solid-guacamole/main/dark-mode-theme.zip
-  sha256: e076eea53ca12eb61daab038842a058222034c965d622def2f94fe241d1c6c59
+  sha256: 1dd182f8d1452156f4558dcaa920a75f790b0d3ba340eef2b06bf6bd3b5a3419
 - id: opie_decadeTagger
   name: Decade Tagger
   metadata:
@@ -593,6 +593,82 @@
   date: 2025-03-14 05:06:37
   path: https://feederbox826.github.io/themes/main/direct-stream.zip
   sha256: 01011ddcfa693690953e775bd4e2ec93f2c30ec0388eba9fd6f202d5fd768173
+- id: dirtyCaptions
+  name: DirtyCaptions
+  version: 1.0.12-e750cf9-6b521c5f5378
+  date: '2026-12-05 13:51:26'
+  requires:
+  - dirtyPlugins
+  path: https://dirtyground3.github.io/dirty-plugins/main/dirtyCaptions.zip
+  sha256: e6a7e9cd1956c2eed7a052991e6a2b6eaa5b5acea5cde6fadf8137280bcc0a5c
+  metadata:
+    description: Display embedded text subtitles in the native scene player without
+      separate subtitle files.
+- id: extractScenes
+  name: DirtyFileExtractor
+  version: 1.0.11-5258ac6-b720b2fdfa47
+  date: '2026-12-05 14:21:44'
+  requires:
+  - dirtyPlugins
+  path: https://dirtyground3.github.io/dirty-plugins/main/extractScenes.zip
+  sha256: 04aef60715b0dd2f3f548e344d30b0db9d72f6c7bf342893e08e37ad4934d221
+  metadata:
+    description: Copy selected scene and image files or extract selected marker clips
+      into a separate folder without changing the originals.
+- id: multiscreen
+  name: DirtyMultiscreen
+  version: 1.1.7-d2399df-d8e18479e13f
+  date: '2026-12-12 14:40:44'
+  requires:
+  - dirtyPlugins
+  path: https://dirtyground3.github.io/dirty-plugins/main/multiscreen.zip
+  sha256: b54031ab6cda27edb55d4fd90d47deb5e1edf6d96e5a1f4aff132c9d0dc33d85
+  metadata:
+    description: Immersive multiscreen scene playback grid for Stash.
+- id: dirtyPlugins
+  name: DirtyPlugins
+  version: 1.0.26-542a376-bc2262f5d389
+  date: '2026-12-12 14:10:08'
+  path: https://dirtyground3.github.io/dirty-plugins/main/dirtyPlugins.zip
+  sha256: 6289d3466a47245ab718ce72bc482accebece14b9d0b5c5b20d3ad0c894d3658
+  metadata:
+    description: Required runtime and settings page for Dirty plugins. Install DirtyStats,
+      DirtyRank or another Dirty plugin with it; on its own it adds only a settings
+      link.
+- id: dirtyRank
+  name: DirtyRank
+  version: 1.1.6-e750cf9-33d39d209fda
+  date: '2026-12-05 13:51:26'
+  requires:
+  - dirtyPlugins
+  path: https://dirtyground3.github.io/dirty-plugins/main/dirtyRank.zip
+  sha256: ed0bfdac31021a3afed2059e78b9865c5ae93ad0312a173ab77d67cb08ce35fc
+  metadata:
+    description: Rank performers through category-based head-to-head battles, with
+      one verdict per pair and ratings fitted to every verdict.
+- id: dirtyStats
+  name: DirtyStats
+  version: 1.0.16-e750cf9-75cfab57e8a8
+  date: '2026-12-05 13:51:26'
+  requires:
+  - dirtyPlugins
+  path: https://dirtyground3.github.io/dirty-plugins/main/dirtyStats.zip
+  sha256: deacc235bff58780cd35040f521885bcae8256d74de68707c7f54af169a1b94f
+  metadata:
+    description: Build a customizable statistics dashboard with performer cards and
+      explore origins, growth, ages, ratings, viewing concentration, efficiency, studios,
+      tags, birthdays and cast connections.
+- id: dirtyTasks
+  name: DirtyTasks
+  version: 1.0.15-5258ac6-9315b8ff0fac
+  date: '2026-12-05 14:21:44'
+  requires:
+  - dirtyPlugins
+  path: https://dirtyground3.github.io/dirty-plugins/main/dirtyTasks.zip
+  sha256: 800f7f0455776f28e77b430306b88c3db507146ca20702b0de91dcc2c331c417
+  metadata:
+    description: Organize scene files, create additional encoded versions, update
+      tags from a selected tagger, and back up library data.
 - id: discordPresence
   name: Discord Presence
   metadata:
@@ -1194,7 +1270,7 @@
   version: 1.0.0-beta3-1823dbe
   date: 2026-07-29 12:44:32
   path: https://yinzburghbear.github.io/solid-guacamole/main/graphite.zip
-  sha256: fc445026e8136bd730370175f04fa02948d530470d66a60e6763270c5ca2521e
+  sha256: 45d25b013465e138aa2bf3e33be56cd9e2cf628520286a4f7937944b395fe76b
 - id: group-cover-darwin-amd64
   name: Group Cover (darwin-amd64)
   version: 0.3.0
@@ -1787,10 +1863,10 @@
     description: VR headset device pairing and authenticated stream proxy for Stash.
       Pairs headsets via a short-lived numeric code, issues UUID device tokens, and
       proxies both GraphQL and video streams so your API key never leaves the server.
-  version: 0.7.0-fccc3cf
-  date: 2026-12-07 08:04:31
+  version: 0.8.0-0ea3875
+  date: 2026-12-12 19:28:44
   path: https://mrtoadx.github.io/MRStashRepository/main/MRStashDeviceAuth.zip
-  sha256: 75cf6585d51271cbdc5f4f0b4ae275389d15bcca21a0b08fa63aa16f2418feab
+  sha256: 09d4c3df61a89d7c2704737b4377b246f37d45550acdf51887fd4af28fe1f02f
 - id: MRStashDupManager
   name: MRStashDupManager
   metadata:
@@ -1798,7 +1874,7 @@
   version: 1.1.0-3a949ff
   date: 2026-11-15 19:31:57
   path: https://mrtoadx.github.io/MRStashRepository/main/MRStashDupManager.zip
-  sha256: 44d31b59217f877f19a3e6d19773e19c25cf5739c0e514621a610cbe784432fb
+  sha256: 0e5df9e02c870ced6daba70eda1f63ed371e059aa5b50707c946ac260660b37c
 - id: MRStashSanitize
   name: MRStashSanitize
   metadata:
@@ -1806,7 +1882,7 @@
   version: 1.0.0-110f053
   date: 2026-10-27 03:15:15
   path: https://mrtoadx.github.io/MRStashRepository/main/MRStashSanitize.zip
-  sha256: ef332395235116cded799545743ddd7acc7486dccb746908d753e91291750a77
+  sha256: 3568dd44836e8c00d565cb2a193f2cf3c2cc7c4ca5517317425755c603525332
 - id: MRStashTranscode
   name: MRStashTranscode
   metadata:
@@ -1815,17 +1891,17 @@
   version: 1.3.0-110f053
   date: 2026-10-27 03:15:15
   path: https://mrtoadx.github.io/MRStashRepository/main/MRStashTranscode.zip
-  sha256: 6d87ff677f15c1e69c8218eeeddbcdded2590743d35f6754a8e81fbc66ffd3ee
+  sha256: 53d36375c2e44a0ed0270ed0711a4eb0c2675af542582cfdb5e8b6407c6a568b
 - id: MRStashVRTagger
   name: MRStashVRTagger
   metadata:
     description: Audits scenes for the "Virtual Reality" tag based on aspect ratio.
       Wide videos should be tagged; tagged videos that aren't wide enough get flagged
       for removal.
-  version: 1.0.0-44fbb46
-  date: 2026-11-16 02:31:56
+  version: 1.0.0-0ea3875
+  date: 2026-12-12 19:28:44
   path: https://mrtoadx.github.io/MRStashRepository/main/MRStashVRTagger.zip
-  sha256: d3db6017212a08c7d3918694ebeaffc5c4b919a4714ae919da8c27dd75e5f9be
+  sha256: b16ac3f38c29ed5cdca7354d8a949a54e7bfd9e55c564f027f7e9009b1b993e3
 - id: MyStashTheme
   name: My Stash Theme
   metadata:
@@ -1901,7 +1977,7 @@
   version: 1.1.0-97f546e
   date: 2026-07-15 17:28:07
   path: https://yinzburghbear.github.io/solid-guacamole/main/normalizePerformerFields.zip
-  sha256: 6d292d0f197e8267df27156bd514ee20a75b1a6002d8423b49f2baf1a9d2a736
+  sha256: 1a43674b35fafb30fde078ec6e0f71c64518b51d1dc89a3ddd3b1a8e323c1ba0
 - id: noto-color-emoji
   name: noto-color-emoji
   metadata:
@@ -2059,7 +2135,7 @@
   version: 0.1.0-32c324a
   date: 2026-08-06 20:58:21
   path: https://yinzburghbear.github.io/solid-guacamole/main/opie_performerCircumcisedBadge.zip
-  sha256: 172bd16a9ac2fc4f3915540576442c0025c9e36a4dc176bcf881b4fdf0f0015d
+  sha256: a2a8f86370d6ee06354ebc8c0de065075b014afb931b7348a62a22d1a54b96f0
 - id: PerformerDetailsExtended
   name: Performer Details Extended
   metadata:
@@ -2213,6 +2289,23 @@
   date: 2026-10-25 08:22:06
   path: https://rollainkraus.github.io/stash-plugins/main/PerformerTagsOverhaul.zip
   sha256: 33df04c1337bb2abf62f4d84ce337bcb29a684c3233220ff8efc4bad71b7ef61
+- id: performer-url-aliases
+  name: Performer URL Aliases
+  metadata:
+    description: Extracts usernames from performer social media URLs and adds them
+      as aliases
+  version: 1.0.0-1ebf153
+  date: 2026-12-12 15:13:40
+  path: https://yinzburghbear.github.io/solid-guacamole/main/performer-url-aliases.zip
+  sha256: 84bbc4b878c0a0d5d8c448fc6008ea5d66dcf760f72224f8b33133641e5feb86
+- id: performer-url-cleanup
+  name: Performer URL Cleanup
+  metadata:
+    description: Normalises, deduplicates, and sorts performer URLs
+  version: 1.0.0-1ebf153
+  date: 2026-12-12 15:13:40
+  path: https://yinzburghbear.github.io/solid-guacamole/main/performer-url-cleanup.zip
+  sha256: 436395fcce54bffbda94631ce18fd2954d4e5a2e2bd32193bfa249b25260c4b6
 - id: performer-age
   name: performer-age
   metadata:
@@ -2285,6 +2378,14 @@
   date: 2024-02-11 08:41:16
   path: https://raw.githubusercontent.com/ed36080666/stashapp_theme_plex_redux/main/dist/plugin.zip
   sha256: 4d69677cc262bebd42a734f62db5e7dd8a695c1eabb37a71ea6e452ce7bed54a
+- id: versionManager
+  name: Plugin & Scraper Version Manager
+  metadata:
+    description: Local Git snapshots and change reports for Stash plugins and scrapers.
+  version: 1.0.0-1ebf153
+  date: 2026-12-12 15:13:40
+  path: https://yinzburghbear.github.io/solid-guacamole/main/versionManager.zip
+  sha256: b4d0bb82012291e51505269223cebf65a204542ee02340a82a318592cbf74f27
 - id: pluginDev
   name: Plugin Dev Helper
   metadata:
@@ -2311,7 +2412,7 @@
   version: 3.1.0.1-a9ce755
   date: 2026-10-09 08:26:22
   path: https://bprpisync.github.io/stash/main/stash-ppics.zip
-  sha256: 1be860ac57762e73d0a6e9813d3f7bc721fb3b07c5e018e4cc197a3735fd6e41
+  sha256: b51be08a3d412631dbea5fec8cdb7302e6bd8f07c1aef6591c4f7ca8607c2466
 - id: PreviewTheStash
   name: PreviewTheStash
   metadata:
@@ -2450,12 +2551,12 @@
 - id: stash-randomBackgrounds
   name: Random Backgrounds
   metadata:
-    description: Changes the Stash background to a random image and opens the current
-      background in a spotlight via View BG
-  version: 1.1.0-24b663d
-  date: 2026-12-05 15:01:26
+    description: Random and context-specific backgrounds with View BG and blank-area
+      double-click / double-tap spotlight
+  version: 1.2.0-435a27a
+  date: 2026-12-12 17:51:59
   path: https://bprpisync.github.io/stash/main/stash-randomBackgrounds.zip
-  sha256: da382b642d21420a8312e80d02a0376c48027845e1077acc19edd3ef2dea77c6
+  sha256: 2c2b16bb05becba3a583194093a1c85bbc460086db6ecc2af2474511edb5b325
 - id: random_button
   name: RandomButton
   metadata:
@@ -2527,16 +2628,16 @@
   version: 0.5.2-4714d1d
   date: 2026-08-24 13:52:52
   path: https://ordureconnoisseur.github.io/plugins/main/refract-cards.zip
-  sha256: 0f5a131e9515969c551571a0bd64aafa470570d91ba46045a9045b16ab91f6fa
+  sha256: 8245514afbbc7ba02e6858a9e1d65bf39642c90352af19610210de3478660787
 - id: refract
   name: Refract Theme
   metadata:
     description: Liquid-glass theme for Stash. Frosted glass panels, floating navbar,
       dark base, configurable accent.
-  version: 1.26.0-1d6b3f0
-  date: 2026-12-08 16:58:25
+  version: 1.27.1-3ea1d70
+  date: 2026-12-12 21:17:29
   path: https://ordureconnoisseur.github.io/plugins/main/refract.zip
-  sha256: 1ecec7ca579769eab2c8a9fa3b5999ae4cbc8b132b14fa15ec3d50ab056c65fa
+  sha256: 1dc33f70d31a1bd7d669404e661c2bca743eb5d81a2d25c2d110ed700f5d874c
 - id: untagRedundantTags
   name: Remove redundant parent tags from tagged objects
   metadata:
@@ -2644,10 +2745,10 @@
   name: Scan Image Scrape
   metadata:
     description: ''
-  version: 1.1.0-9ee5e0c
-  date: 2026-08-27 14:03:19
+  version: 1.1.0-27f9a0e
+  date: 2026-12-12 17:53:51
   path: https://yinzburghbear.github.io/solid-guacamole/main/scanImageScrape.zip
-  sha256: fa400b9437fc1fd4368aa86002e072bb52b4974ace1c91b79eac41848261b6a4
+  sha256: 0bb1c0503887db4f2b4a4ecd465c511a4a57c599b081bcf3d351d5f57949212b
 - id: sceneCodeSearch
   name: Scene Code Search
   version: 1.0.0
@@ -3475,7 +3576,7 @@
   version: 1.0.0-b8a1301
   date: 2026-08-10 19:00:18
   path: https://bprpisync.github.io/stash/main/stash-app-drawer.zip
-  sha256: 89782e4cdc92434518276782e2fe60cc888831f31e27ca2d7d470a372efe3b85
+  sha256: abbbbec284b63819a5320e31865b3d6e280de07c746f100c209db04dec254867
 - id: stashaudioplayer
   name: Stash Audio Player
   metadata:
@@ -3831,10 +3932,10 @@
   metadata:
     description: Put scenes and live search filters on a wall and watch up to 16 at
       once. Moving tiles go on through the scenes a search matches.
-  version: 3.19.0-5d3d1eb
-  date: 2026-12-12 00:41:46
+  version: 3.19.1-e722913
+  date: 2026-12-12 12:57:30
   path: https://ordureconnoisseur.github.io/plugins/main/multiView.zip
-  sha256: eff86d6acf2c8eb8551bcef60b79079b4f96315a4a5692bfe171fe7f3bf6fc85
+  sha256: 665ce6adf896efe6c8916389dda52f934ad9d24954381eeda63a5a074867cddc
 - id: stashNewPerformerFilterButton
   name: Stash New Performer Filter Button
   metadata:
@@ -4161,6 +4262,17 @@
   sha256: 58fc907003375f62cbad48bd2ece1b07df7558f1793e51548f59bd83c7902a53
   requires:
   - stashUserscriptLibrary7dJx1qPFork
+- id: stashStashIDInput
+  name: Stash StashID Input
+  metadata:
+    description: Adds input for entering new stash id to performer details page and
+      studio page
+  version: 0.7.3-31faa92
+  date: 2026-12-12 15:17:46
+  path: https://yinzburghbear.github.io/solid-guacamole/main/stashStashIDInput.zip
+  sha256: b3e101fc798066e7118c11ec326f0d314df84bcd532f5bcc18e302bff5b04423
+  requires:
+  - stashUserscriptLibrary7dJx1qP
 - id: stashStats
   name: Stash Stats
   metadata:
@@ -4403,10 +4515,10 @@
   name: StashGifs
   metadata:
     description: Social Media style browsing experience
-  version: 7.38.0
-  date: '2026-12-11 11:58:06'
-  path: https://github.com/evolite/stashgifs/releases/download/v7.38.0/stashgifs.zip
-  sha256: 8579883f81d6d572e8dea34e31c0a60cda8755c1b6ca306daa05abaa7e188efc
+  version: 8.1.0
+  date: '2026-12-12 07:57:46'
+  path: https://github.com/evolite/stashgifs/releases/download/v8.1.0/stashgifs.zip
+  sha256: a9957d82f657f763f3c4d5a42f2be3bf0b9f1a43844ce37b794208750f80d228
 - id: stashlist-sync
   name: stashlist-sync
   metadata:
@@ -4418,12 +4530,12 @@
 - id: stashnet
   name: StashNet
   metadata:
-    description: Recognises performers' faces with Immich machine learning (used by
-      StashGifs)
-  version: 0.12.2
-  date: '2026-12-11 21:15:34'
-  path: https://github.com/evolite/stashnet/releases/download/v0.12.2/stashnet.zip
-  sha256: cc9ccde7d6bc53095b196358cd8e6122441bd1fca9e773dc77c1ede902b10b62
+    description: Who's on screen, visual search, similar items and duplicates for
+      your Stash library (used by StashGifs)
+  version: 0.17.0
+  date: '2026-12-12 23:17:12'
+  path: https://github.com/evolite/stashnet/releases/download/v0.17.0/stashnet.zip
+  sha256: 13351a5e7937a2ea34af58d5df75ed2b7ea52dc4f6a350380ab59a164ad13766
 - id: stashNewPerformerScenes
   name: stashNewPerformerScenes
   metadata:
