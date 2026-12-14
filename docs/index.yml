@@ -63,7 +63,7 @@
   version: 3.3.0-0390334
   date: 2026-12-08 20:56:47
   path: https://ordureconnoisseur.github.io/plugins/main/advancedRating.zip
-  sha256: 2618a56c2eb637b6708389eea164f73e58691e2b993d6fad4a6597fa39433d1b
+  sha256: cc4deba613618a9a1acd1823a0b81b8d05271c01c99152feeaff6c7ecd75978e
 - id: stashAppAdvancedRating
   name: Advanced Rating System
   metadata:
@@ -244,7 +244,7 @@
   version: 0.14.3-581fac0
   date: 2026-12-09 21:13:43
   path: https://ordureconnoisseur.github.io/plugins/main/binge.zip
-  sha256: 45f51dd910e15ff70af3a7d4a014b9611cecc28d980a214b7c2d63d6f767148a
+  sha256: 1774f469688bbd24f6dc9b6c5bd5fae7d14e08d5dbb90033d3837f25db95a9cf
 - id: bracketTags
   name: Bracket Tags
   metadata:
@@ -595,12 +595,12 @@
   sha256: 01011ddcfa693690953e775bd4e2ec93f2c30ec0388eba9fd6f202d5fd768173
 - id: dirtyCaptions
   name: DirtyCaptions
-  version: 1.0.12-e750cf9-6b521c5f5378
-  date: '2026-12-05 13:51:26'
+  version: 1.0.13-e221d44-3b58900fc7a7
+  date: '2026-12-13 17:44:50'
   requires:
   - dirtyPlugins
   path: https://dirtyground3.github.io/dirty-plugins/main/dirtyCaptions.zip
-  sha256: e6a7e9cd1956c2eed7a052991e6a2b6eaa5b5acea5cde6fadf8137280bcc0a5c
+  sha256: b7cd7f5e08c25752b83ede4e7b7dc93447b1939bad8dc62ee9dc97afd71c889f
   metadata:
     description: Display embedded text subtitles in the native scene player without
       separate subtitle files.
@@ -611,7 +611,7 @@
   requires:
   - dirtyPlugins
   path: https://dirtyground3.github.io/dirty-plugins/main/extractScenes.zip
-  sha256: 04aef60715b0dd2f3f548e344d30b0db9d72f6c7bf342893e08e37ad4934d221
+  sha256: a5802c416508f455e683127ad2de965ba235a45ad864a4d343ec3585959d90b1
   metadata:
     description: Copy selected scene and image files or extract selected marker clips
       into a separate folder without changing the originals.
@@ -622,27 +622,27 @@
   requires:
   - dirtyPlugins
   path: https://dirtyground3.github.io/dirty-plugins/main/multiscreen.zip
-  sha256: b54031ab6cda27edb55d4fd90d47deb5e1edf6d96e5a1f4aff132c9d0dc33d85
+  sha256: e3686a245b99dcfebc5804b3fdcc77841b46210abe0c1dac6574939e91e78de7
   metadata:
     description: Immersive multiscreen scene playback grid for Stash.
 - id: dirtyPlugins
   name: DirtyPlugins
-  version: 1.0.26-542a376-bc2262f5d389
-  date: '2026-12-12 14:10:08'
+  version: 1.0.27-e221d44-413197cd07e9
+  date: '2026-12-13 17:44:50'
   path: https://dirtyground3.github.io/dirty-plugins/main/dirtyPlugins.zip
-  sha256: 6289d3466a47245ab718ce72bc482accebece14b9d0b5c5b20d3ad0c894d3658
+  sha256: 0dde8ad7bab9adf3e9f9d071a9ad6e325c5b7555107047a1bc6faa74f0a0cb80
   metadata:
     description: Required runtime and settings page for Dirty plugins. Install DirtyStats,
       DirtyRank or another Dirty plugin with it; on its own it adds only a settings
       link.
 - id: dirtyRank
   name: DirtyRank
-  version: 1.1.6-e750cf9-33d39d209fda
-  date: '2026-12-05 13:51:26'
+  version: 1.1.7-e221d44-b124481fba4c
+  date: '2026-12-13 17:44:50'
   requires:
   - dirtyPlugins
   path: https://dirtyground3.github.io/dirty-plugins/main/dirtyRank.zip
-  sha256: ed0bfdac31021a3afed2059e78b9865c5ae93ad0312a173ab77d67cb08ce35fc
+  sha256: bd642b0d68311a7dace0a52bc4a68e26fd0e6922c6d6ab79e25a04f32afc470c
   metadata:
     description: Rank performers through category-based head-to-head battles, with
       one verdict per pair and ratings fitted to every verdict.
@@ -653,19 +653,19 @@
   requires:
   - dirtyPlugins
   path: https://dirtyground3.github.io/dirty-plugins/main/dirtyStats.zip
-  sha256: deacc235bff58780cd35040f521885bcae8256d74de68707c7f54af169a1b94f
+  sha256: 1f97a8e6370592d71f9ffca23ea3200c0bf8a8e16ff8881d6478763965bfb442
   metadata:
     description: Build a customizable statistics dashboard with performer cards and
       explore origins, growth, ages, ratings, viewing concentration, efficiency, studios,
       tags, birthdays and cast connections.
 - id: dirtyTasks
   name: DirtyTasks
-  version: 1.0.15-5258ac6-9315b8ff0fac
-  date: '2026-12-05 14:21:44'
+  version: 1.0.16-e221d44-ba586506a345
+  date: '2026-12-13 17:44:50'
   requires:
   - dirtyPlugins
   path: https://dirtyground3.github.io/dirty-plugins/main/dirtyTasks.zip
-  sha256: 800f7f0455776f28e77b430306b88c3db507146ca20702b0de91dcc2c331c417
+  sha256: a24f14aeb1efa38cb60097e9927f95352a00681e7bf4585535f3f53917c9c215
   metadata:
     description: Organize scene files, create additional encoded versions, update
       tags from a selected tagger, and back up library data.
@@ -2628,16 +2628,16 @@
   version: 0.5.2-4714d1d
   date: 2026-08-24 13:52:52
   path: https://ordureconnoisseur.github.io/plugins/main/refract-cards.zip
-  sha256: 8245514afbbc7ba02e6858a9e1d65bf39642c90352af19610210de3478660787
+  sha256: ab93876923fec8f6a31842e2c70e697d493007004dea209a08a4ce2ebc1eaa9a
 - id: refract
   name: Refract Theme
   metadata:
     description: Liquid-glass theme for Stash. Frosted glass panels, floating navbar,
       dark base, configurable accent.
-  version: 1.27.1-3ea1d70
-  date: 2026-12-12 21:17:29
+  version: 1.27.2-a3b3f0d
+  date: 2026-12-13 06:54:14
   path: https://ordureconnoisseur.github.io/plugins/main/refract.zip
-  sha256: 1dc33f70d31a1bd7d669404e661c2bca743eb5d81a2d25c2d110ed700f5d874c
+  sha256: 5ab5c5ac8f462c2e1303ef10767e0ea464e214c95cbe5f18cf5992f2ca0c2fd6
 - id: untagRedundantTags
   name: Remove redundant parent tags from tagged objects
   metadata:
@@ -3935,7 +3935,7 @@
   version: 3.19.1-e722913
   date: 2026-12-12 12:57:30
   path: https://ordureconnoisseur.github.io/plugins/main/multiView.zip
-  sha256: 665ce6adf896efe6c8916389dda52f934ad9d24954381eeda63a5a074867cddc
+  sha256: 0c6b0847675977e926f86ab7c45f0f72deb566362020b3796f522d66d8e80e85
 - id: stashNewPerformerFilterButton
   name: Stash New Performer Filter Button
   metadata:
@@ -4515,10 +4515,10 @@
   name: StashGifs
   metadata:
     description: Social Media style browsing experience
-  version: 8.1.0
-  date: '2026-12-12 07:57:46'
-  path: https://github.com/evolite/stashgifs/releases/download/v8.1.0/stashgifs.zip
-  sha256: a9957d82f657f763f3c4d5a42f2be3bf0b9f1a43844ce37b794208750f80d228
+  version: 9.0.0
+  date: '2026-12-13 21:32:13'
+  path: https://github.com/evolite/stashgifs/releases/download/v9.0.0/stashgifs.zip
+  sha256: eff000b9855fcfd49616244161d10a1d26b7b9c8399b4dad02464790bde11f4a
 - id: stashlist-sync
   name: stashlist-sync
   metadata:
@@ -4532,10 +4532,10 @@
   metadata:
     description: Who's on screen, visual search, similar items and duplicates for
       your Stash library (used by StashGifs)
-  version: 0.17.0
-  date: '2026-12-12 23:17:12'
-  path: https://github.com/evolite/stashnet/releases/download/v0.17.0/stashnet.zip
-  sha256: 13351a5e7937a2ea34af58d5df75ed2b7ea52dc4f6a350380ab59a164ad13766
+  version: 0.19.1
+  date: '2026-12-13 21:04:17'
+  path: https://github.com/evolite/stashnet/releases/download/v0.19.1/stashnet.zip
+  sha256: 127cf7747b89372a4a32761077546cdd3976fe505129a352e2f62dc7e4422bd4
 - id: stashNewPerformerScenes
   name: stashNewPerformerScenes
   metadata:
