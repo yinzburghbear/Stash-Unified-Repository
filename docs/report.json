@@ -1,7 +1,7 @@
 {
   "sources_total": 100,
-  "sources_working": 92,
-  "packages": 563,
+  "sources_working": 90,
+  "packages": 565,
   "failed": [
     {
       "url": "https://atreemandork.github.io/index.yml",
@@ -32,8 +32,16 @@
       "error": "404 Client Error: Not Found for url: https://raw.githubusercontent.com/evolite/stashgifs/master/index.yml"
     },
     {
+      "url": "https://rtm-stash.github.io/clean-scene-details/main/index.yml",
+      "error": "503 Server Error: Service Unavailable for url: https://rtm-stash.github.io/clean-scene-details/main/index.yml"
+    },
+    {
       "url": "https://thismanyboyfriends2.github.io/stash-plugins/main/index.yml",
       "error": "404 Client Error: Not Found for url: https://thismanyboyfriends2.github.io/stash-plugins/main/index.yml"
+    },
+    {
+      "url": "https://uncertainmongoose.github.io/dracula-for-stash/index.yml",
+      "error": "503 Server Error: Service Unavailable for url: https://uncertainmongoose.github.io/dracula-for-stash/index.yml"
     }
   ],
   "conflicts": [
