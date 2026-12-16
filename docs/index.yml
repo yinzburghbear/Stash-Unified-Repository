@@ -63,7 +63,7 @@
   version: 3.3.0-0390334
   date: 2026-12-08 20:56:47
   path: https://ordureconnoisseur.github.io/plugins/main/advancedRating.zip
-  sha256: a5119202933591c2393ffc4b1362c6529a0114208e855e75297732c99887a92d
+  sha256: 9b317c7c68e74a9aa13a906e3cf22959e6f02139df42bb1e418a48beee7cb233
 - id: stashAppAdvancedRating
   name: Advanced Rating System
   metadata:
@@ -91,10 +91,10 @@
   sha256: bbc44e2b53afdf566d066682d8dbf321cbf33b2c72035be46217b3cc908a0a4a
 - id: ArchiveToolkit
   name: Archive Toolkit
-  version: 0.5.1
-  date: '2026-12-14 12:32:50'
+  version: 0.6.0
+  date: '2026-12-15 12:32:57'
   path: https://allisless0.gitlab.io/stash-plugins/main/ArchiveToolkit.zip
-  sha256: ef8e6c14782f6b27311841fb0c6064f4d542d881a010f015bc3050ee1bc6c840
+  sha256: a945d130b4845d7122150af621bffe31e8604f1345bf86c8bf0f5de088b991ac
   metadata:
     description: 'Which organized scenes are in their final archive format, and moves
       them there: a smarter Librarian. A scan (a Stash task that only reads, a page
@@ -244,7 +244,7 @@
   version: 0.14.3-581fac0
   date: 2026-12-09 21:13:43
   path: https://ordureconnoisseur.github.io/plugins/main/binge.zip
-  sha256: 34b0560f30a35fb0a8cc672d70bae0d87977323cdc56c7316c5a17b078ff367a
+  sha256: f72faf6ec9ae75ec456713c48babbba2ca537b7cfbcaa8923912a83012f9d184
 - id: bracketTags
   name: Bracket Tags
   metadata:
@@ -422,10 +422,10 @@
   sha256: 3d84f7ed971d55d01749f0c94122d34832ffbcc02db2035669675e36679e5543
 - id: Collections
   name: Collections
-  version: 1.7.0
-  date: '2026-12-11 14:22:07'
+  version: 1.7.1
+  date: '2026-12-15 12:32:57'
   path: https://allisless0.gitlab.io/stash-plugins/main/Collections.zip
-  sha256: 6832cfde4bed667861f9a2abd38324831ca8dab3d66a44313db33ef5bfc2fbe7
+  sha256: 8b1e73d159059dc78cad18047784dfd51dbc6f08a34254f53f3f714c98612a48
   metadata:
     description: 'Give a studio its own tab in the top bar, sorted by O count, and
       keep it out of the main Scenes list. Optional round scores for Cock Hero videos:
@@ -539,6 +539,15 @@
   date: '2026-10-23 20:47:31'
   path: https://github.com/Servbot91/Sakotos-Stash-Repo/raw/main/plugins/Deck%20Viewer/plugins/Deck%20Viewer.zip
   sha256: 7c1dd13bf525f6712d933f4c58be2c91bd02941bc63edd62a8925751361b0768
+- id: deduplicatorrr
+  name: DeDuplicatorrr
+  metadata:
+    description: Finds the best copies of your content, using machine learning (needs
+      StashNet)
+  version: 0.5.1
+  date: '2026-12-15 16:06:25'
+  path: https://github.com/evolite/deduplicatorrr/releases/download/v0.5.1/deduplicatorrr.zip
+  sha256: cb597d9a461d327472cd54eed49b8d164d5a0fb08e13758645f5da02523fb2cc
 - id: defaultDataForPath
   name: Default Data For Path
   metadata:
@@ -707,10 +716,10 @@
   - cssThemeFontLoader
 - id: DownloadsToolkit
   name: Downloads Toolkit
-  version: 0.20.1
-  date: '2026-12-14 12:32:50'
+  version: 0.20.2
+  date: '2026-12-15 12:32:57'
   path: https://allisless0.gitlab.io/stash-plugins/main/DownloadsToolkit.zip
-  sha256: d158785809e081977abce4d87a248538cebbd6d40e1e86c0a9a73ab399877bb5
+  sha256: 795aaf752f6645ecd5fe4cd08637b4695420c41c5277f138dc33c85b37cfe324
   metadata:
     description: 'Gets a scene a performer''s Catalog lists as missing, through Whisparr
       v3 and qBittorrent (and Prowlarr''s wider search, optional), and brings it into
@@ -881,7 +890,7 @@
   version: 1.2.0-ba2208f
   date: 2026-08-04 05:16:07
   path: https://esumaka.github.io/stash-plugin-repo/main/external-player-launcher.zip
-  sha256: e04b230f26dedf51ad1e70351becafadc9901e126a345430786d52e1323ae5ab
+  sha256: f6511602c9d65c1322af3aac950b5ef10546234ec317f9ac31a3d759f8315300
 - id: extraPerformerInfo
   name: Extra Performer Info
   metadata:
@@ -996,10 +1005,10 @@
   sha256: b74291fd2c382a898c2dec1a538ff9468239523bf18a46041f833d20b08844c6
 - id: Flexoki
   name: Flexoki Theme
-  version: 1.15.1
-  date: '2026-12-14 12:32:50'
+  version: 1.16.0
+  date: '2026-12-15 12:32:57'
   path: https://allisless0.gitlab.io/stash-plugins/main/Flexoki.zip
-  sha256: f625de2496dfd3d5c0e627ee64f2b8987bcac9efd491ba3635a01eeb880e3ab4
+  sha256: c14e90475c8ce619c2bf7547228bd96879d3dd7993c528b7a84c549f276f40d9
   metadata:
     description: 'A warm ink-and-paper theme for Stash, built on Steph Ango''s Flexoki
       palette: every colour in Stash''s interface remapped, with depth (raised cards
@@ -1076,20 +1085,20 @@
   sha256: 5eee25cb3772068ef2b54d5146c383231e1d44d2ef69057df02cc6d6f6f3f501
 - id: IntifaceSync
   name: Funscript Toolkit
-  version: 1.102-vibe
-  date: '2026-12-11 14:22:07'
+  version: 1.103-vibe
+  date: '2026-12-15 12:32:57'
   path: https://allisless0.gitlab.io/stash-plugins/main/IntifaceSync.zip
-  sha256: b76a3df9accfa88070e1fa25e5a1b454f0767f2adeabf75f1b17482e4bfd8349
+  sha256: 12a08f8ba4eadd20a48c21ca1101035d03c67bcdce3d0f2e8e4d978982cf884c
   metadata:
     description: 'Plays funscripts on your toy while you watch: strokers and vibrators
       through Intiface Central (Buttplug.io), or a Handy over WiFi. Manual patterns,
       Goon mode and a Script pad. Was Intiface Sync.'
 - id: GalleriesToolkit
   name: Galleries Toolkit
-  version: 0.10.1
-  date: '2026-12-14 12:32:50'
+  version: 0.11.0
+  date: '2026-12-15 12:32:57'
   path: https://allisless0.gitlab.io/stash-plugins/main/GalleriesToolkit.zip
-  sha256: 2e7ac460a605e913d3803097445d9a58210748f960cc54ed68db2233b38bf0b8
+  sha256: cd24131e1019decb7f248e802240e8db9708ed3d4f23ed69ad26f25a3ffdf29b
   metadata:
     description: Fills in image galleries downloaded as folders. A background scan
       reads each folder (site, post, title, the performers and studios you have, the
@@ -1280,6 +1289,17 @@
   - Glassy - Smaller Performer Image Cards
   - Glassy - Video-Res Icons
   - Glassy - Branding
+- id: glide-image-viewer
+  name: Glide Image Viewer
+  metadata:
+    description: Replaces Stash's default image viewer on desktop and mobile. Open
+      images as usual and browse across pages with smooth transitions, a thumbnail
+      filmstrip, and touch gestures. Zoom, rotate, start a slideshow, or update ratings
+      and O Count without leaving the viewer.
+  version: 0.1.0-6b0e281
+  date: 2026-12-15 13:01:20
+  path: https://esumaka.github.io/stash-plugin-repo/main/glide-image-viewer.zip
+  sha256: 3f78787455f4f8c9e1960314c5165c404f75cd0edfd5c1a9c50f58f04861129d
 - id: graphite
   name: Graphite Theme
   metadata:
@@ -1543,10 +1563,10 @@
   - CommunityScriptsUILibrary
 - id: Insights
   name: Insights
-  version: 2.19.1
-  date: '2026-12-14 12:32:50'
+  version: 2.20.0
+  date: '2026-12-15 12:32:57'
   path: https://allisless0.gitlab.io/stash-plugins/main/Insights.zip
-  sha256: 5a1be806f0304323f617454b70c9c1ee20cd9e1b85ce11818a861c23fb7e9101
+  sha256: f8a3bebb13836e43721e1b8fa6356567ade4ff0f7fd3d6288e11c05229c1dd84
   metadata:
     description: 'A stats dashboard on Stash''s Stats page, in six tabs: You (O''s,
       streaks, a year calendar, watch time, what works for you by performer and scene
@@ -1668,10 +1688,10 @@
   sha256: 0dd3ffc9ffb2b438e3967a8d7ae070ede4146c42185cb82aca74f67a4c530138
 - id: Lockdown
   name: Lockdown
-  version: 2.33.1
-  date: '2026-12-14 12:32:50'
+  version: 2.34.1
+  date: '2026-12-15 12:32:57'
   path: https://allisless0.gitlab.io/stash-plugins/main/Lockdown.zip
-  sha256: 7231c8688ec169293369160c50e73e8c5d4aad886442835b59e9f9c83ea0a53a
+  sha256: 212ebb895a87defe7f2b7560716823dc7392ec3eb8291e1b13944d1b283b24de
   metadata:
     description: 'Lock Stash to a performer (or 2 to 4 together), a studio, or one
       or more tags (on the scenes or on their performers) until you get out (cards
@@ -1866,10 +1886,10 @@
   sha256: b0b6d939938cfdc0651fbe2399443669d965f2e22869a6bdb4e1ec401de45175
 - id: Movies
   name: Movies Toolkit
-  version: 1.11.0
-  date: '2026-12-14 12:32:50'
+  version: 1.11.1
+  date: '2026-12-15 12:32:57'
   path: https://allisless0.gitlab.io/stash-plugins/main/Movies.zip
-  sha256: d98f17328c8a86d8e5d4bf74a978cbe965798dff00e960b27256b41fb8d432f5
+  sha256: 80a3b7eb78e5d3f88a9ed2b49d976f5b8b1e8560c580e4477cc80ad18841cb08
   metadata:
     description: 'Turns your scenes into movies. Scans for the movie each scene belongs
       to, then makes the ready ones in one go: covers, details, numbered scenes. Fills
@@ -2342,10 +2362,10 @@
   sha256: bf1678809cbfad70f23e7c99f33f35a924d92c45aa89e9b644230072bab4f0fa
 - id: PerformersToolkit
   name: Performers Toolkit
-  version: 0.59.0
-  date: '2026-12-14 12:32:50'
+  version: 0.64.0
+  date: '2026-12-15 13:41:58'
   path: https://allisless0.gitlab.io/stash-plugins/main/PerformersToolkit.zip
-  sha256: a60ee7179d2c5f2042657e9829c48adfc54f9cbf45c5de30180e135175122893
+  sha256: 22713a43128c7379e7478003d7e457e500b88cbf6857eafd7acfbb7436e29797
   metadata:
     description: 'Your performers, complete. On each performer''s page: watch time,
       their rank among your performers and when you last watched them under the name,
@@ -2501,10 +2521,10 @@
   sha256: 09749fa453b5a0edc6d591c7103c51c978f0ce42919c46693875d941ae497b09
 - id: QuickTools
   name: Quick Tools
-  version: 1.28.0
-  date: '2026-12-11 14:22:07'
+  version: 1.29.0
+  date: '2026-12-15 12:32:57'
   path: https://allisless0.gitlab.io/stash-plugins/main/QuickTools.zip
-  sha256: 557d2fe1a28e3936ee78281ab0f4cec55d5ce080b82fd027d854ccaf578a7965
+  sha256: 65b470d1e7c98fb755a7f08b83eb3203c1d063e0f099f10e913702ba6fa1890e
   metadata:
     description: Keyboard and mouse shortcuts for the scene player and performer pages.
       R rates, M adds a marker (Shift+M a range, Z or U undoes), D marks the scene
@@ -2604,10 +2624,10 @@
   sha256: ed89a7d1f0cfc4e4ee7114d289a4c6fe6327ade70b6f5416b7d76792efef9b80
 - id: RatingsToolkit
   name: Ratings Toolkit
-  version: 0.4.2
-  date: '2026-12-07 10:02:44'
+  version: 0.5.0
+  date: '2026-12-15 12:32:57'
   path: https://allisless0.gitlab.io/stash-plugins/main/RatingsToolkit.zip
-  sha256: 3fd237a0383ce220ac4bcfb4ad7324f0ec34e7167d973e20d00997c32e692c10
+  sha256: fb6563a2490b729db11eef1ed0f673ac42897e45bd0ea73dac9f59de97b8f0c9
   metadata:
     description: 'Rate performers on a few criteria of your own (Face, Body, Passion,
       Charisma, Consistency, Range by default; groups, weights and what each level
@@ -2646,16 +2666,16 @@
   version: 0.5.2-4714d1d
   date: 2026-08-24 13:52:52
   path: https://ordureconnoisseur.github.io/plugins/main/refract-cards.zip
-  sha256: dab99addb4ed1d0da1684333b1a35bfbeafcd09c1c407dda0143879d9ead8a93
+  sha256: a2598c6bd9dec491432c925795ca1404225988dcd387acc29e944640b126a9cf
 - id: refract
   name: Refract Theme
   metadata:
     description: Liquid-glass theme for Stash. Frosted glass panels, floating navbar,
       dark base, configurable accent.
-  version: 1.28.2-6bc90e1
-  date: 2026-12-14 21:04:24
+  version: 1.29.3-59d1981
+  date: 2026-12-15 19:25:19
   path: https://ordureconnoisseur.github.io/plugins/main/refract.zip
-  sha256: 9bf2ee2b4db590640eb7037178b9b6597fc19d3433ff2041b3162c6f5fe63654
+  sha256: a5c7a0290b45472eb792b3513fbd48d0d85b00d2de7c39459b6fa406a786bed7
 - id: untagRedundantTags
   name: Remove redundant parent tags from tagged objects
   metadata:
@@ -2964,10 +2984,10 @@
   sha256: 374810e06403a8e2dbd0b727b840734ed0ed54b420a781df80d028bbd8749d16
 - id: SceneToolkit
   name: Scenes Toolkit
-  version: 0.31.1
-  date: '2026-12-14 12:32:50'
+  version: 0.32.1
+  date: '2026-12-15 12:32:57'
   path: https://allisless0.gitlab.io/stash-plugins/main/SceneToolkit.zip
-  sha256: d92d9f6ea3e9b2dc01dfa98e47be26ee3dccbe6d3ea42c12ed1b54ff3b84383f
+  sha256: 0cab1fcc7532a03be1a1aaff70834cfe8669583abc3c3ec9d5c8bf239a1062c7
   metadata:
     description: 'Finds details for scenes without a match (the Unmatched tab): by
       fingerprint first, then by what the file name says. Scan in the background,
@@ -3494,10 +3514,10 @@
   - skManager
 - id: Slideshow
   name: Slideshow
-  version: 0.11.0
-  date: '2026-12-11 14:22:07'
+  version: 0.11.1
+  date: '2026-12-15 12:32:57'
   path: https://allisless0.gitlab.io/stash-plugins/main/Slideshow.zip
-  sha256: 0a9ed5b04c3c2f7ad32115a3cfc411e7ec9ee075296c697b310fa9de4216a4cd
+  sha256: 853baee834ba7ea0ebbdc64700a7db9e457640f3cb45d271f83477ee545f7147
   metadata:
     description: 'Plays pictures full screen, one at a time, on a timer (3, 5, 8 or
       12 seconds, or by hand) with a quick dissolve between them: a Play pictures
@@ -3953,7 +3973,7 @@
   version: 3.19.1-e722913
   date: 2026-12-12 12:57:30
   path: https://ordureconnoisseur.github.io/plugins/main/multiView.zip
-  sha256: fcdc66ed5ea7886db395e6b49c3fa8367d9ab9d5c18fed552385513ce63ef09f
+  sha256: fad46955e1f00808b7e1fae6a892f1ebb2a5cd8f9ad3d482a121b36cf0296b94
 - id: stashNewPerformerFilterButton
   name: Stash New Performer Filter Button
   metadata:
@@ -4359,10 +4379,10 @@
   metadata:
     description: A TikTok-like vertical scroller interface for Stash. Forked from
       Stash Reels.
-  version: 3.5.0
-  date: 2026-12-11 01:58:22
-  path: https://github.com/secondfolder/stash-tv/releases/download/v3.5.0/stash-tv-3.5.0.zip
-  sha256: cca33f92e01eb124b03b04cf9456e23d6cd7bd15b768228d28ed42fc03807fc4
+  version: 3.6.0
+  date: 2026-12-15 12:39:15
+  path: https://github.com/secondfolder/stash-tv/releases/download/v3.6.0/stash-tv-3.6.0.zip
+  sha256: d5e5494a933ded75cd8e68bdac7d243b89b90744e2b38ed47d2a4ffc08fe3941
 - id: stashUIPluginExample
   name: Stash UI Plugin Example
   metadata:
@@ -4533,10 +4553,10 @@
   name: StashGifs
   metadata:
     description: Social Media style browsing experience
-  version: 10.0.0
-  date: '2026-12-15 06:13:23'
-  path: https://github.com/evolite/stashgifs/releases/download/v10.0.0/stashgifs.zip
-  sha256: 8ffcb201fae48f8d6fb13df9d7a14d88483329d5c08dc9d9f7ba6a363c506145
+  version: 11.0.0
+  date: '2026-12-15 16:05:33'
+  path: https://github.com/evolite/stashgifs/releases/download/v11.0.0/stashgifs.zip
+  sha256: a1d730464edcc48ed1c49be10552cd76b1509eeb92fa4a03c0407e5be30edad4
 - id: stashlist-sync
   name: stashlist-sync
   metadata:
@@ -4550,10 +4570,10 @@
   metadata:
     description: Performer suggestions, visual search, text reading, similar items
       and duplicates for your Stash library (used by StashGifs)
-  version: 0.26.0
-  date: '2026-12-14 23:07:52'
-  path: https://github.com/evolite/stashnet/releases/download/v0.26.0/stashnet.zip
-  sha256: 8d7afed34b960b2d32fd9897d1fe101f31b03810338b1907fe5d2531c9d079c5
+  version: 0.31.0
+  date: '2026-12-15 21:51:43'
+  path: https://github.com/evolite/stashnet/releases/download/v0.31.0/stashnet.zip
+  sha256: 91f82d0a84422a7b7d1fc294abc62a752fb048f959fbc512c640a4e45da14efa
 - id: stashNewPerformerScenes
   name: stashNewPerformerScenes
   metadata:
@@ -4672,10 +4692,10 @@
   sha256: 979cc6f1c7b8ec1c3242ec10992d461e69775b29f908ec733d5a0b2ac1c75ed7
 - id: StudiosToolkit
   name: Studios Toolkit
-  version: 0.11.1
-  date: '2026-12-14 12:32:50'
+  version: 0.12.0
+  date: '2026-12-15 12:32:57'
   path: https://allisless0.gitlab.io/stash-plugins/main/StudiosToolkit.zip
-  sha256: a0f5982dee3fd1756d7712bd4d67d54b2f45bc68a0ba08a24dee587862a2dafa
+  sha256: 5555378e21974ac7125411ce7924b2334f8d8eb2b39a14ea9e94ecbca51cd627
   metadata:
     description: 'Your studios, complete. On each studio''s page: its scenes, watch
       time, O''s and its rank among your studios under the name, and a Catalog tab
@@ -4687,10 +4707,10 @@
       Everything can be undone, except merging and deleting, which ask twice.'
 - id: SuiteData
   name: Suite Data
-  version: 1.2.1
-  date: '2026-12-14 12:32:50'
+  version: 1.2.3
+  date: '2026-12-15 12:32:57'
   path: https://allisless0.gitlab.io/stash-plugins/main/SuiteData.zip
-  sha256: 2845dc700a5889e1bac7b54ca36161d040ae82444cebe0212f6f606589ad2919
+  sha256: 775c63c2357b94a79be175fc0086ec3e8dc3e1efe695213ba3382aec3d7c85ca
   metadata:
     description: 'One safe place for what the suite''s plugins remember: Todo''s tasks,
       Lockdown''s history, watch time, toolkit histories and undo logs, hidden lists,
@@ -4920,10 +4940,10 @@
   sha256: 42380dbee84c94422f71b0fb3eb4317965751cf4a739abae199efdee8aff2f7e
 - id: TagAtlas
   name: Tags Toolkit
-  version: 1.10.1
-  date: '2026-12-14 12:32:50'
+  version: 1.12.0
+  date: '2026-12-15 12:32:57'
   path: https://allisless0.gitlab.io/stash-plugins/main/TagAtlas.zip
-  sha256: 76b58455cb4b5a51e719014dc02f9fe0d28e5f3be4238a8773a4acfc59d70506
+  sha256: 87646512de37240c00a2b63b530e38936c8448f0b170819f9b82611eb302127b
   metadata:
     description: 'Makes a messy tag list usable again. A background scan asks StashDB
       what each tag means; then you fill in the sure ones in one go (description,
@@ -4939,10 +4959,10 @@
       can be undone. Opens from a button on the Tags page.'
 - id: TasksToolkit
   name: Tasks Toolkit
-  version: 0.10.1
-  date: '2026-12-14 12:32:50'
+  version: 0.10.3
+  date: '2026-12-15 12:32:57'
   path: https://allisless0.gitlab.io/stash-plugins/main/TasksToolkit.zip
-  sha256: e599fcec5f20a24449fe7270e5c826421dc1306e10e297b5364ec9efd2910692
+  sha256: f9f5f4b640d543065921996c5ec3caaeeceb57fee06eb363d4df762e14515b0f
   metadata:
     description: 'Keeps Stash maintained for you. Routines run exactly the steps you
       set, at your times, and always go first. Autopilot (the Auto switch beside the
@@ -5170,10 +5190,10 @@
   sha256: 693bf92cf8aa46e63b1f11f247700d8a01434b30a19ec7ee5255515fc234bb5e
 - id: Todo
   name: Todo
-  version: 1.9.3
-  date: '2026-12-07 10:02:44'
+  version: 1.10.0
+  date: '2026-12-15 12:32:57'
   path: https://allisless0.gitlab.io/stash-plugins/main/Todo.zip
-  sha256: ac3b8e573f68a51c34ec99719c0d065a819b0dffb2753089bdd92282bf030af9
+  sha256: 94191bf408d1a48577841aac910cb266c0762c3a93478dae9e1631a15d1d4d30
   metadata:
     description: A simple task list behind a Todo button in the top bar. Tasks link
       to the scene, performer, studio, tag, gallery or group (movie) page you wrote
