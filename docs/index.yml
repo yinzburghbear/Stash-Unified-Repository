@@ -63,7 +63,7 @@
   version: 3.3.0-0390334
   date: 2026-12-08 20:56:47
   path: https://ordureconnoisseur.github.io/plugins/main/advancedRating.zip
-  sha256: 9b317c7c68e74a9aa13a906e3cf22959e6f02139df42bb1e418a48beee7cb233
+  sha256: 619a3744fa7ca622f0b3a0c230e429ac5366b4546e56b8feef6d47fb6153010d
 - id: stashAppAdvancedRating
   name: Advanced Rating System
   metadata:
@@ -244,7 +244,7 @@
   version: 0.14.3-581fac0
   date: 2026-12-09 21:13:43
   path: https://ordureconnoisseur.github.io/plugins/main/binge.zip
-  sha256: f72faf6ec9ae75ec456713c48babbba2ca537b7cfbcaa8923912a83012f9d184
+  sha256: 8ff1228c3b4e4813e1b010f291e25c0f050a5ce667a1346fc96007c9439da8fe
 - id: bracketTags
   name: Bracket Tags
   metadata:
@@ -1904,7 +1904,7 @@
   version: 0.8.0-f3d0b57
   date: 2026-12-16 08:48:15
   path: https://mrtoadx.github.io/MRStashRepository/main/MRStashDeviceAuth.zip
-  sha256: f850d4b46907b402e7c3266067533843cf7b157b91a42d7f68d3323e7a64178d
+  sha256: a5e7d8d92ef1bcf4dbe94311d266c9e990f18993390880197f02b310d00d47a9
 - id: MRStashDupManager
   name: MRStashDupManager
   metadata:
@@ -1912,7 +1912,7 @@
   version: 1.1.0-3a949ff
   date: 2026-11-15 19:31:57
   path: https://mrtoadx.github.io/MRStashRepository/main/MRStashDupManager.zip
-  sha256: f8cefa62281df353767f5835ffef58751826554c345f7536f5d6fb9c3b849407
+  sha256: 3240cd3bd9b640577bd14d2fffb6f2d2464722efba924460ac4159795eea5564
 - id: MRStashSanitize
   name: MRStashSanitize
   metadata:
@@ -1920,7 +1920,7 @@
   version: 1.0.0-110f053
   date: 2026-10-27 03:15:15
   path: https://mrtoadx.github.io/MRStashRepository/main/MRStashSanitize.zip
-  sha256: 6b6de5cba1f08d3ca0e603daef8afef431f552291f383237d859687205801270
+  sha256: c3d66715b1e3553f4cd69bc9c71a90f4573ba9808fe084f8e0ed4bb69f496dca
 - id: MRStashTranscode
   name: MRStashTranscode
   metadata:
@@ -1929,17 +1929,19 @@
   version: 1.3.0-110f053
   date: 2026-10-27 03:15:15
   path: https://mrtoadx.github.io/MRStashRepository/main/MRStashTranscode.zip
-  sha256: 11b2ecd12bc34daba7d3e5af1b81303f9fa987f6b3b5f79e4bb92ee5ab5153f2
+  sha256: 625c16913827eb0f7103b6735e27e511e4f7fd256958d0ffb67dcd3d4457e940
 - id: MRStashVRTagger
   name: MRStashVRTagger
   metadata:
-    description: Audits scenes for the "Virtual Reality" tag based on aspect ratio.
-      Wide videos should be tagged; tagged videos that aren't wide enough get flagged
-      for removal.
-  version: 1.0.0-0ea3875
-  date: 2026-12-12 19:28:44
+    description: Audits scenes for the "Virtual Reality" tag. A scene with an MRStash
+      format tag (VR180, VR180TB, VR180Fisheye, VR360, VR360TB, VR360Mono) is VR and
+      one with a flat format tag (3D-SBS-Half, 3D-SBS-Full, Flat) isn't, whatever
+      its aspect; otherwise wide videos should be tagged and tagged videos that aren't
+      wide enough get flagged for removal.
+  version: 1.1.0-58f1b6d
+  date: 2026-12-17 12:49:12
   path: https://mrtoadx.github.io/MRStashRepository/main/MRStashVRTagger.zip
-  sha256: 67b944b82be7d27d11c5b49a3fe16e5f7f4f6fae0b21770873887e9eb7b200f8
+  sha256: 228924c0b451d94d897b314103ec2d1ca59a2ac7b58dca600ad6a06df7413aa6
 - id: MyStashTheme
   name: My Stash Theme
   metadata:
@@ -2666,16 +2668,16 @@
   version: 0.5.2-4714d1d
   date: 2026-08-24 13:52:52
   path: https://ordureconnoisseur.github.io/plugins/main/refract-cards.zip
-  sha256: a2598c6bd9dec491432c925795ca1404225988dcd387acc29e944640b126a9cf
+  sha256: 026eb69a3628df13a77518e702521bde943bb71c5fdcfb8441334e5e112ae7aa
 - id: refract
   name: Refract Theme
   metadata:
     description: Liquid-glass theme for Stash. Frosted glass panels, floating navbar,
       dark base, configurable accent.
-  version: 1.29.3-59d1981
-  date: 2026-12-15 19:25:19
+  version: 1.29.4-a5e56a5
+  date: 2026-12-16 22:08:58
   path: https://ordureconnoisseur.github.io/plugins/main/refract.zip
-  sha256: a5c7a0290b45472eb792b3513fbd48d0d85b00d2de7c39459b6fa406a786bed7
+  sha256: db3a23b06e6c503f1baf3be7f45a2304957e0d1ebf03027ecc7ce4f443d921a4
 - id: untagRedundantTags
   name: Remove redundant parent tags from tagged objects
   metadata:
@@ -3973,7 +3975,7 @@
   version: 3.19.1-e722913
   date: 2026-12-12 12:57:30
   path: https://ordureconnoisseur.github.io/plugins/main/multiView.zip
-  sha256: fad46955e1f00808b7e1fae6a892f1ebb2a5cd8f9ad3d482a121b36cf0296b94
+  sha256: e85a4264ddbe52c84b0acbfabd5402759eac66cbc599d8c7221ad8a55deae612
 - id: stashNewPerformerFilterButton
   name: Stash New Performer Filter Button
   metadata:
@@ -4553,10 +4555,10 @@
   name: StashGifs
   metadata:
     description: Social Media style browsing experience
-  version: 11.7.0
-  date: '2026-12-16 17:34:09'
-  path: https://github.com/evolite/stashgifs/releases/download/v11.7.0/stashgifs.zip
-  sha256: 33f46d3bcbddfd95fe38a79c8f2bab50769bd95bb97f29fde362cb34f9c6d478
+  version: 11.10.0
+  date: '2026-12-17 13:58:17'
+  path: https://github.com/evolite/stashgifs/releases/download/v11.10.0/stashgifs.zip
+  sha256: 1bc360decb780e0d3a11907fe2102874380abf8fa1199318dd39c91c3b35a8e6
 - id: stashlist-sync
   name: stashlist-sync
   metadata:
@@ -4570,10 +4572,10 @@
   metadata:
     description: Performer suggestions, visual search, text reading, similar items
       and duplicates for your Stash library (used by StashGifs)
-  version: 0.32.0
-  date: '2026-12-16 10:31:46'
-  path: https://github.com/evolite/stashnet/releases/download/v0.32.0/stashnet.zip
-  sha256: 59c1ed4633fa36c6c69d82f6355d4e406f67182bde221c493eed2e6b99948030
+  version: 0.34.1
+  date: '2026-12-17 14:57:38'
+  path: https://github.com/evolite/stashnet/releases/download/v0.34.1/stashnet.zip
+  sha256: 99f97a8259cf50412456bcaefe3dbc5ce72fe9d8339edfe2311216cb1aa2d418
 - id: stashNewPerformerScenes
   name: stashNewPerformerScenes
   metadata:
