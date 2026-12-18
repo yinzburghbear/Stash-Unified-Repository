@@ -544,10 +544,10 @@
   metadata:
     description: Finds the best copies of your content, using machine learning (needs
       StashNet)
-  version: 0.5.2
-  date: '2026-12-16 10:31:25'
-  path: https://github.com/evolite/deduplicatorrr/releases/download/v0.5.2/deduplicatorrr.zip
-  sha256: 177c2a56589672be770c67473c65cd55d679850081e6df1c9674787f6cb007c9
+  version: 0.5.3
+  date: '2026-12-17 19:10:38'
+  path: https://github.com/evolite/deduplicatorrr/releases/download/v0.5.3/deduplicatorrr.zip
+  sha256: 1221df4d4a2e9df99575779ef38c4b7b4ab765b202139900efae93e0deca44aa
 - id: defaultDataForPath
   name: Default Data For Path
   metadata:
@@ -826,7 +826,7 @@
   version: 1.0-86477c5
   date: 2026-12-15 03:41:26
   path: https://sanjiswe.github.io/plugins/main/edgestats.zip
-  sha256: c75f85534ba2765682a54008757fc233b0b4aaa3ee869590a8951009e10a0b0b
+  sha256: d76bfddba2eaa0674f3cbbb9c2edf9e478198e34bb3e5c9a6dc7d3e54fa2baf3
 - id: EditTagsOverhaul
   name: Edit Tags Overhaul
   metadata:
@@ -1901,35 +1901,35 @@
     description: VR headset device pairing and authenticated stream proxy for Stash.
       Pairs headsets via a short-lived numeric code, issues UUID device tokens, and
       proxies both GraphQL and video streams so your API key never leaves the server.
-  version: 0.8.0-f3d0b57
-  date: 2026-12-16 08:48:15
+  version: 0.8.0-69ce096
+  date: 2026-12-18 12:27:32
   path: https://mrtoadx.github.io/MRStashRepository/main/MRStashDeviceAuth.zip
-  sha256: a5e7d8d92ef1bcf4dbe94311d266c9e990f18993390880197f02b310d00d47a9
+  sha256: 6ed71fa4eb07a2b0a785f6e2126a4692feb5d04d853d316a15e65e3e49180ba0
 - id: MRStashDupManager
   name: MRStashDupManager
   metadata:
     description: ''
-  version: 1.1.0-3a949ff
-  date: 2026-11-15 19:31:57
+  version: 1.1.0-69ce096
+  date: 2026-12-18 12:27:32
   path: https://mrtoadx.github.io/MRStashRepository/main/MRStashDupManager.zip
-  sha256: 3240cd3bd9b640577bd14d2fffb6f2d2464722efba924460ac4159795eea5564
+  sha256: 248b01c2618fa8d47d556a944d2e3440e9b602df48605124ad060a7319a3174a
 - id: MRStashSanitize
   name: MRStashSanitize
   metadata:
     description: Detects tag-like tokens in filenames (_BigAss,
-  version: 1.0.0-110f053
-  date: 2026-10-27 03:15:15
+  version: 1.0.0-69ce096
+  date: 2026-12-18 12:27:32
   path: https://mrtoadx.github.io/MRStashRepository/main/MRStashSanitize.zip
-  sha256: c3d66715b1e3553f4cd69bc9c71a90f4573ba9808fe084f8e0ed4bb69f496dca
+  sha256: 6fb45fde1fc72c0a5dc2a57719e0c9ebb3f8ac51a4b69e89b294bdf029e6f524
 - id: MRStashTranscode
   name: MRStashTranscode
   metadata:
     description: Transcodes h264 scenes to h265. Adds a codec badge to scene pages
       with a one-click transcode workflow.
-  version: 1.3.0-110f053
-  date: 2026-10-27 03:15:15
+  version: 1.3.0-69ce096
+  date: 2026-12-18 12:27:32
   path: https://mrtoadx.github.io/MRStashRepository/main/MRStashTranscode.zip
-  sha256: 625c16913827eb0f7103b6735e27e511e4f7fd256958d0ffb67dcd3d4457e940
+  sha256: 490c5125b990a9158423f39373734ff03a3549719691f6caba980f4e7c0435ef
 - id: MRStashVRTagger
   name: MRStashVRTagger
   metadata:
@@ -1938,10 +1938,10 @@
       one with a flat format tag (3D-SBS-Half, 3D-SBS-Full, Flat) isn't, whatever
       its aspect; otherwise wide videos should be tagged and tagged videos that aren't
       wide enough get flagged for removal.
-  version: 1.1.0-58f1b6d
-  date: 2026-12-17 12:49:12
+  version: 1.1.0-69ce096
+  date: 2026-12-18 12:27:32
   path: https://mrtoadx.github.io/MRStashRepository/main/MRStashVRTagger.zip
-  sha256: 228924c0b451d94d897b314103ec2d1ca59a2ac7b58dca600ad6a06df7413aa6
+  sha256: 06c57cfbbd83824a804f698a07d050248196ad4f5a8526c738f14768b04d94c3
 - id: MyStashTheme
   name: My Stash Theme
   metadata:
@@ -1992,7 +1992,7 @@
   version: 1.0-133dc9d
   date: 2026-11-01 21:46:13
   path: https://sanjiswe.github.io/plugins/main/nnnstats.zip
-  sha256: ee0bd22550afb7ed848f9176cf416d157bcf9dcc46caae9cbc69d5bafec5169f
+  sha256: 8cc1a6a5dcc3b0064dce61b32b757cc30b67ce51c80180afb067ef0d57cb9beb
 - id: no-autotag
   name: no-autotag
   metadata:
@@ -2033,15 +2033,15 @@
   version: 0.3-af4de7b
   date: 2026-10-19 19:20:40
   path: https://sanjiswe.github.io/plugins/main/ocheevs.zip
-  sha256: 3ea093135da91877d6658f8ceb5d0d8660852276cb12025d2ff75d4ec8083814
+  sha256: 5ff97587e007e3d715f47423d8a0078155ef6e2255f4e0270fecd75ce98db64b
 - id: ostats
   name: O Stats
   metadata:
     description: Adds O stats to the stats page
-  version: 2.4-3e012cf
-  date: 2026-12-15 03:40:04
+  version: 2.5-0a0f9d1
+  date: 2026-12-17 21:21:05
   path: https://sanjiswe.github.io/plugins/main/ostats.zip
-  sha256: 304858be4c962446e1fa804d3e09160135f293dc52171ae7f4ef612780b79672
+  sha256: ee8047c8d98f046759d87c3336a8b31b2686508594226f20899cc93816dab635
 - id: oStatsI18n
   name: O Stats I18n
   metadata:
@@ -4555,10 +4555,10 @@
   name: StashGifs
   metadata:
     description: Social Media style browsing experience
-  version: 11.10.0
-  date: '2026-12-17 13:58:17'
-  path: https://github.com/evolite/stashgifs/releases/download/v11.10.0/stashgifs.zip
-  sha256: 1bc360decb780e0d3a11907fe2102874380abf8fa1199318dd39c91c3b35a8e6
+  version: 11.12.0
+  date: '2026-12-18 14:59:09'
+  path: https://github.com/evolite/stashgifs/releases/download/v11.12.0/stashgifs.zip
+  sha256: 1d5c9cf485447e8872afa80ba641f77cdf8c1e3bb298b6fe4b01932b5fd699a7
 - id: stashlist-sync
   name: stashlist-sync
   metadata:
@@ -4572,10 +4572,10 @@
   metadata:
     description: Performer suggestions, visual search, text reading, similar items
       and duplicates for your Stash library (used by StashGifs)
-  version: 0.34.1
-  date: '2026-12-17 14:57:38'
-  path: https://github.com/evolite/stashnet/releases/download/v0.34.1/stashnet.zip
-  sha256: 99f97a8259cf50412456bcaefe3dbc5ce72fe9d8339edfe2311216cb1aa2d418
+  version: 0.37.0
+  date: '2026-12-18 14:55:34'
+  path: https://github.com/evolite/stashnet/releases/download/v0.37.0/stashnet.zip
+  sha256: 3b097737fe7fe3afeeab0bb5be873485ea52d25a9e45dbb2d697a04e2d8ab009
 - id: stashNewPerformerScenes
   name: stashNewPerformerScenes
   metadata:
