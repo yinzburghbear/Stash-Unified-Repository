@@ -1,7 +1,7 @@
 {
   "sources_total": 100,
   "sources_working": 92,
-  "packages": 567,
+  "packages": 569,
   "failed": [
     {
       "url": "https://atreemandork.github.io/index.yml",

@@ -544,10 +544,10 @@
   metadata:
     description: Finds the best copies of your content, using machine learning (needs
       StashNet)
-  version: 0.5.3
-  date: '2026-12-17 19:10:38'
-  path: https://github.com/evolite/deduplicatorrr/releases/download/v0.5.3/deduplicatorrr.zip
-  sha256: 1221df4d4a2e9df99575779ef38c4b7b4ab765b202139900efae93e0deca44aa
+  version: 0.5.5
+  date: '2026-12-20 08:20:19'
+  path: https://github.com/evolite/deduplicatorrr/releases/download/v0.5.5/deduplicatorrr.zip
+  sha256: dc9992fc5fe432f109ecf2c2c4d82bee0739a97f5b2e5d27e7f008ce8b675682
 - id: defaultDataForPath
   name: Default Data For Path
   metadata:
@@ -1902,35 +1902,67 @@
     description: VR headset device pairing and authenticated stream proxy for Stash.
       Pairs headsets via a short-lived numeric code, issues UUID device tokens, and
       proxies both GraphQL and video streams so your API key never leaves the server.
-  version: 0.9.0-020356a
-  date: 2026-12-19 05:31:07
+  version: 0.12.0-24cdddf
+  date: 2026-12-20 09:32:36
   path: https://mrtoadx.github.io/MRStashRepository/main/MRStashDeviceAuth.zip
-  sha256: f8c03e3993f4f575d50b8c01fc55e22caed463dce3f49f6e6ea7f36d160a0d3f
+  sha256: 539db4d6a8763f02214fa85ba562d35cb648244dde7f5a1c5747fee8213d2231
 - id: MRStashDupManager
   name: MRStashDupManager
   metadata:
-    description: ''
-  version: 1.1.0-69ce096
-  date: 2026-12-18 12:27:32
+    description: Detect duplicate scenes using Stash's built-in perceptual-hash (phash)
+      matching and review them side-by-side to keep the best copy and delete or remove
+      the rest.
+  version: 1.2.0-60d7c12
+  date: 2026-12-19 17:48:07
   path: https://mrtoadx.github.io/MRStashRepository/main/MRStashDupManager.zip
-  sha256: 87e08c76d69cde95f8687af0d41725840f6ca860ab1526a14bdda6a00501766f
+  sha256: 6ecb07160ad6489ea07218a8bb63532f870c6cc9d27a005fd0b8053906d3ce57
+- id: MRStashHub
+  name: MRStashHub
+  metadata:
+    description: Puts the MRStash plugins behind one MRStash logo button in the navbar.
+      Each installed MRStash plugin (Sanitize, Transcode, VR Tagger, DupManager, DeviceAuth,
+      Sourcerer) becomes an entry in its menu and opens its own window from there
+      instead of adding its own icon. Without this plugin they keep their own icons.
+  version: 1.0.1-514cdf7
+  date: 2026-12-20 02:35:00
+  path: https://mrtoadx.github.io/MRStashRepository/main/MRStashHub.zip
+  sha256: 707a2c5f2434945f40df213300f8c27a809de65726e9ec4b47a27eb53f101cac
 - id: MRStashSanitize
   name: MRStashSanitize
   metadata:
-    description: Detects tag-like tokens in filenames (_BigAss,
-  version: 1.1.0-020356a
-  date: 2026-12-19 05:31:07
+    description: 'Detects tag-like tokens in filenames (_BigAss, #BlowJob, CamelCase,
+      etc.), strips them, renames the file, and adds the corresponding Stash tags.
+      Presents a batch review UI before applying any changes. Its Folder Tags tab
+      tags everything under a library folder and can keep tagging new files added
+      there.'
+  version: 1.2.1-ee42ae9
+  date: 2026-12-19 20:00:35
   path: https://mrtoadx.github.io/MRStashRepository/main/MRStashSanitize.zip
-  sha256: 16a637d8ad7d1ef7f6a051d2dafe8650db4e1450f097656e53c62c68bf39b833
+  sha256: 8845108cc506f2c3a18621e4c5d9b642f23711981b8c2a0128dbe2a2a17dd304
+- id: MRStashSourcerer
+  name: MRStashSourcerer
+  metadata:
+    description: Downloads your Civitai collections into library folders over time,
+      and fills scenes from where their files came from. Civitai Info reads the .json
+      sidecars Civitai Collection Sync writes next to each file (title, details, date,
+      code, URLs, creator studio, tags) with a preview before anything is written.
+      Folder Tags tags everything under a library folder and can keep tagging new
+      files added there. Collections sets up and watches the Civitai collection sync
+      (API key, collections, folders, progress, pacing). Open it with the wand button
+      in the navbar.
+  version: 2.4.0-24cdddf
+  date: 2026-12-20 09:32:36
+  path: https://mrtoadx.github.io/MRStashRepository/main/MRStashSourcerer.zip
+  sha256: 3176c9db0aa28c6ccf587b050835ac240ca0ca41c337b5b9fb0fa8c7f9839e30
 - id: MRStashTranscode
   name: MRStashTranscode
   metadata:
     description: Transcodes h264 scenes to h265. Adds a codec badge to scene pages
       with a one-click transcode workflow.
-  version: 1.3.0-69ce096
-  date: 2026-12-18 12:27:32
+  version: 1.5.0-77f61c9
+  date: 2026-12-19 21:02:10
   path: https://mrtoadx.github.io/MRStashRepository/main/MRStashTranscode.zip
-  sha256: 41d2ba4cfd1500d8f81e1a49b7ca594af4a3443f27e87a50c869ccb857219ead
+  sha256: 579b29fa9ef9f79bafb91d709ab15885ab5458babd42f4d24ed7f45671d4fe3a
 - id: MRStashVRTagger
   name: MRStashVRTagger
   metadata:
@@ -1939,10 +1971,10 @@
       one with a flat format tag (3D-SBS-Half, 3D-SBS-Full, Flat) isn't, whatever
       its aspect; otherwise wide videos should be tagged and tagged videos that aren't
       wide enough get flagged for removal.
-  version: 1.1.0-69ce096
-  date: 2026-12-18 12:27:32
+  version: 1.2.0-60d7c12
+  date: 2026-12-19 17:48:07
   path: https://mrtoadx.github.io/MRStashRepository/main/MRStashVRTagger.zip
-  sha256: 83fb0464e6a4b33170012fdcbb208f64e55824d90af005f62e82f12e20e504ac
+  sha256: 1e1fcd5273a714e0393fa94e8bd64143318604d953a75da008814502ab4a7242
 - id: MyStashTheme
   name: My Stash Theme
   metadata:
@@ -4382,10 +4414,10 @@
   metadata:
     description: A TikTok-like vertical scroller interface for Stash. Forked from
       Stash Reels.
-  version: 3.6.0
-  date: 2026-12-15 12:39:15
-  path: https://github.com/secondfolder/stash-tv/releases/download/v3.6.0/stash-tv-3.6.0.zip
-  sha256: d5e5494a933ded75cd8e68bdac7d243b89b90744e2b38ed47d2a4ffc08fe3941
+  version: 3.8.0
+  date: 2026-12-20 08:17:57
+  path: https://github.com/secondfolder/stash-tv/releases/download/v3.8.0/stash-tv-3.8.0.zip
+  sha256: 78bcb4541176a14e32e59472e0e5fcdf1b258f14b17d0a93ee3deec3f2c31895
 - id: stashUIPluginExample
   name: Stash UI Plugin Example
   metadata:
@@ -4556,10 +4588,10 @@
   name: StashGifs
   metadata:
     description: Social Media style browsing experience
-  version: 11.17.0
-  date: '2026-12-19 14:38:43'
-  path: https://github.com/evolite/stashgifs/releases/download/v11.17.0/stashgifs.zip
-  sha256: e994356dee962c38717fc6514f68a0c8fa65e701df3813d9cf0f5cbfd6b4c9b2
+  version: 11.19.1
+  date: '2026-12-19 20:19:17'
+  path: https://github.com/evolite/stashgifs/releases/download/v11.19.1/stashgifs.zip
+  sha256: f81a5692df3a02257d2ea6f6ec2020d79aa4670303989a5722ca69c01d7fc391
 - id: stashlist-sync
   name: stashlist-sync
   metadata:
@@ -4573,10 +4605,10 @@
   metadata:
     description: Performer suggestions, visual search, text reading, similar items
       and duplicates for your Stash library (used by StashGifs)
-  version: 0.37.0
-  date: '2026-12-18 14:55:34'
-  path: https://github.com/evolite/stashnet/releases/download/v0.37.0/stashnet.zip
-  sha256: 3b097737fe7fe3afeeab0bb5be873485ea52d25a9e45dbb2d697a04e2d8ab009
+  version: 0.38.1
+  date: '2026-12-20 08:10:16'
+  path: https://github.com/evolite/stashnet/releases/download/v0.38.1/stashnet.zip
+  sha256: 14347759a642ac0c555cde419fa610045611827b318a13ce7a094069703969ef
 - id: stashNewPerformerScenes
   name: stashNewPerformerScenes
   metadata:
