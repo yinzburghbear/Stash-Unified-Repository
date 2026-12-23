@@ -604,80 +604,81 @@
   sha256: 01011ddcfa693690953e775bd4e2ec93f2c30ec0388eba9fd6f202d5fd768173
 - id: dirtyCaptions
   name: DirtyCaptions
-  version: 1.0.13-e221d44-3b58900fc7a7
-  date: '2026-12-13 17:44:50'
+  version: 1.2.0-78d6e84-9465280d55d8
+  date: '2026-12-23 11:22:21'
   requires:
   - dirtyPlugins
   path: https://dirtyground3.github.io/dirty-plugins/main/dirtyCaptions.zip
-  sha256: b7cd7f5e08c25752b83ede4e7b7dc93447b1939bad8dc62ee9dc97afd71c889f
+  sha256: f39a076756a03504ec4a5959f64e24939a544f940c52e1c709a0ef94a1f139fc
   metadata:
     description: Display embedded text subtitles in the native scene player without
       separate subtitle files.
 - id: extractScenes
   name: DirtyFileExtractor
-  version: 1.0.11-5258ac6-b720b2fdfa47
-  date: '2026-12-05 14:21:44'
+  version: 1.2.0-78d6e84-7f6af978bc8f
+  date: '2026-12-23 11:22:21'
   requires:
   - dirtyPlugins
   path: https://dirtyground3.github.io/dirty-plugins/main/extractScenes.zip
-  sha256: a5802c416508f455e683127ad2de965ba235a45ad864a4d343ec3585959d90b1
+  sha256: 9cc00ac969f891654ca94c0c8dc234ab005d853403b258f34dff72b9a4883a5a
   metadata:
     description: Copy selected scene and image files or extract selected marker clips
       into a separate folder without changing the originals.
 - id: multiscreen
   name: DirtyMultiscreen
-  version: 1.1.7-d2399df-d8e18479e13f
-  date: '2026-12-12 14:40:44'
+  version: 1.2.1-c85f634-2b3ebc72e700
+  date: '2026-12-23 12:15:46'
   requires:
   - dirtyPlugins
   path: https://dirtyground3.github.io/dirty-plugins/main/multiscreen.zip
-  sha256: e3686a245b99dcfebc5804b3fdcc77841b46210abe0c1dac6574939e91e78de7
+  sha256: 6aad303c139eff42f5df2fb08c9b58faf5e8c0baa9891a1cf3fb42f65d4a7fff
   metadata:
     description: Immersive multiscreen scene playback grid for Stash.
 - id: dirtyPlugins
   name: DirtyPlugins
-  version: 1.0.27-e221d44-413197cd07e9
-  date: '2026-12-13 17:44:50'
+  version: 1.2.0-78d6e84-9aaa28cd04c7
+  date: '2026-12-23 11:22:21'
   path: https://dirtyground3.github.io/dirty-plugins/main/dirtyPlugins.zip
-  sha256: 0dde8ad7bab9adf3e9f9d071a9ad6e325c5b7555107047a1bc6faa74f0a0cb80
+  sha256: 4261eb9f0329402eafc13d9b89e76f417941bfded666ec2cbc7686036c22ccfe
   metadata:
     description: Required runtime and settings page for Dirty plugins. Install DirtyStats,
       DirtyRank or another Dirty plugin with it; on its own it adds only a settings
       link.
 - id: dirtyRank
   name: DirtyRank
-  version: 1.1.7-e221d44-b124481fba4c
-  date: '2026-12-13 17:44:50'
+  version: 1.2.0-78d6e84-061723681328
+  date: '2026-12-23 11:22:21'
   requires:
   - dirtyPlugins
   path: https://dirtyground3.github.io/dirty-plugins/main/dirtyRank.zip
-  sha256: bd642b0d68311a7dace0a52bc4a68e26fd0e6922c6d6ab79e25a04f32afc470c
+  sha256: f0a19d69641cf21f94d8310fef0c07850081991f6b898e72b32e3d83da61cbd4
   metadata:
     description: Rank performers through category-based head-to-head battles, with
       one verdict per pair and ratings fitted to every verdict.
 - id: dirtyStats
   name: DirtyStats
-  version: 1.0.16-e750cf9-75cfab57e8a8
-  date: '2026-12-05 13:51:26'
+  version: 1.2.0-78d6e84-1738d2004116
+  date: '2026-12-23 11:22:21'
   requires:
   - dirtyPlugins
   path: https://dirtyground3.github.io/dirty-plugins/main/dirtyStats.zip
-  sha256: 1f97a8e6370592d71f9ffca23ea3200c0bf8a8e16ff8881d6478763965bfb442
+  sha256: 6446602f9cc7e5969a8fedb67cd9c440dec6435445b13f4f9440075abb00f239
   metadata:
     description: Build a customizable statistics dashboard with performer cards and
       explore origins, growth, ages, ratings, viewing concentration, efficiency, studios,
       tags, birthdays and cast connections.
 - id: dirtyTasks
   name: DirtyTasks
-  version: 1.0.16-e221d44-ba586506a345
-  date: '2026-12-13 17:44:50'
+  version: 1.2.0-78d6e84-759708938608
+  date: '2026-12-23 11:22:21'
   requires:
   - dirtyPlugins
   path: https://dirtyground3.github.io/dirty-plugins/main/dirtyTasks.zip
-  sha256: a24f14aeb1efa38cb60097e9927f95352a00681e7bf4585535f3f53917c9c215
+  sha256: 6471662e606cba50126e62f21b8892f8b790040d2806c4e24f865a36c1b1211f
   metadata:
     description: Organize scene files, create additional encoded versions, update
-      tags from a selected tagger, and back up library data.
+      scene tags and performer details from a stash-box source, and back up library
+      data.
 - id: discordPresence
   name: Discord Presence
   metadata:
@@ -2807,10 +2808,10 @@
   metadata:
     description: Computes a freshness score for scenes and performers into custom
       fields.
-  version: 0.3.0-55c1cb2
-  date: 2026-06-15 08:04:38
+  version: 0.4.1-5c00baa
+  date: 2026-12-23 04:01:14
   path: https://espionage9248.github.io/Restash/restash.zip
-  sha256: 8aa124d99bcb1b2df1a516f72f715fe1e57880d8ee0e660b8e9af7b6fba7b3e8
+  sha256: 3e6a1c28e0085953e99b7485bfb947c20ec0b7e3452a1a2046282bdcba377f23
 - id: role-tagger
   name: Role Tagger
   metadata:
@@ -4279,10 +4280,10 @@
   name: Stash Sense
   metadata:
     description: ML-powered performer identification and library curation for Stash
-  version: 0.1.3-beta.20-c2392bc
-  date: 2026-12-07 14:54:51
+  version: 0.1.3-beta.21-2912738
+  date: 2026-12-23 07:04:42
   path: https://carrotwaxr.github.io/stash-sense/plugin/stash-sense.zip
-  sha256: 30ca0d7a2eb5a316f7e00c2f43564d4c16316c37ae74f97b814da1598ce9d95a
+  sha256: 2f8e56f19dddafc00bf0c94355ccaaaf3e795a2e362cb798506bb1933a06f5d4
 - id: stash-sense2
   name: Stash Sense 2
   version: 0.41.1
@@ -4620,10 +4621,10 @@
   metadata:
     description: Performer suggestions, visual search, text reading, similar items
       and duplicates for your Stash library (used by StashGifs)
-  version: 0.39.0
-  date: '2026-12-21 09:30:44'
-  path: https://github.com/evolite/stashnet/releases/download/v0.39.0/stashnet.zip
-  sha256: 9a3fbade85c5b32a3cb601fec5b695fc44606d3b1d0a83cf42659d46c6f1d013
+  version: 0.41.0
+  date: '2026-12-22 21:52:55'
+  path: https://github.com/evolite/stashnet/releases/download/v0.41.0/stashnet.zip
+  sha256: 37f38a31d42701b489f4c93636b75ceed6051f738554ba7e7eea259d27e8680a
 - id: stashNewPerformerScenes
   name: stashNewPerformerScenes
   metadata:
@@ -4978,6 +4979,14 @@
   date: 2025-03-08 20:46:07
   path: https://feederbox826.github.io/plugins/main/tagger-img-res.zip
   sha256: 3232c3e33f96811ee324d373107fcd0f52c5b97d7708af17facd0ee90b6d09d1
+- id: tagreviewer
+  name: TagReviewer
+  metadata:
+    description: Keep or take off the tags that look wrong, one at a time (needs StashNet)
+  version: 0.2.0
+  date: '2026-12-22 21:53:48'
+  path: https://github.com/evolite/tagreviewer/releases/download/v0.2.0/tagreviewer.zip
+  sha256: 161b374f0e538f51864f48bb1bc0b43933b2cf470ae9f92e68755ec8aae59ac7
 - id: tagsPanel
   name: Tags Panel
   metadata:

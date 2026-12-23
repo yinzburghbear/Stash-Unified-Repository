@@ -1,7 +1,7 @@
 {
-  "sources_total": 100,
+  "sources_total": 101,
   "sources_working": 92,
-  "packages": 570,
+  "packages": 571,
   "failed": [
     {
       "url": "https://atreemandork.github.io/index.yml",
@@ -10,6 +10,10 @@
     {
       "url": "https://dude-stash.github.io/ultimate-stash-plugins/main/index.yml",
       "error": "404 Client Error: Not Found for url: https://dude-stash.github.io/ultimate-stash-plugins/main/index.yml"
+    },
+    {
+      "url": "https://functioneel.github.io/reddit-stash-suite/main/index.yml",
+      "error": "404 Client Error: Not Found for url: https://functioneel.github.io/reddit-stash-suite/main/index.yml"
     },
     {
       "url": "https://imerilaner.github.io/stashapp-plugins/main/index.yml",
