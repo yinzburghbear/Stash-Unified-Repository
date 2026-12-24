@@ -636,10 +636,10 @@
     description: Immersive multiscreen scene playback grid for Stash.
 - id: dirtyPlugins
   name: DirtyPlugins
-  version: 1.2.0-78d6e84-9aaa28cd04c7
-  date: '2026-12-23 11:22:21'
+  version: 1.2.1-1fa0f5d-39948482f295
+  date: '2026-12-24 12:47:44'
   path: https://dirtyground3.github.io/dirty-plugins/main/dirtyPlugins.zip
-  sha256: 4261eb9f0329402eafc13d9b89e76f417941bfded666ec2cbc7686036c22ccfe
+  sha256: b96b213caafc1f008341574c7b1df45bdb7676bcdfdc1bd0a1cfec99ed75fb7e
   metadata:
     description: Required runtime and settings page for Dirty plugins. Install DirtyStats,
       DirtyRank or another Dirty plugin with it; on its own it adds only a settings
@@ -657,16 +657,16 @@
       one verdict per pair and ratings fitted to every verdict.
 - id: dirtyStats
   name: DirtyStats
-  version: 1.2.0-78d6e84-1738d2004116
-  date: '2026-12-23 11:22:21'
+  version: 1.2.2-ac4d3b5-d96bc9e060f5
+  date: '2026-12-24 13:36:32'
   requires:
   - dirtyPlugins
   path: https://dirtyground3.github.io/dirty-plugins/main/dirtyStats.zip
-  sha256: 6446602f9cc7e5969a8fedb67cd9c440dec6435445b13f4f9440075abb00f239
+  sha256: 226bbdaa9ca5bf85d9380d2595e8b1c0e0738820ae497482c7f23db30774c8ac
   metadata:
-    description: Build a customizable statistics dashboard with performer cards and
-      explore origins, growth, ages, ratings, viewing concentration, efficiency, studios,
-      tags, birthdays and cast connections.
+    description: Build a customizable statistics dashboard with highlights, a yearly
+      rewind, play activity, growth, ages, ratings, studios, tags, cast connections
+      and comparisons with StashDB.
 - id: dirtyTasks
   name: DirtyTasks
   version: 1.2.0-78d6e84-759708938608
@@ -1910,6 +1910,18 @@
       to, then makes the ready ones in one go: covers, details, numbered scenes. Fills
       in your existing movies. Adds chapters to full-movie files. Big jobs run in
       the background. Everything can be undone.'
+- id: MRStashColdStorage
+  name: MRStashColdStorage
+  metadata:
+    description: Cold storage for a Stash library folder on a NAS. Open Cold Storage
+      (MRStash menu or the navbar icon) and enter the NAS network path, user, password
+      and the folder to store. Sync uploads new and changed files and downloads files
+      from the storage, compressed. On the NAS everything is encrypted and under opaque
+      names. An encrypted ZFS dataset on the Stash host works too (Advanced).
+  version: 1.1.0-b250cc1
+  date: 2026-12-24 05:46:54
+  path: https://mrtoadx.github.io/MRStashRepository/main/MRStashColdStorage.zip
+  sha256: 5fc8ee9be78b551b3732c6a4d23c33d396a76850dbee49ee9011da7115ce5508
 - id: MRStashDeviceAuth
   name: MRStashDeviceAuth
   metadata:
@@ -1919,7 +1931,7 @@
   version: 0.14.0-4d7512f
   date: 2026-12-22 13:50:30
   path: https://mrtoadx.github.io/MRStashRepository/main/MRStashDeviceAuth.zip
-  sha256: 1c7e695684c012d79cc89eeb36ca23fcbcb66cc8894db9dac4f23ad75d9124cb
+  sha256: d0c181a03af58aaefb03d2b18f3b548895f03c7fba655784eabb6bc49cfc10ab
 - id: MRStashDupManager
   name: MRStashDupManager
   metadata:
@@ -1929,7 +1941,7 @@
   version: 1.2.0-60d7c12
   date: 2026-12-19 17:48:07
   path: https://mrtoadx.github.io/MRStashRepository/main/MRStashDupManager.zip
-  sha256: bb9585a61295bfa91e30b4a35a3557bdd980c99efa26cfe33f1d8c32ce6c529d
+  sha256: e809a5825d2c20db96f49a73e193c1ac9010ec534742853cd48f74bf083e4bde
 - id: MRStashHub
   name: MRStashHub
   metadata:
@@ -1937,10 +1949,10 @@
       Each installed MRStash plugin (Sanitize, Transcode, VR Tagger, DupManager, DeviceAuth,
       Sourcerer) becomes an entry in its menu and opens its own window from there
       instead of adding its own icon. Without this plugin they keep their own icons.
-  version: 1.0.1-514cdf7
-  date: 2026-12-20 02:35:00
+  version: 1.0.1-8e72e8a
+  date: 2026-12-24 05:31:50
   path: https://mrtoadx.github.io/MRStashRepository/main/MRStashHub.zip
-  sha256: bf3c21205e45d712a0bfdb3f60241848b3947bc3c24475c9b16346cc16b80f73
+  sha256: b7edded29a758713961437f2b0130db5531798a76dc03545158054005d5c37c5
 - id: MRStashSanitize
   name: MRStashSanitize
   metadata:
@@ -1952,7 +1964,7 @@
   version: 1.2.1-ee42ae9
   date: 2026-12-19 20:00:35
   path: https://mrtoadx.github.io/MRStashRepository/main/MRStashSanitize.zip
-  sha256: 11a5e191e121df3d2315448f6a8859717b0120ce3c900d7aef8f45a7aa810a1e
+  sha256: a9d42fbd3443e434f2e7a14ac6bb7d897dfb69c844c73138d0a686a48cfa7a38
 - id: MRStashSourcerer
   name: MRStashSourcerer
   metadata:
@@ -1964,10 +1976,10 @@
       files added there. Collections sets up and watches the Civitai collection sync
       (API key, collections, folders, progress, pacing). Open it with the wand button
       in the navbar.
-  version: 2.7.0-4d7512f
-  date: 2026-12-22 13:50:30
+  version: 2.8.0-bf6adef
+  date: 2026-12-24 02:27:08
   path: https://mrtoadx.github.io/MRStashRepository/main/MRStashSourcerer.zip
-  sha256: 032eb0538e8b7f4821723147e4736221c424ad99ceb98dc07ff73103a63c5a6e
+  sha256: a3b9ba57356ccf6bc000123e48ad3179723035ff1dc6da92634b11bf2058b314
 - id: MRStashTranscode
   name: MRStashTranscode
   metadata:
@@ -1976,7 +1988,7 @@
   version: 1.5.0-77f61c9
   date: 2026-12-19 21:02:10
   path: https://mrtoadx.github.io/MRStashRepository/main/MRStashTranscode.zip
-  sha256: b5c2f6c3a707b722bf42e43f3520baa15d2c55e25214f5890ab15aea953c6394
+  sha256: 6bc21a58ff565e89b5711ee457564f03e12b412a518a5c20f234d6a792c8b1b6
 - id: MRStashVRTagger
   name: MRStashVRTagger
   metadata:
@@ -1988,7 +2000,7 @@
   version: 1.2.0-60d7c12
   date: 2026-12-19 17:48:07
   path: https://mrtoadx.github.io/MRStashRepository/main/MRStashVRTagger.zip
-  sha256: 0610c8825841bc1768727167f1b1efbdc95e4339dc4f53deb314e40e2912fdf7
+  sha256: 8e4658b837d7fb6632a11c2ca09de6e513fd12fa5ff1adb489b9990ea3cd9ba1
 - id: MyStashTheme
   name: My Stash Theme
   metadata:
@@ -2808,10 +2820,10 @@
   metadata:
     description: Computes a freshness score for scenes and performers into custom
       fields.
-  version: 0.4.1-5c00baa
-  date: 2026-12-23 04:01:14
+  version: 0.5.0-c3b1124
+  date: 2026-12-23 04:22:38
   path: https://espionage9248.github.io/Restash/restash.zip
-  sha256: 3e6a1c28e0085953e99b7485bfb947c20ec0b7e3452a1a2046282bdcba377f23
+  sha256: 49f0ef96c8eacff88cf01317ab2bc7f29e1388eff12aed93aac22ff659115cc4
 - id: role-tagger
   name: Role Tagger
   metadata:
