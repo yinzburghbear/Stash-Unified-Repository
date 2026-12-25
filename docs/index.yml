@@ -354,7 +354,7 @@
   version: 0.1.0-281588e
   date: 2026-03-07 02:53:03
   path: https://kokkeng1.github.io/stash_plugin_custom/ClaudeViewer.zip
-  sha256: 200b3f9fe7673d638a3ea35b88071bd7a721974b5642eb075ae7c9cbac3980f9
+  sha256: d3f2fe9484bcbcd090ff8f7a8b445ba1776a80b68f1ea932fd9e3d69159e8e47
 - id: clean_details
   name: Clean Scene Details
   metadata:
@@ -604,8 +604,8 @@
   sha256: 01011ddcfa693690953e775bd4e2ec93f2c30ec0388eba9fd6f202d5fd768173
 - id: dirtyCaptions
   name: DirtyCaptions
-  version: 1.2.0-78d6e84-9465280d55d8
-  date: '2026-12-23 11:22:21'
+  version: 1.2.0-f089a80-5e76c5b8fdfd
+  date: '2026-12-24 22:41:51'
   requires:
   - dirtyPlugins
   path: https://dirtyground3.github.io/dirty-plugins/main/dirtyCaptions.zip
@@ -615,8 +615,8 @@
       separate subtitle files.
 - id: extractScenes
   name: DirtyFileExtractor
-  version: 1.2.0-78d6e84-7f6af978bc8f
-  date: '2026-12-23 11:22:21'
+  version: 1.2.0-f089a80-f9bda07f1f4d
+  date: '2026-12-24 22:41:51'
   requires:
   - dirtyPlugins
   path: https://dirtyground3.github.io/dirty-plugins/main/extractScenes.zip
@@ -626,8 +626,8 @@
       into a separate folder without changing the originals.
 - id: multiscreen
   name: DirtyMultiscreen
-  version: 1.2.1-c85f634-2b3ebc72e700
-  date: '2026-12-23 12:15:46'
+  version: 1.2.1-f089a80-be9cfba81fa4
+  date: '2026-12-24 22:41:51'
   requires:
   - dirtyPlugins
   path: https://dirtyground3.github.io/dirty-plugins/main/multiscreen.zip
@@ -636,18 +636,54 @@
     description: Immersive multiscreen scene playback grid for Stash.
 - id: dirtyPlugins
   name: DirtyPlugins
-  version: 1.2.1-1fa0f5d-39948482f295
-  date: '2026-12-24 12:47:44'
+  version: 1.2.2-a19759a-5bb7fa20d2f3
+  date: '2026-12-24 22:46:46'
   path: https://dirtyground3.github.io/dirty-plugins/main/dirtyPlugins.zip
-  sha256: b96b213caafc1f008341574c7b1df45bdb7676bcdfdc1bd0a1cfec99ed75fb7e
+  sha256: 2a46ca28a23715b8d83d63e75e1b25422bc89e1e0bbfade82e80760d07e56470
   metadata:
     description: Required runtime and settings page for Dirty plugins. Install DirtyStats,
       DirtyRank or another Dirty plugin with it; on its own it adds only a settings
       link.
+- id: program-dirtyPlugins-linux-arm64
+  name: DirtyPlugins for Linux (ARM)
+  version: f089a80-b3dd4938fad1
+  date: '2026-12-24 22:41:51'
+  path: https://dirtyground3.github.io/dirty-plugins/main/program-dirtyPlugins-linux-arm64.zip
+  sha256: 19805a5cfdf6037f4396eb2c14ec35b4b7248963f83ebf5047d274140bdd3285
+  metadata:
+    description: No need to select this. DirtyPlugins installs it by itself on computers
+      that use it.
+- id: program-dirtyPlugins-linux-amd64
+  name: DirtyPlugins for Linux (Intel/AMD)
+  version: f089a80-b3dd4938fad1
+  date: '2026-12-24 22:41:51'
+  path: https://dirtyground3.github.io/dirty-plugins/main/program-dirtyPlugins-linux-amd64.zip
+  sha256: bc9e495d7308ebee4b64794b769d29f1c3e2fe2f5358f35d749c819d95959dc3
+  metadata:
+    description: No need to select this. DirtyPlugins installs it by itself on computers
+      that use it.
+- id: program-dirtyPlugins-darwin-arm64
+  name: DirtyPlugins for Mac (Apple silicon)
+  version: f089a80-b3dd4938fad1
+  date: '2026-12-24 22:41:51'
+  path: https://dirtyground3.github.io/dirty-plugins/main/program-dirtyPlugins-darwin-arm64.zip
+  sha256: 1c63e258fa58d69de69c24e70228ceaf86305c72f1ec1617af668d0cc7f156b9
+  metadata:
+    description: No need to select this. DirtyPlugins installs it by itself on computers
+      that use it.
+- id: program-dirtyPlugins-darwin-amd64
+  name: DirtyPlugins for Mac (Intel)
+  version: f089a80-b3dd4938fad1
+  date: '2026-12-24 22:41:51'
+  path: https://dirtyground3.github.io/dirty-plugins/main/program-dirtyPlugins-darwin-amd64.zip
+  sha256: 6252046a41a23d5ea824a2c1ee48d2cc86bbbc47c4dcf33914f258aea17b9328
+  metadata:
+    description: No need to select this. DirtyPlugins installs it by itself on computers
+      that use it.
 - id: dirtyRank
   name: DirtyRank
-  version: 1.2.0-78d6e84-061723681328
-  date: '2026-12-23 11:22:21'
+  version: 1.2.0-f089a80-ffb7eb6d7148
+  date: '2026-12-24 22:41:51'
   requires:
   - dirtyPlugins
   path: https://dirtyground3.github.io/dirty-plugins/main/dirtyRank.zip
@@ -657,20 +693,20 @@
       one verdict per pair and ratings fitted to every verdict.
 - id: dirtyStats
   name: DirtyStats
-  version: 1.2.2-ac4d3b5-d96bc9e060f5
-  date: '2026-12-24 13:36:32'
+  version: 1.2.3-f089a80-60449a4282ff
+  date: '2026-12-24 22:41:51'
   requires:
   - dirtyPlugins
   path: https://dirtyground3.github.io/dirty-plugins/main/dirtyStats.zip
-  sha256: 226bbdaa9ca5bf85d9380d2595e8b1c0e0738820ae497482c7f23db30774c8ac
+  sha256: bf20edc3488224b08500dae40834144ed39855c9109bfb94a629c875a29193f8
   metadata:
     description: Build a customizable statistics dashboard with highlights, a yearly
       rewind, play activity, growth, ages, ratings, studios, tags, cast connections
       and comparisons with StashDB.
 - id: dirtyTasks
   name: DirtyTasks
-  version: 1.2.0-78d6e84-759708938608
-  date: '2026-12-23 11:22:21'
+  version: 1.2.0-f089a80-c788bc6c467b
+  date: '2026-12-24 22:41:51'
   requires:
   - dirtyPlugins
   path: https://dirtyground3.github.io/dirty-plugins/main/dirtyTasks.zip
@@ -888,10 +924,10 @@
   metadata:
     description: This plugin adds support for launching videos in external media players
       from scene cards and scene detail pages.
-  version: 1.2.0-ba2208f
-  date: 2026-08-04 05:16:07
+  version: 1.2.1-055aca3
+  date: 2026-12-25 13:43:17
   path: https://esumaka.github.io/stash-plugin-repo/main/external-player-launcher.zip
-  sha256: 41244e8113d14a9e98b9eb18bb1588c524587a03914f8ecf792c0f0eba306822
+  sha256: f1a3549bb8ea5a30da4f9d55822169ed448e9b1d59ff62c7783edb355f5f71af
 - id: extraPerformerInfo
   name: Extra Performer Info
   metadata:
@@ -952,7 +988,7 @@
   version: 1.0-cf5c129
   date: 2026-03-07 07:31:35
   path: https://kokkeng1.github.io/stash_plugin_custom/FilenameAutoTagger.zip
-  sha256: e81130ae06ad5c3baaf5bcdaec2f7acbb3b5e1a18f33384b519718dad5c6aad6
+  sha256: 919e402a6002f8daebff8f6d0652920e524faedb8175a6d412a93a862eb8d0a1
 - id: findFileErrors
   name: Find File Errors
   metadata:
@@ -1300,7 +1336,7 @@
   version: 0.2.0-d7c5d0c
   date: 2026-12-19 13:39:59
   path: https://esumaka.github.io/stash-plugin-repo/main/glide-image-viewer.zip
-  sha256: d9a823c234370e69af31ec51d8dd166cb9bc8489a63b3e9ec7adc6f399c380f8
+  sha256: b4e4ea410ade2241c2bf3f72bc97edaababab86df1a9a4a072742d47c7e56d29
 - id: graphite
   name: Graphite Theme
   metadata:
@@ -1751,7 +1787,7 @@
   version: 1.1.0-01bc932
   date: 2026-12-08 17:29:20
   path: https://kokkeng1.github.io/stash_plugin_custom/kokkengMangaViewer.zip
-  sha256: dc32f1b7cd6ddce267f7a7193c51154d44b461881b57d1fa19a6391ac95d43bd
+  sha256: b98049e8f676130e1a21612b95c99c81cbdeedae66b396f9f166cadfbce162ad
 - id: markerDeleteButton
   name: Marker Delete Button
   metadata:
@@ -3240,7 +3276,7 @@
   version: 1.0.0-df455b4
   date: 2026-03-07 19:25:15
   path: https://kokkeng1.github.io/stash_plugin_custom/SimpleLightbox.zip
-  sha256: cbdaf489097b3cdbfff3ab1cdc9dc139413ebeb7a3b620e79acbc9d03b9c5f58
+  sha256: ff12e46fe0b8cdefd2b215e24b48dc7a5aef6bc41294950c53c81a8dbfc88b5c
 - id: ratingBanners
   name: Simple Rating Banners
   metadata:
@@ -3614,7 +3650,7 @@
   version: 1.1-99d0b31
   date: 2026-12-07 06:03:02
   path: https://kokkeng1.github.io/stash_plugin_custom/softDelete.zip
-  sha256: d2e7fba28737db6fdb2469711057d4663bdec7f3f57cb5da03a9f6a8bf044d04
+  sha256: a8bd3c6a821b08d01871adf3a1f91d71bc07a4777176fa2f4708734de1510ed3
 - id: stashSortPerformerURLs
   name: Sort Performer URLs
   metadata:
@@ -4846,14 +4882,6 @@
   date: 2026-10-03 00:52:05
   path: https://dude-stash.github.io/ultimate-stash-plugins/main/tagImageGrabber.zip
   sha256: 064ebbef65af66f9b401b107879f48643672a1f53fd330f8abbcc60967e01d31
-- id: TagImagesFromGalleries
-  name: Tag Images From Galleries
-  metadata:
-    description: Plugin to tag images from galleries
-  version: 1.0.0
-  date: '2026-06-01 12:25:21'
-  path: https://github.com/Servbot91/Sakotos-Stash-Repo/raw/main/plugins/TagImagesFromGalleries/plugins/tagImagesFromGalleries.zip
-  sha256: 413d15f871a6652fdd6994e8ae405f3b4cb661a1e61e5e3537ed3b9e2847eefb
 - id: tagImagesFromGalleries
   name: Tag Images from Galleries
   metadata:
@@ -4862,6 +4890,14 @@
   date: 2026-05-30 04:14:41
   path: https://stashapp.github.io/CommunityScripts/stable/tagImagesFromGalleries.zip
   sha256: 2c7ccc018cfd98c871d62e70cf58916dc9b23658ea2356e311cda407ac180661
+- id: TagImagesFromGalleries
+  name: Tag Images From Galleries
+  metadata:
+    description: Plugin to tag images from galleries
+  version: 1.0.0
+  date: '2026-06-01 12:25:21'
+  path: https://github.com/Servbot91/Sakotos-Stash-Repo/raw/main/plugins/TagImagesFromGalleries/plugins/tagImagesFromGalleries.zip
+  sha256: 413d15f871a6652fdd6994e8ae405f3b4cb661a1e61e5e3537ed3b9e2847eefb
 - id: tagImagesWithPerfTags
   name: Tag Images From Performer Tags
   metadata:
@@ -5005,10 +5041,10 @@
     description: Replaces the tag display with an interactive badge panel on Scene,
       Gallery, and Image pages. Attached tags are bright; unattached are dim. Click
       to toggle instantly.
-  version: 0.1.0-81dc44c
-  date: 2026-03-08 15:14:11
+  version: 0.1.0-8b39c24
+  date: 2026-12-25 13:15:12
   path: https://kokkeng1.github.io/stash_plugin_custom/tagsPanel.zip
-  sha256: 42380dbee84c94422f71b0fb3eb4317965751cf4a739abae199efdee8aff2f7e
+  sha256: e7296220c973f953973cf4037ffa77b3616fede43f289feeed2f391dc7b06193
 - id: TagAtlas
   name: Tags Toolkit
   version: 1.14.0
@@ -5501,4 +5537,4 @@
   version: 0.2.0-3f3c039
   date: 2026-12-08 15:38:07
   path: https://kokkeng1.github.io/stash_plugin_custom/StashMCP.zip
-  sha256: 9b4f08daa9ee3fa414d6d767394e4642bb092f9bdb1acf2c171b905aded7eb38
+  sha256: d9807a3b11df8bbd1710945390aca3db4f563ac260893bd2ea37ca2496c66e8b
