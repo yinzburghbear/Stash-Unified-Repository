@@ -4882,14 +4882,6 @@
   date: 2026-10-03 00:52:05
   path: https://dude-stash.github.io/ultimate-stash-plugins/main/tagImageGrabber.zip
   sha256: 064ebbef65af66f9b401b107879f48643672a1f53fd330f8abbcc60967e01d31
-- id: tagImagesFromGalleries
-  name: Tag Images from Galleries
-  metadata:
-    description: Tags images with tags of galleries.
-  version: 1.1-eeebafb
-  date: 2026-05-30 04:14:41
-  path: https://stashapp.github.io/CommunityScripts/stable/tagImagesFromGalleries.zip
-  sha256: 2c7ccc018cfd98c871d62e70cf58916dc9b23658ea2356e311cda407ac180661
 - id: TagImagesFromGalleries
   name: Tag Images From Galleries
   metadata:
@@ -4898,6 +4890,14 @@
   date: '2026-06-01 12:25:21'
   path: https://github.com/Servbot91/Sakotos-Stash-Repo/raw/main/plugins/TagImagesFromGalleries/plugins/tagImagesFromGalleries.zip
   sha256: 413d15f871a6652fdd6994e8ae405f3b4cb661a1e61e5e3537ed3b9e2847eefb
+- id: tagImagesFromGalleries
+  name: Tag Images from Galleries
+  metadata:
+    description: Tags images with tags of galleries.
+  version: 1.1-eeebafb
+  date: 2026-05-30 04:14:41
+  path: https://stashapp.github.io/CommunityScripts/stable/tagImagesFromGalleries.zip
+  sha256: 2c7ccc018cfd98c871d62e70cf58916dc9b23658ea2356e311cda407ac180661
 - id: tagImagesWithPerfTags
   name: Tag Images From Performer Tags
   metadata:
