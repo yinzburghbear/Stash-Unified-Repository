@@ -1,7 +1,7 @@
 {
-  "sources_total": 101,
-  "sources_working": 92,
-  "packages": 576,
+  "sources_total": 102,
+  "sources_working": 93,
+  "packages": 580,
   "failed": [
     {
       "url": "https://atreemandork.github.io/index.yml",
@@ -159,6 +159,14 @@
       "kept_version": "1.1-43feb59",
       "skipped": "https://qxxxgit.github.io/stash-plugins/index.yml",
       "skipped_version": "1.1-50bf88c",
+      "selection_reason": "source_priority"
+    },
+    {
+      "id": "CommunityScriptsUILibrary",
+      "kept": "https://stashapp.github.io/CommunityScripts/stable/index.yml",
+      "kept_version": "1.0.0-512fbb8",
+      "skipped": "https://raw.githubusercontent.com/dav-idka-j/stash-plugins/refs/heads/main/index.yml",
+      "skipped_version": "1.0.0",
       "selection_reason": "source_priority"
     },
     {

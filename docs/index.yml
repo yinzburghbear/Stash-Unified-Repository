@@ -63,7 +63,7 @@
   version: 3.3.0-0390334
   date: 2026-12-08 20:56:47
   path: https://ordureconnoisseur.github.io/plugins/main/advancedRating.zip
-  sha256: b34058c45afeb54a458b9d9954c2b6e4e022cf5f5a5b2a92482c8c7232d9ddca
+  sha256: 69597b21e9b9cfb3e9aa0cae264de17d9bb0f5cb3804c41213dbcb17ef79e03c
 - id: stashAppAdvancedRating
   name: Advanced Rating System
   metadata:
@@ -244,7 +244,13 @@
   version: 0.14.3-581fac0
   date: 2026-12-09 21:13:43
   path: https://ordureconnoisseur.github.io/plugins/main/binge.zip
-  sha256: 9360983ea2770b43935a67f01b7be9e4e998b42da5882709472a2605918eb293
+  sha256: d8795ea29274185fd7119e868717d24f856655b687d7262a76e4cc917c68495f
+- id: BooruNotes
+  name: BooruNotes
+  version: 1.1.0
+  date: 2026-12-26 18:00:17
+  path: https://raw.githubusercontent.com/dav-idka-j/stash-plugins/refs/heads/main/bin/BooruNotes.zip
+  sha256: a714efc7becd70e3287e79925d3dcaad3688dbc397adb9edb7db7a2d842378f2
 - id: bracketTags
   name: Bracket Tags
   metadata:
@@ -2155,6 +2161,18 @@
   date: 2026-07-02 17:54:03
   path: https://rollainkraus.github.io/stash-plugins/main/OStickers.zip
   sha256: 893ce32116267502a96a70f89edc5956feb309f71bbb4c725c997c79b927dcf8
+- id: OCountStatistics
+  name: O-Count Statistics
+  version: 1.0.3
+  date: 2026-12-24 10:28:03
+  path: https://raw.githubusercontent.com/dav-idka-j/stash-plugins/refs/heads/main/bin/OCountStatistics.zip
+  sha256: 87d9c2dfb5127a40ec8d99f7b5a7c52cd1a74ea4269d2b72252a88d2d6a4c021
+  metadata:
+    description: A plugin for providing locally computed, statistical insights and
+      visualizations instance
+  requires:
+  - StashGraphs
+  - CommunityScriptsUILibrary
 - id: ONYX
   name: ONYX
   metadata:
@@ -2765,16 +2783,16 @@
   version: 0.5.2-4714d1d
   date: 2026-08-24 13:52:52
   path: https://ordureconnoisseur.github.io/plugins/main/refract-cards.zip
-  sha256: 58ea41802e220c18f740327b0d3f9b2389e84824f8844976814893a3c8ac0c10
+  sha256: d56591dad9db4a1863dff269b17c73b86f9a1743f505aec02001dc61ba775596
 - id: refract
   name: Refract Theme
   metadata:
     description: Liquid-glass theme for Stash. Frosted glass panels, floating navbar,
       dark base, configurable accent.
-  version: 1.30.0-dc34de2
-  date: 2026-12-18 20:52:40
+  version: 1.30.1-8824f6a
+  date: 2026-12-27 12:25:16
   path: https://ordureconnoisseur.github.io/plugins/main/refract.zip
-  sha256: 847aaf4ff2504583df257261fc97a1e3617dfe17f34355179a6e8daac5f5f360
+  sha256: 865a8f233ca044432856842a25af42ca64a4ead3d9cd115a3a46ba55ee0678b0
 - id: untagRedundantTags
   name: Remove redundant parent tags from tagged objects
   metadata:
@@ -2859,7 +2877,7 @@
   version: 0.5.0-c3b1124
   date: 2026-12-23 04:22:38
   path: https://espionage9248.github.io/Restash/restash.zip
-  sha256: 49f0ef96c8eacff88cf01317ab2bc7f29e1388eff12aed93aac22ff659115cc4
+  sha256: 68878be27abcef4b4ed41308c37484bd54a93e24a51e6bfca9bcf58c83191a53
 - id: role-tagger
   name: Role Tagger
   metadata:
@@ -4072,7 +4090,7 @@
   version: 3.19.1-e722913
   date: 2026-12-12 12:57:30
   path: https://ordureconnoisseur.github.io/plugins/main/multiView.zip
-  sha256: c2c2b3b0d39601fa9db7882f794f338f9047bab1f7aab305a468e4f49e38a417
+  sha256: 03315abfdd77b620f3dfbb5808ba2f8c186fa89c0f81987623341024f7a2d18a
 - id: stashNewPerformerFilterButton
   name: Stash New Performer Filter Button
   metadata:
@@ -4656,6 +4674,14 @@
   date: '2026-12-22 08:58:34'
   path: https://github.com/evolite/stashgifs/releases/download/v11.25.0/stashgifs.zip
   sha256: 5efe50bd47b897731bc5bb121a4991d1a22b70cde482b86246e59c2c770cf395
+- id: StashGraphs
+  name: StashGraphs
+  version: 1.1.0
+  date: 2026-12-19 09:52:15
+  path: https://raw.githubusercontent.com/dav-idka-j/stash-plugins/refs/heads/main/bin/StashGraphs.zip
+  sha256: 597d5feb09da17ff282953c708c0340eb1f87492bb16197a99aacff6c5c3f617
+  metadata:
+    description: Charting UI helper library
 - id: stashlist-sync
   name: stashlist-sync
   metadata:
@@ -5366,6 +5392,17 @@
   date: 2026-07-15 14:46:29
   path: https://theuser9839.github.io/stash_plugins/main/UniversalMediaLauncher.zip
   sha256: b8b4295950988955b19dc3a394a7303c23c476ecd84d8e55491b0be5fb20ee25
+- id: Unwind
+  name: Unwind
+  version: 1.0.0
+  date: 2026-12-24 14:10:43
+  path: https://raw.githubusercontent.com/dav-idka-j/stash-plugins/refs/heads/main/bin/Unwind.zip
+  sha256: ec0fc9be652c3cc66f609dcf5885c01e802aa9be7e51fe44991b0fc5a44979c8
+  metadata:
+    description: A "year in review" plugin
+  requires:
+  - StashGraphs
+  - CommunityScriptsUILibrary
 - id: useragent
   name: useragent
   metadata:
