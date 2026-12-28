@@ -32,7 +32,7 @@
   version: 1.1-43feb59
   date: 2025-12-20 01:59:59
   path: https://stashapp.github.io/CommunityScripts/stable/SecondaryPerformerImage.zip
-  sha256: 0ef417ce6ad8411c2d3622523dd3aa1e5376b01402b1b74b228876f1976a92ff
+  sha256: fb8d1fab00f706d853710076eda5a0d1134bc6022d0afed8b9bac17505f17266
 - id: deleter
   name: Addtional Files Deleter
   metadata:
@@ -43,7 +43,7 @@
   version: 0.2-ecbe546
   date: 2026-09-02 17:28:45
   path: https://stashapp.github.io/CommunityScripts/stable/deleter.zip
-  sha256: c391baa83b342350869377e2f0e24f0cb4952e1b594a29538b47966563ed7554
+  sha256: 96b49b77db97b322c55f7d3ebf55d27963dcf91e4c0434f9386fc7c0f1c9e423
 - id: AdulttimeInteractiveDL
   name: Adulttime Interactive Downloader
   metadata:
@@ -51,7 +51,7 @@
   version: 0.1.3-16aeef5
   date: 2026-03-04 06:09:02
   path: https://stashapp.github.io/CommunityScripts/stable/AdulttimeInteractiveDL.zip
-  sha256: 98cc016c34a366a931ee03cdf7b07ba325f110a7ed8ab21218fdcb0c13912b3b
+  sha256: ed27c6ba4c67a9a79172c2133d99f1c970d9b8a87850db16fcf10d14fc61624a
 - id: advancedRating
   name: Advanced Rating
   metadata:
@@ -63,7 +63,7 @@
   version: 3.3.0-0390334
   date: 2026-12-08 20:56:47
   path: https://ordureconnoisseur.github.io/plugins/main/advancedRating.zip
-  sha256: 69597b21e9b9cfb3e9aa0cae264de17d9bb0f5cb3804c41213dbcb17ef79e03c
+  sha256: 46c0a12594c0b4f6a2ef367cfe081529de3e732b4fd273f294b61c1b4d6cdba1
 - id: stashAppAdvancedRating
   name: Advanced Rating System
   metadata:
@@ -80,7 +80,7 @@
   version: 0.9.3-74b0986
   date: 2026-03-20 16:59:27
   path: https://stashapp.github.io/CommunityScripts/stable/AIOverhaul.zip
-  sha256: 8c8fca9c2100ca0a6e4ec048d404b233df7b19e72a86e64e723f44b51f093efc
+  sha256: 9b35aa315d11812e929bd99a35405a53c786cdddce8c9682173aa7746798a4e3
 - id: alternative-tag-layout
   name: alternative-tag-layout
   metadata:
@@ -154,7 +154,7 @@
   version: 0.2-43feb59
   date: 2025-12-20 01:59:59
   path: https://stashapp.github.io/CommunityScripts/stable/audio-transcodes.zip
-  sha256: c8c82bc8867ef0b59f3bf6a22429e93f035e9370be9cad67fb87813d8b12f667
+  sha256: f89be88ec855b66abaebb21a75358afe3c09271a100a73a33bb1f7c84dd2462b
 - id: AudioPlayer
   name: AudioPlayer
   metadata:
@@ -163,7 +163,7 @@
   version: 0.3-43feb59
   date: 2025-12-20 01:59:59
   path: https://stashapp.github.io/CommunityScripts/stable/AudioPlayer.zip
-  sha256: de244d9ac27ff428226efa92010a35524c93f7bd494c412df281e8528c60c60a
+  sha256: 30231082adda251ab9d86809782b6370452887b95cc35f04a113bde46a01c899
 - id: AudioPlayerLite
   name: AudioPlayerLite
   metadata:
@@ -172,7 +172,7 @@
   version: 0.2-c41f44a
   date: 2026-08-11 07:09:27
   path: https://stashapp.github.io/CommunityScripts/stable/AudioPlayerLite.zip
-  sha256: 87d3456e49cd717d03ff1c9dc654d2e34b11a7489f95ac89758e2271d5ed8a16
+  sha256: a310823df553ba1e0aa5a1016a6677dc49f3e3e44666059147d93ee742b08597
 - id: audioTab
   name: audioTab
   metadata:
@@ -244,7 +244,7 @@
   version: 0.14.3-581fac0
   date: 2026-12-09 21:13:43
   path: https://ordureconnoisseur.github.io/plugins/main/binge.zip
-  sha256: d8795ea29274185fd7119e868717d24f856655b687d7262a76e4cc917c68495f
+  sha256: 1f33d5d76755ee599bab9e187d2cf3a1ae798534512d5758133e9e0d6e4d6d09
 - id: BooruNotes
   name: BooruNotes
   version: 1.1.0
@@ -275,7 +275,7 @@
   version: 0.3.6-4db934c
   date: 2026-08-31 22:40:42
   path: https://stashapp.github.io/CommunityScripts/stable/BulkImageScrape.zip
-  sha256: 4bdd5049dd802386e6a07e58f05ddb1f138be8b6ff38ab34ace7eb4cfdb12814
+  sha256: bcc60bf11746e55aa85ff4e54b45b87a4479c9e87a016319cb63497d5cbe1b2d
   requires:
   - PythonDepManager
 - id: bulkImportPerformers
@@ -328,7 +328,7 @@
   version: 1.0.1-43feb59
   date: 2025-12-20 01:59:59
   path: https://stashapp.github.io/CommunityScripts/stable/chooseYourAdventurePlayer.zip
-  sha256: 4e62db8fa142438ce29d77e2fec0426db05fa22bd418eda29820d28e9e95c27a
+  sha256: 0ff6502c641e93e4c8f1745dbb593b1d8ef08a57eb1b0b4db6301f6ed53e55d9
   requires:
   - CommunityScriptsUILibrary
 - id: StashUI-CityPop
@@ -349,7 +349,7 @@
   version: 1.2-a3eb5e0
   date: 2026-03-05 12:20:20
   path: https://stashapp.github.io/CommunityScripts/stable/cjCardTweaks.zip
-  sha256: 111fc50a64533804f7374f73825ba46be02fa4dacbac63b5c06cad55d7552feb
+  sha256: 1ba0009b3ce816e924b419475c7da4ce095a212de55e6f5d9658de9a2171a23c
   requires:
   - CommunityScriptsUILibrary
 - id: ClaudeViewer
@@ -451,7 +451,7 @@
   version: 0.2-be7e8b4
   date: 2026-09-02 17:57:36
   path: https://stashapp.github.io/CommunityScripts/stable/comicInfoExtractor.zip
-  sha256: ec29d287c68e98c4ee00415aa589ab64116d5858a2d34583ca469a2e0d906751
+  sha256: f9c510a6767fd52a91d924ee9d80d494aed860a8f96b6de2f22246af0d46dfcf
 - id: CommunityScriptsUILibrary
   name: CommunityScriptsUILibrary
   metadata:
@@ -459,7 +459,7 @@
   version: 1.0.0-512fbb8
   date: 2024-11-27 21:50:31
   path: https://stashapp.github.io/CommunityScripts/stable/CommunityScriptsUILibrary.zip
-  sha256: a685343adbfa0e48086adebe4df22681ec9bccc43ff084a8848c4600a90fd3db
+  sha256: 86b039eb9f14e67c6571f18105c31a1406d1b524b4f717dc0bb5c54f1c329085
 - id: CompleteTheStash
   name: CompleteTheStash
   metadata:
@@ -502,7 +502,7 @@
   version: 1.0.0-d9facf3
   date: 2026-06-18 01:52:40
   path: https://stashapp.github.io/CommunityScripts/stable/cf-tag-filter.zip
-  sha256: 766c6de7a0538b3437f7ef1b6cbef272814992ad9a22bc0a7d7d004232d5bb77
+  sha256: e33cb0d962d3313a36b52e842993886b4e20b0692d024903af9009ed0818c715
 - id: CustomTagsManager
   name: Custom Tags Manager
   metadata:
@@ -562,7 +562,7 @@
   version: 1.1-43feb59
   date: 2025-12-20 01:59:59
   path: https://stashapp.github.io/CommunityScripts/stable/defaultDataForPath.zip
-  sha256: f6e129ebd8bfc57ea0492baf395db1135315be7777b53948b1474cfaaa9c0886
+  sha256: 08e58a4cdb84cd5a3acb73041acb5d395d05cc1c24902fadfde61eb3d37433dc
 - id: DefaultCaption
   name: DefaultCaption
   metadata:
@@ -610,117 +610,129 @@
   sha256: 01011ddcfa693690953e775bd4e2ec93f2c30ec0388eba9fd6f202d5fd768173
 - id: dirtyCaptions
   name: DirtyCaptions
-  version: 1.2.0-f089a80-5e76c5b8fdfd
-  date: '2026-12-24 22:41:51'
+  version: 1.2.0-07230d0-b0a4650d7598
+  date: '2026-12-27 23:12:28'
   requires:
   - dirtyPlugins
   path: https://dirtyground3.github.io/dirty-plugins/main/dirtyCaptions.zip
-  sha256: f39a076756a03504ec4a5959f64e24939a544f940c52e1c709a0ef94a1f139fc
+  sha256: 0986330e4da6592df09ce0fde0e01e3e59ead736283ba6d697eecc45d7334d41
   metadata:
     description: Display embedded text subtitles in the native scene player without
       separate subtitle files.
 - id: extractScenes
   name: DirtyFileExtractor
-  version: 1.2.0-f089a80-f9bda07f1f4d
-  date: '2026-12-24 22:41:51'
+  version: 1.2.1-9e62a35-eeeba96b45ae
+  date: '2026-12-27 23:32:17'
   requires:
   - dirtyPlugins
   path: https://dirtyground3.github.io/dirty-plugins/main/extractScenes.zip
-  sha256: 9cc00ac969f891654ca94c0c8dc234ab005d853403b258f34dff72b9a4883a5a
+  sha256: 0e3a0097df7cd794f8b73bb9f68eb3dced4b7fd8e5dc87fd1b1b7b737b0eef30
   metadata:
     description: Copy selected scene and image files or extract selected marker clips
       into a separate folder without changing the originals.
 - id: multiscreen
   name: DirtyMultiscreen
-  version: 1.2.1-f089a80-be9cfba81fa4
-  date: '2026-12-24 22:41:51'
+  version: 1.2.3-48d81db-081bc41e8ee2
+  date: '2026-12-28 09:15:55'
   requires:
   - dirtyPlugins
   path: https://dirtyground3.github.io/dirty-plugins/main/multiscreen.zip
-  sha256: 6aad303c139eff42f5df2fb08c9b58faf5e8c0baa9891a1cf3fb42f65d4a7fff
+  sha256: cfb938bff03de86587e12610a80446a807f6457e7f5807ae513349431cfe450c
   metadata:
     description: Immersive multiscreen scene playback grid for Stash.
 - id: dirtyPlugins
   name: DirtyPlugins
-  version: 1.2.2-a19759a-5bb7fa20d2f3
-  date: '2026-12-24 22:46:46'
+  version: 1.2.4-611609d-7401019f43c9
+  date: '2026-12-28 10:18:57'
   path: https://dirtyground3.github.io/dirty-plugins/main/dirtyPlugins.zip
-  sha256: 2a46ca28a23715b8d83d63e75e1b25422bc89e1e0bbfade82e80760d07e56470
+  sha256: 45c5997973bc38020969d72c863ba1e7afb1d5a8abb38e38c2b430edb3988b36
   metadata:
     description: Required runtime and settings page for Dirty plugins. Install DirtyStats,
       DirtyRank or another Dirty plugin with it; on its own it adds only a settings
       link.
 - id: program-dirtyPlugins-linux-arm64
   name: DirtyPlugins for Linux (ARM)
-  version: f089a80-b3dd4938fad1
-  date: '2026-12-24 22:41:51'
+  version: 6dd9c5f-3e726229daf6
+  date: '2026-12-28 10:12:15'
   path: https://dirtyground3.github.io/dirty-plugins/main/program-dirtyPlugins-linux-arm64.zip
-  sha256: 19805a5cfdf6037f4396eb2c14ec35b4b7248963f83ebf5047d274140bdd3285
+  sha256: 3b6ec2f91d2c3241147f7809b9901d8f321716fd731f0229d28a2f7166bf5e04
   metadata:
     description: No need to select this. DirtyPlugins installs it by itself on computers
       that use it.
 - id: program-dirtyPlugins-linux-amd64
   name: DirtyPlugins for Linux (Intel/AMD)
-  version: f089a80-b3dd4938fad1
-  date: '2026-12-24 22:41:51'
+  version: 6dd9c5f-3e726229daf6
+  date: '2026-12-28 10:12:15'
   path: https://dirtyground3.github.io/dirty-plugins/main/program-dirtyPlugins-linux-amd64.zip
-  sha256: bc9e495d7308ebee4b64794b769d29f1c3e2fe2f5358f35d749c819d95959dc3
+  sha256: 1c1b2bd231ad236b0f1c6de0011775f1e09380d4b17c260b2c046aaa523e3803
   metadata:
     description: No need to select this. DirtyPlugins installs it by itself on computers
       that use it.
 - id: program-dirtyPlugins-darwin-arm64
   name: DirtyPlugins for Mac (Apple silicon)
-  version: f089a80-b3dd4938fad1
-  date: '2026-12-24 22:41:51'
+  version: 6dd9c5f-3e726229daf6
+  date: '2026-12-28 10:12:15'
   path: https://dirtyground3.github.io/dirty-plugins/main/program-dirtyPlugins-darwin-arm64.zip
-  sha256: 1c63e258fa58d69de69c24e70228ceaf86305c72f1ec1617af668d0cc7f156b9
+  sha256: dd1db2e95c8156524e19e5784db462b4149b04219de120a90ccb2daafca4c139
   metadata:
     description: No need to select this. DirtyPlugins installs it by itself on computers
       that use it.
 - id: program-dirtyPlugins-darwin-amd64
   name: DirtyPlugins for Mac (Intel)
-  version: f089a80-b3dd4938fad1
-  date: '2026-12-24 22:41:51'
+  version: 6dd9c5f-3e726229daf6
+  date: '2026-12-28 10:12:15'
   path: https://dirtyground3.github.io/dirty-plugins/main/program-dirtyPlugins-darwin-amd64.zip
-  sha256: 6252046a41a23d5ea824a2c1ee48d2cc86bbbc47c4dcf33914f258aea17b9328
+  sha256: d0749b379ea29adf4ce466d790f30b90c1f1e843126ba6d8b103be40f0a27629
   metadata:
     description: No need to select this. DirtyPlugins installs it by itself on computers
       that use it.
 - id: dirtyRank
   name: DirtyRank
-  version: 1.2.0-f089a80-ffb7eb6d7148
-  date: '2026-12-24 22:41:51'
+  version: 1.2.0-07230d0-fe4d62c98436
+  date: '2026-12-27 23:12:28'
   requires:
   - dirtyPlugins
   path: https://dirtyground3.github.io/dirty-plugins/main/dirtyRank.zip
-  sha256: f0a19d69641cf21f94d8310fef0c07850081991f6b898e72b32e3d83da61cbd4
+  sha256: ef47121889ce6df122bf5344a0a9b6a09ff7a66473c6f0a338804503491d6372
   metadata:
     description: Rank performers through category-based head-to-head battles, with
       one verdict per pair and ratings fitted to every verdict.
 - id: dirtyStats
   name: DirtyStats
-  version: 1.2.3-f089a80-60449a4282ff
-  date: '2026-12-24 22:41:51'
+  version: 1.2.3-07230d0-8a51c1e24529
+  date: '2026-12-27 23:12:28'
   requires:
   - dirtyPlugins
   path: https://dirtyground3.github.io/dirty-plugins/main/dirtyStats.zip
-  sha256: bf20edc3488224b08500dae40834144ed39855c9109bfb94a629c875a29193f8
+  sha256: 9fc26ad308649ceef90662f67765675238423c458dfe45f525285157c90d8c2b
   metadata:
     description: Build a customizable statistics dashboard with highlights, a yearly
       rewind, play activity, growth, ages, ratings, studios, tags, cast connections
       and comparisons with StashDB.
 - id: dirtyTasks
   name: DirtyTasks
-  version: 1.2.0-f089a80-c788bc6c467b
-  date: '2026-12-24 22:41:51'
+  version: 1.2.1-9e62a35-a7210946297b
+  date: '2026-12-27 23:32:17'
   requires:
   - dirtyPlugins
   path: https://dirtyground3.github.io/dirty-plugins/main/dirtyTasks.zip
-  sha256: 6471662e606cba50126e62f21b8892f8b790040d2806c4e24f865a36c1b1211f
+  sha256: 3e8fe6f6c423fed5d7c997d0a9485efeb476c26168a1c5fdd913e7d5fd9adf18
   metadata:
     description: Organize scene files, create additional encoded versions, update
       scene tags and performer details from a stash-box source, and back up library
       data.
+- id: dirtyUI
+  name: DirtyUI
+  version: 1.0.0-9e62a35-ea335abe6ba1
+  date: '2026-12-27 23:32:17'
+  requires:
+  - dirtyPlugins
+  path: https://dirtyground3.github.io/dirty-plugins/main/dirtyUI.zip
+  sha256: 73684db422469eee6a4a586be6c7a1e7454d368be707f24afae51c406e898581
+  metadata:
+    description: Colours Stash's own pages with the Dirty Plugins theme, adds a theme
+      menu and lets you choose what cards and the menu bar show, without replacing
+      any page.
 - id: discordPresence
   name: Discord Presence
   metadata:
@@ -796,7 +808,7 @@
   version: 0.2-43feb59
   date: 2025-12-20 01:59:59
   path: https://stashapp.github.io/CommunityScripts/stable/dupeMarker.zip
-  sha256: 67891d18736b8ba64dff2ae534cade3eec8acd98a56e1132d61c8d27b95e071c
+  sha256: e189c59e762c9f2222c35d11668b0e06d08a5c6a12e92ae0ea10b0f0578ee0a6
 - id: DupeFinder
   name: DupeFinder
   metadata:
@@ -813,7 +825,7 @@
   version: 1.0.2-3c4bce1
   date: 2026-10-15 22:16:44
   path: https://stashapp.github.io/CommunityScripts/stable/DupFileManager.zip
-  sha256: feda280aa7aed290e92f7fc680f5af711c89e30f9d39fc71ecc795a9240ada80
+  sha256: 1f17eb206aa8be9d5ab8e122a724b3167494c48b3ad32b5086d349a99fee1806
 - id: markerDupes
   name: Duplicate Scene Marker Cleaner
   metadata:
@@ -839,7 +851,7 @@
   version: 0.8-2bbcf98
   date: 2026-12-03 12:37:33
   path: https://stashapp.github.io/CommunityScripts/stable/e621_tagger.zip
-  sha256: 96ecad842ffc558748fa0f477ed9570a8f9c1c8e68c5e13b080e6c918737d198
+  sha256: bb8bee0db6e95ede79eafb6bb7346e39c0b01571ed5e83945a55afffdc578c11
 - id: EarCandy
   name: Ear Candy
   metadata:
@@ -914,7 +926,7 @@
   version: 1.1-43feb59
   date: 2025-12-20 01:59:59
   path: https://stashapp.github.io/CommunityScripts/stable/stats.zip
-  sha256: de84bf770601999f0f1a8dc4788a2280cb117a4811b3eafa0ac3a5ebe9024eea
+  sha256: 982d90ca2023b897e8b42dda98c288757d6603ee23414e784afb6f4c37f1d838
   requires:
   - CommunityScriptsUILibrary
 - id: externalLinksEnhanced
@@ -924,7 +936,7 @@
   version: 1.2-43feb59
   date: 2025-12-20 01:59:59
   path: https://stashapp.github.io/CommunityScripts/stable/externalLinksEnhanced.zip
-  sha256: 73a645b4aa26c2d48e0ff8490b97fa0ce4115918e594959d980fe6cd1327ba90
+  sha256: 388aa17a5cb4c97d93f49cf8cae86f083d5268bd6fea5888bf4f054ac718e440
 - id: external-player-launcher
   name: External Player Launcher
   metadata:
@@ -941,7 +953,7 @@
   version: 0.3-73e1efe
   date: 2026-04-10 15:43:33
   path: https://stashapp.github.io/CommunityScripts/stable/extraPerformerInfo.zip
-  sha256: 6909cd59402e7417b7a2d7a4cd3e575c6959443bff4b5c71444549e264bd9881
+  sha256: 83a16d47295fb3cc708672614c2d84c6006ec839e6b4384b54a949a893d8b057
 - id: extractSubtitles
   name: Extract Embedded Subtitles
   metadata:
@@ -950,7 +962,7 @@
   version: 0.1.0-bc6b12a
   date: 2026-06-28 06:31:45
   path: https://stashapp.github.io/CommunityScripts/stable/extractSubtitles.zip
-  sha256: 175344d119336e1507b2b4cff6fb1a22dd71e300e592b901a57fc8dba6865d2d
+  sha256: e330f006a41c4cd16c9f2d6a42f920eb34eaf70ad51d3bbea18b6a483ff468b6
 - id: FastTagger
   name: Fast Tagger
   metadata:
@@ -967,7 +979,7 @@
   version: 1.0.7-3c4bce1
   date: 2026-10-15 22:16:44
   path: https://stashapp.github.io/CommunityScripts/stable/filemonitor.zip
-  sha256: d39f3205728b25239e22a1568e70e77d5dcaa0e1b42de2feea6f7d9613d76780
+  sha256: 8fb8af23ab1294fdab9463f4d53646b09df5771ecfdf6380b652f195285cd5f7
 - id: filenameParser
   name: Filename parser
   metadata:
@@ -975,7 +987,7 @@
   version: 0.1-43feb59
   date: 2025-12-20 01:59:59
   path: https://stashapp.github.io/CommunityScripts/stable/filenameParser.zip
-  sha256: 9cfd0db01829bb094391fb70004a48af33347de5239e7fabf15f92a597b328b0
+  sha256: db22fe4c3f03f52f821787db5e182573f37795dff78d9f1233c44795a3505769
 - id: filename-title-checker
   name: Filename Title Checker
   metadata:
@@ -1116,7 +1128,7 @@
   version: 1.0.0-c1a0224
   date: 2026-01-05 08:25:49
   path: https://stashapp.github.io/CommunityScripts/stable/funscript_haven.zip
-  sha256: 336e17af1d68113f2addc27cf5f92e9b90fa2dbccb4f06b92c4734425a0a9a32
+  sha256: 43033b240ec8fbc27e4b361e5de00f798d9dab4eb24ff32119ab30a82630a6a2
 - id: funscriptMarkers
   name: Funscript Markers
   metadata:
@@ -1125,7 +1137,7 @@
   version: 0.1-43feb59
   date: 2025-12-20 01:59:59
   path: https://stashapp.github.io/CommunityScripts/stable/funscriptMarkers.zip
-  sha256: 5eee25cb3772068ef2b54d5146c383231e1d44d2ef69057df02cc6d6f6f3f501
+  sha256: 03baa129ad76a0bcc4fa34db7eed77d21cb3eaa832acf012a541d769e6b01d54
 - id: IntifaceSync
   name: Funscript Toolkit
   version: 1.113-vibe
@@ -1158,7 +1170,7 @@
   version: 1.2.0-241bbf3
   date: 2026-05-21 22:30:27
   path: https://stashapp.github.io/CommunityScripts/stable/date_parser.zip
-  sha256: 787f74cf2ae2ec020a41acda11467c1adc894188ccfe294666c3496250e2d65b
+  sha256: 8922978263ae6aa8b5dbb690d7fb3e9fb88fb65f31dbee316e87b14ae1180d30
   requires:
   - PythonDepManager
 - id: gallery_linker
@@ -1420,7 +1432,7 @@
   version: 0.2.3-e1e7522
   date: 2026-04-15 21:34:56
   path: https://stashapp.github.io/CommunityScripts/stable/GroupDetails.zip
-  sha256: c42c697980534a23daa0e87effd0d44834a226be176e3ecccc4ba7d6411c5266
+  sha256: 06abfbfb6cc254c3254fb846ea34443350d79a804224a198d872a230daabdc39
 - id: groupManagement
   name: Group Management
   metadata:
@@ -1437,7 +1449,7 @@
   version: 1.1.0-2112d4e
   date: 2026-03-17 17:53:39
   path: https://stashapp.github.io/CommunityScripts/stable/GroupAutoScraper.zip
-  sha256: b162145def7fe286b431a4e12e634ef050057b07147329ea0f0da8ea3d93f28d
+  sha256: 3986ee84ec31fb435e457fdb703525509472a51c32875ce61fedad4b4915a329
 - id: HashTheStash
   name: HashTheStash
   metadata:
@@ -1454,7 +1466,7 @@
   version: 1.2.0-573e108
   date: 2026-10-15 22:12:41
   path: https://stashapp.github.io/CommunityScripts/stable/ahavenvlmconnector.zip
-  sha256: c18589c1d4e8362cc123916e89e407d336849fd911e30a911d70115b53b9c187
+  sha256: b74ed9de5d21a2132328bb0df2af5f522d9ee3b626750652db4571ca07c7136a
   requires:
   - PythonDepManager
 - id: hide-donate
@@ -1481,7 +1493,7 @@
   version: 1.2.2-43feb59
   date: 2025-12-20 01:59:59
   path: https://stashapp.github.io/CommunityScripts/stable/hotCards.zip
-  sha256: 78449d4b5c9b03ed0a7746cbf9cdf687492a4bb9d58c5053e505ce0cc61858e8
+  sha256: 969acd3307ef0fa0d4596b5b1b2348c5f6416fa42dc418fa77d067ca7f9f2d74
   requires:
   - CommunityScriptsUILibrary
 - id: hotornot
@@ -1524,7 +1536,7 @@
   version: 1.0-c512db2
   date: 2026-04-05 08:45:08
   path: https://stashapp.github.io/CommunityScripts/stable/image-blackout.zip
-  sha256: 0f6b8bc4fca87f51d4cc9a576c06d972e05eedc8e8b3465e69c675c950d69dce
+  sha256: 3d05c51a03e27944ede6909bbf337d22f44807a95c5463d18036ef5cff12538d
 - id: imageClipPhash
   name: Image Clip Phash
   metadata:
@@ -1542,7 +1554,7 @@
   version: 1.0.0-43feb59
   date: 2025-12-20 01:59:59
   path: https://stashapp.github.io/CommunityScripts/stable/image_date_from_metadata.zip
-  sha256: 781d824143f58b1104f2c59c9be045220415ce71c317d78dff5a68d8062f8157
+  sha256: facd5f259b759356a95f7f6a2cb5503a07fdeece7271a5d2658bff91d108e1d4
   requires:
   - PythonDepManager
 - id: image-deck
@@ -1570,7 +1582,7 @@
   version: 0.4-c981bc4
   date: 2026-01-16 01:29:54
   path: https://stashapp.github.io/CommunityScripts/stable/imageGalleryNavigation.zip
-  sha256: 6ba48c9560fbc37668856a8b6d2e1a7868fbf5839ee6d86b956123b9ef941a9d
+  sha256: bc53c7b14c9682c5e2683b4ef69ee35da1bac81cbfc1b6f867b55557c71f2edc
   requires:
   - CommunityScriptsUILibrary
 - id: ImageMetaSync
@@ -1646,7 +1658,7 @@
   version: 1.4-9cd5ce6
   date: 2026-10-15 22:18:28
   path: https://stashapp.github.io/CommunityScripts/stable/javstashAutofill.zip
-  sha256: a723c4d510f721d1e0606a368ffad66b9f4e20cbbca2341ef0eccc7ed4a44974
+  sha256: f856920f784512cb92899169ea2b6281f1633454e7e9d4fa703ce4824ce7541f
 - id: javstashAutofill+
   name: Javstash Autofill+
   metadata:
@@ -1718,7 +1730,7 @@
   version: 1.0.1-43feb59
   date: 2025-12-20 01:59:59
   path: https://stashapp.github.io/CommunityScripts/stable/LocalVisage.zip
-  sha256: 38af8c493ac5868c36760c400053e7294a0a4250f5ba36d2ede5b028b48e1a5c
+  sha256: 5dc0bb99512aced8872fb7c1e573049de1254e255c5d60474c3c0701901bad07
   requires:
   - PythonDepManager
   - stashUserscriptLibrary7dJx1qP
@@ -1802,7 +1814,7 @@
   version: 0.3-705ad19
   date: 2026-05-21 17:08:27
   path: https://stashapp.github.io/CommunityScripts/stable/markerDeleteButton.zip
-  sha256: 19149aaad5e94cc557055f30e1d006ef213c3548c648b25fb38ecf9f7b124df9
+  sha256: 7494a25d71a8dddae7fd6b9281c18f33642fcaadac8c35f42e5514e45e043ee7
   requires:
   - CommunityScriptsUILibrary
 - id: markerClipper
@@ -1848,7 +1860,7 @@
   version: 0.4.2-c594010
   date: 2026-06-08 03:14:18
   path: https://stashapp.github.io/CommunityScripts/stable/miscTags.zip
-  sha256: 3da7f7d19488876760dd5ac7ea5365aa512dc3bb5ec3b4f1d0bccd2df2a13399
+  sha256: 6813d6bcf3dec23d7031c19f79a7d2d609875f4d53564ea233e6887e3d914dbd
 - id: missingScenes
   name: Missing Scenes
   metadata:
@@ -1876,7 +1888,7 @@
   version: 1.1.0-1117a1d
   date: 2026-07-29 06:47:18
   path: https://stashapp.github.io/CommunityScripts/stable/MosaicPoster.zip
-  sha256: 5287dfebe7669df5eded61f8d594fbd08059c7a9b614eac35205c09f84e125f0
+  sha256: 7884b55fb580176bd456bda2e6736d80e61ea3a880a491a626bd4b4a1a0a9ca4
 - id: scenesMovieDuration
   name: Movie Duration from Scenes
   metadata:
@@ -2084,7 +2096,7 @@
   version: 1.5.0-43feb59
   date: 2025-12-20 01:59:59
   path: https://stashapp.github.io/CommunityScripts/stable/nfoSceneParser.zip
-  sha256: cbeaa7b0e0d708530122b6ea3b717213f3ed6ca7d95020985d0cea2d84630ac4
+  sha256: c73c1feb6b7ccf5664e4b66f523cba6702a07912ba2d8ce1e424377349db3fef
 - id: nnnstats
   name: NNN Stats
   metadata:
@@ -2251,7 +2263,7 @@
   version: 1.0-43feb59
   date: 2025-12-20 01:59:59
   path: https://stashapp.github.io/CommunityScripts/stable/pathParser.zip
-  sha256: 73e7ba09d5480539e27f82b7e3c01f3bd8d8bc34f31316ee311aeb4e0a551929
+  sha256: 3e5a34eb6da2999d7cca2f9a32e5c059f54eee0e5bf24edd092823aaa38d960a
 - id: performerAttributeTagger
   name: Performer Attribute Tagger
   metadata:
@@ -2357,7 +2369,7 @@
   version: 1.1.0-589983b
   date: 2026-04-16 15:06:31
   path: https://stashapp.github.io/CommunityScripts/stable/performer-poster-backdrop.zip
-  sha256: 54100d3ab95ed09869e05422404209227c0442942878b0151c749690b4d45fe7
+  sha256: f4c9d6ef779e9fc71bc994a8ae7df457b772afcc29838f6886124a141d680a1f
 - id: performer_rater
   name: Performer Quick Rater
   metadata:
@@ -2406,7 +2418,7 @@
   version: 0.3-43feb59
   date: 2025-12-20 01:59:59
   path: https://stashapp.github.io/CommunityScripts/stable/performerStashboxUrlToID.zip
-  sha256: 1fdad56489eb0147cf945ec65d8655bf34a25dbcd449ad8c83148c470354ab7d
+  sha256: ce2b2692881fa4dc276175dcf64a66fb815a000392f637df1de26b2937e57d06
 - id: PerformerTagBasedSupportingImages
   name: Performer Tag Based Supporting Images
   metadata:
@@ -2521,7 +2533,7 @@
   version: 0.1-43feb59
   date: 2025-12-20 01:59:59
   path: https://stashapp.github.io/CommunityScripts/stable/PlexSync.zip
-  sha256: a85aaeadb12a5db6bb2cef1d46965bcd2532af19538caf485bd5f80a855eedc7
+  sha256: 2c301eaefd54dd1f1079944c955e968c32dd849a10d7352dba25cf54acf715e8
 - id: PlexThemeRedux
   name: Plex Theme Redux
   metadata:
@@ -2562,10 +2574,10 @@
   name: PornPics Importer
   metadata:
     description: Browse, review and import full-size PornPics images into Stash.
-  version: 3.1.0.1-a9ce755
-  date: 2026-10-09 08:26:22
+  version: 3.1.0.1-0b70e52
+  date: 2026-12-28 09:06:31
   path: https://bprpisync.github.io/stash/main/stash-ppics.zip
-  sha256: b51be08a3d412631dbea5fec8cdb7302e6bd8f07c1aef6591c4f7ca8607c2466
+  sha256: bf6c0b9dc38ada247e7c1fd0491ea67c56ff779abaa5c73d08af6275dcb84ff2
 - id: PreviewTheStash
   name: PreviewTheStash
   metadata:
@@ -2599,7 +2611,7 @@
   version: 0.1.3-1a9a777
   date: 2025-12-29 21:13:43
   path: https://stashapp.github.io/CommunityScripts/stable/PythonToolsInstaller.zip
-  sha256: ae3331672b3c61c841c249d7f48c5bf0b07e72aa510ee1e0a686b4c2c23d88b0
+  sha256: 8fee7a910e2a729006bb593092ffbaebfdf2c718f0b963b2116a99d9061729ab
 - id: PythonDepManager
   name: PythonDepManager
   metadata:
@@ -2607,7 +2619,7 @@
   version: 0.1.0-43feb59
   date: 2025-12-20 01:59:59
   path: https://stashapp.github.io/CommunityScripts/stable/PythonDepManager.zip
-  sha256: be42cd145e221f50ac9c00d47c6fba2870a1474c74c52b31ac726e63d9f90fca
+  sha256: 99b3f9aa66903a19ae4f3806de7316f500e144031d9bf7274823f1665246d967
 - id: QuickFolders
   name: Quick Folders
   metadata:
@@ -2708,10 +2720,10 @@
   metadata:
     description: Random and context-specific backgrounds with View BG and blank-area
       double-click / double-tap spotlight
-  version: 1.2.0-435a27a
-  date: 2026-12-12 17:51:59
+  version: 1.2.0-0b70e52
+  date: 2026-12-28 09:06:31
   path: https://bprpisync.github.io/stash/main/stash-randomBackgrounds.zip
-  sha256: 2c2b16bb05becba3a583194093a1c85bbc460086db6ecc2af2474511edb5b325
+  sha256: ecdaa9b33c51a66aedcf070f5cfa32c991e0c8869628b137c94e0e4321133ca3
 - id: random_button
   name: RandomButton
   metadata:
@@ -2720,7 +2732,7 @@
   version: 2.0.2-b470716
   date: 2025-12-29 00:48:40
   path: https://stashapp.github.io/CommunityScripts/stable/random_button.zip
-  sha256: e654e6a6235508ad94ebd380f1cdd52384336eb5fd87e09adcc2a8c4280eb34c
+  sha256: b7c74616cfa4de11566df9db6beef8e551f01aafd26d9d7de0013df3014f71a9
 - id: randomize-performer-images
   name: Randomize Performer Images
   metadata:
@@ -2783,16 +2795,16 @@
   version: 0.5.2-4714d1d
   date: 2026-08-24 13:52:52
   path: https://ordureconnoisseur.github.io/plugins/main/refract-cards.zip
-  sha256: d56591dad9db4a1863dff269b17c73b86f9a1743f505aec02001dc61ba775596
+  sha256: 9e07c6db81c2a3a36127d673c073ffff35d511bffb6cb47a1a36a5043f2ff59f
 - id: refract
   name: Refract Theme
   metadata:
     description: Liquid-glass theme for Stash. Frosted glass panels, floating navbar,
       dark base, configurable accent.
-  version: 1.30.1-8824f6a
-  date: 2026-12-27 12:25:16
+  version: 1.30.2-d6ecdea
+  date: 2026-12-27 16:22:41
   path: https://ordureconnoisseur.github.io/plugins/main/refract.zip
-  sha256: 865a8f233ca044432856842a25af42ca64a4ead3d9cd115a3a46ba55ee0678b0
+  sha256: 1aa20cdf6fc8cf23930b2f6813bee7bf238adfedd1bef298c5178983b654aeea
 - id: untagRedundantTags
   name: Remove redundant parent tags from tagged objects
   metadata:
@@ -2801,7 +2813,7 @@
   version: 0.1-43feb59
   date: 2025-12-20 01:59:59
   path: https://stashapp.github.io/CommunityScripts/stable/untagRedundantTags.zip
-  sha256: a29fcccca6e36e882a556d6057ad6821944a9ede979c2bd125d2ac057e489668
+  sha256: c08c56536e3313cac8c5d6ca199668d3ab16a2427db798707e034188d1285d38
 - id: themeNoSceneCardPopovers
   name: Remove Scene Card Popovers
   metadata:
@@ -2826,7 +2838,7 @@
   version: 1.0.4-3c4bce1
   date: 2026-10-15 22:16:44
   path: https://stashapp.github.io/CommunityScripts/stable/renamefile.zip
-  sha256: deceefae585192fc23b452dc432d36f0da9250bb716e24b0e1d1b428cbf78391
+  sha256: a0e2e54d64b45d3fc7b70de069b636b6f31fc0102824fbadf190665255226900
 - id: renameGalleryOnUpdate
   name: renameGalleryOnUpdate
   metadata:
@@ -2927,7 +2939,7 @@
   version: 1.0-43feb59
   date: 2025-12-20 01:59:59
   path: https://stashapp.github.io/CommunityScripts/stable/sceneCoverCropper.zip
-  sha256: b32e03db029445f7838534b2fa9f18ca1db9b25f0fbf8ed39f9389090c0d20a3
+  sha256: 6d21f13219710a79159096ea5067573962077628739f03ea8578b4806baa474c
   requires:
   - CommunityScriptsUILibrary
 - id: SceneEditFirstTab
@@ -2946,7 +2958,7 @@
   version: 1.0-43feb59
   date: 2025-12-20 01:59:59
   path: https://stashapp.github.io/CommunityScripts/stable/markerTagToScene.zip
-  sha256: d1d70240286a7d4864cc8fc56eb40c7f0dfeddd079f1bf08e94fc70fd89205c7
+  sha256: be028819f66152f6136c36dbd2061166b9a7ff1679f5852c056fab1b122923df
 - id: sceneMatcher
   name: Scene Matcher
   metadata:
@@ -2966,7 +2978,7 @@
   version: 0.2-43feb59
   date: 2025-12-20 01:59:59
   path: https://stashapp.github.io/CommunityScripts/stable/scenePageRememberStates.zip
-  sha256: 1fd13b88c76278b8ecbb1da3e29912fa8734d4b6e89c6261427f31617549061b
+  sha256: 2fa5930299e3d2524bce87dff853292a0e79d6f2ac4e45c9526e014b352e26da
 - id: scene-refresh
   name: Scene Refresh
   version: 2.0.0
@@ -3017,7 +3029,7 @@
   version: 1.3-5ae64c4
   date: 2026-12-04 17:30:54
   path: https://stashapp.github.io/CommunityScripts/stable/scene-to-imageclip.zip
-  sha256: 6b543fc46a6e8b229bd52a0417124d139b5fdc76aae8228110b1ab89fb47f11e
+  sha256: 366a4a5e69f576c77f011dcaff3290875349d29f351ed01fea82e57e84925620
 - id: sceneTranslate
   name: Scene Translate
   metadata:
@@ -3098,7 +3110,7 @@
   version: 1.2.0-f0738ef
   date: 2026-08-31 16:15:19
   path: https://stashapp.github.io/CommunityScripts/stable/scenerename.zip
-  sha256: 374810e06403a8e2dbd0b727b840734ed0ed54b420a781df80d028bbd8749d16
+  sha256: bf6089e5204a5e8290f21e9206b7a0ac5635fd6d3960d606307f05e21f5315f9
 - id: SceneToolkit
   name: Scenes Toolkit
   version: 0.34.0
@@ -3162,7 +3174,7 @@
   version: 3.7-730e7f0
   date: 2026-12-04 17:31:36
   path: https://stashapp.github.io/CommunityScripts/stable/mobileWallLayout.zip
-  sha256: f5c5075efdd2d51770d16deb650b65bc2956b62d97cb63a5b14866685eb533d2
+  sha256: c862adfbc0fe640e1f6d90a8d066bdf9d15371436766ef0e0d938870c658579c
 - id: SenpaiAddonPack
   name: Senpai Addon Pack
   metadata:
@@ -3209,7 +3221,7 @@
   version: 1.0.0-43feb59
   date: 2025-12-20 01:59:59
   path: https://stashapp.github.io/CommunityScripts/stable/setPerformersFromTags.zip
-  sha256: 93e1dd0236c66abc7ae4447efcaaa6cb79bbb2736498fef3fddccb5625e02f35
+  sha256: 808bb2c77ad0cf923ef2833f4601ab2e8bcc90d7c6b6db4cc285c48395bb02d4
 - id: set_scene_cover
   name: Set Scene Cover
   metadata:
@@ -3218,7 +3230,7 @@
   version: 0.4-43feb59
   date: 2025-12-20 01:59:59
   path: https://stashapp.github.io/CommunityScripts/stable/set_scene_cover.zip
-  sha256: 77a4986fd9172e7ef6267bcb1f967a37231f92111831cef6c402745859ec2121
+  sha256: 8e90011fe41de599bfbeebd5913917568d5bbe7d5766efae71c976bc2484f3d9
 - id: setSceneCover
   name: Set Scene Cover
   metadata:
@@ -3246,7 +3258,7 @@
   version: 1.9-6173c3d
   date: 2026-05-27 13:29:34
   path: https://stashapp.github.io/CommunityScripts/stable/sfwswitch.zip
-  sha256: 26f1f5a46e46fbc878e44cefe3b41b014ebe0319200e424dcbfa7674f2cecd42
+  sha256: f6fb5d366156c705278609394e5906824832a8e13a41a2032b5fef0ec7e284b5
 - id: shelve
   name: shelve
   metadata:
@@ -3660,7 +3672,7 @@
   version: 1.0.02-a47c7a8
   date: 2026-04-09 14:57:20
   path: https://stashapp.github.io/CommunityScripts/stable/SmartResolve.zip
-  sha256: 89d531a820c626f47c41adc200d4f7ebd8f873555dfd97e0548c10aecb1f16ef
+  sha256: a33186517664a2c60595c23cf0df4ac5be5e982b768cc8ac96967049a23c0752
 - id: softDelete
   name: Soft Delete
   metadata:
@@ -3693,7 +3705,7 @@
   version: 1.0-43feb59
   date: 2025-12-20 01:59:59
   path: https://stashapp.github.io/CommunityScripts/stable/star_identifier.zip
-  sha256: c771b1f440f7d42d3fb42233bd220b0ed6fe3705e056d5e50a2d5b3604ed4efb
+  sha256: 79595f1574553678b31efd6ed9113601fc6c0b3e232989ba8d80c58a956193a6
 - id: StarRatings
   name: Star Ratings
   metadata:
@@ -3720,7 +3732,7 @@
   version: 1.0.3-6ecabe6
   date: 2026-07-28 14:37:29
   path: https://stashapp.github.io/CommunityScripts/stable/stashai.zip
-  sha256: 0f35a078c41639c9526081edd96dc8ed1217c33c6a3ab6a11291d861af6a5c28
+  sha256: 146d5c49dce19d0c6ebf56b729f842eb627a2bdc2c70748e27356a019667990f
   requires:
   - CommunityScriptsUILibrary
 - id: stash-app-drawer
@@ -3731,7 +3743,7 @@
   version: 1.0.0-b8a1301
   date: 2026-08-10 19:00:18
   path: https://bprpisync.github.io/stash/main/stash-app-drawer.zip
-  sha256: abbbbec284b63819a5320e31865b3d6e280de07c746f100c209db04dec254867
+  sha256: 2297a77a3b2767c332564f7b0222dd0269cd2beee4a0a8ace9c1fb1dbd2f6785
 - id: stashaudioplayer
   name: Stash Audio Player
   metadata:
@@ -4011,13 +4023,13 @@
   path: https://jsmthy.github.io/stash-plugins/main/stashIngest.zip
   sha256: 6e84a1964721c6954d9c7b0f5cf30fbfb94275f24e3f96c507b4977b9ab3ff47
 - id: StashInteractiveTools
-  name: Stash Interactive Tools (alpha)
+  name: Stash Interactive Tools (main)
   metadata:
     description: Enhance your Stash Interactive experience
-  version: 1.2.0-alpha.15
-  date: 2026-10-28 05:40:03
-  path: https://github.com/xtc1337/StashInteractiveTools/releases/download/v1.2.0-alpha.15/StashInteractiveTools-1.2.0-alpha.15.zip
-  sha256: fd9894ac0d1b6888663b730fd3a263ab2792dc50e9b8ae0d0bb487444c92064d
+  version: 1.2.0
+  date: 2026-12-28 17:04:50
+  path: https://github.com/xtc1337/StashInteractiveTools/releases/download/v1.2.0/StashInteractiveTools-1.2.0.zip
+  sha256: e78734d35469f9e2e45cd28d52ea5af204104eebb8f27a2a3e22a87256925cf8
 - id: stashJellyfinExport
   name: Stash Jellyfin Exporter
   metadata:
@@ -4090,7 +4102,7 @@
   version: 3.19.1-e722913
   date: 2026-12-12 12:57:30
   path: https://ordureconnoisseur.github.io/plugins/main/multiView.zip
-  sha256: 03315abfdd77b620f3dfbb5808ba2f8c186fa89c0f81987623341024f7a2d18a
+  sha256: 4429f55a7b6b27d911ce0b8876d8c44413cb8a5a7b72d5839eba5e9b78c1c6ca
 - id: stashNewPerformerFilterButton
   name: Stash New Performer Filter Button
   metadata:
@@ -4120,7 +4132,7 @@
   version: 1.0-43feb59
   date: 2025-12-20 01:59:59
   path: https://stashapp.github.io/CommunityScripts/stable/stashNotes.zip
-  sha256: 5ad3d28b622335307a401bd35e5b761ac3439dc544613108d260e10c6121f565
+  sha256: e715da85b93a30abed3a937058d24cfaeb3e560a912e1969948de17adbd80870
 - id: stashOpenMediaPlayer
   name: Stash Open Media Player
   metadata:
@@ -4332,7 +4344,7 @@
   version: 0.6.1-9fae7ec
   date: 2026-09-05 06:43:46
   path: https://stashapp.github.io/CommunityScripts/stable/stash-scheduler.zip
-  sha256: 86853641aec54b1f4faf9b3be5f36307a848bc2437242161690bd0334636e652
+  sha256: 6c765ceef59d59a79e5a745de296a838638b5e0c5800aae820f0769d1b7b4f6d
 - id: stashScrapeDescriptionDiff
   name: Stash Scrape Description Diff
   metadata:
@@ -4593,7 +4605,7 @@
   version: 0.0.1-43feb59
   date: 2025-12-20 01:59:59
   path: https://stashapp.github.io/CommunityScripts/stable/stashAppAndroidTvCompanion.zip
-  sha256: b112e99e173ac346c4e6b6253845933912585328443b5e99a1e8cd7067f32bab
+  sha256: 841e2559a07cb0aafc125b24b381233da7cde43cfcaed89c7805b0c2041f4667
 - id: stashdb-performer-gallery
   name: stashdb performer gallery
   metadata:
@@ -4606,7 +4618,7 @@
   version: 0.4-fbb1a91
   date: 2026-09-13 13:10:32
   path: https://stashapp.github.io/CommunityScripts/stable/stashdb-performer-gallery.zip
-  sha256: bf77c65a0bd2acaa495bdc0a3f222737a63fcbdbdd0425b9b1744140815acd67
+  sha256: 07d1dcfa605d77180a5e7a024cdc7917024f597bd63615bb777e10e9129d63eb
 - id: stashDBSync
   name: StashDB Sync
   metadata:
@@ -4715,7 +4727,7 @@
   version: 1.1-43feb59
   date: 2025-12-20 01:59:59
   path: https://stashapp.github.io/CommunityScripts/stable/stashNotifications.zip
-  sha256: d08391307465846d471e1824717c749a3723f9ab990d6e271058a4e6d80120e2
+  sha256: 6e89dde539156f52434606e4714521824b423451a329a06d1216622cb361cc43
 - id: stashTagPerformerImage
   name: stashTagPerformerImage
   metadata:
@@ -4889,7 +4901,7 @@
   version: 0.1-eeebafb
   date: 2026-05-30 04:14:41
   path: https://stashapp.github.io/CommunityScripts/stable/tagGalleriesFromImages.zip
-  sha256: 0c951fc92afb44047a9def0d85bee1af76e7638c941fec8b3cd1dcaba98a5768
+  sha256: 0c8dac7298afda1760258f4334e823de0e9f2b80fb9699fa1a6145f8ac91cc04
 - id: tagGraph
   name: Tag Graph
   metadata:
@@ -4923,7 +4935,7 @@
   version: 1.1-eeebafb
   date: 2026-05-30 04:14:41
   path: https://stashapp.github.io/CommunityScripts/stable/tagImagesFromGalleries.zip
-  sha256: 2c7ccc018cfd98c871d62e70cf58916dc9b23658ea2356e311cda407ac180661
+  sha256: ccc1307214b0398364108f23b9f540c93948b139155031d22582ead193a6ea11
 - id: tagImagesWithPerfTags
   name: Tag Images From Performer Tags
   metadata:
@@ -4931,7 +4943,7 @@
   version: 0.2-8d8e2a9
   date: 2026-06-07 09:29:33
   path: https://stashapp.github.io/CommunityScripts/stable/tagImagesWithPerfTags.zip
-  sha256: d88c2583614dedeb188f1bae412000fd7f6616768b7d54d472313570d43bd39c
+  sha256: 0023baf57242808ed5ac1adbe490879190feae9604f904b9e5d6e874939fdc9e
 - id: tagManager
   name: Tag Manager
   metadata:
@@ -4976,7 +4988,7 @@
   version: 1.0.3-1277b24
   date: 2026-08-24 00:51:23
   path: https://stashapp.github.io/CommunityScripts/stable/tagScenesWithPerfTags.zip
-  sha256: 2f73dab3d6ecd41b3fc7e6784b772ae048eb8021f6e778df175e1e98becc0cd4
+  sha256: 0571a91ed22040a1644b9c70d691426573e7995a57f72d93d2668df53bbd74e1
 - id: TagSidebar
   name: Tag Sidebar
   metadata:
@@ -5042,7 +5054,7 @@
   version: 0.5-0587f0d
   date: 2026-02-19 14:37:15
   path: https://stashapp.github.io/CommunityScripts/stable/tagCopyPaste.zip
-  sha256: 1e75c086422bf14d362139129b6c8cc3c581a02dcd5bb02aaf744d075805e041
+  sha256: 2f3b7a18b6198c8cbaecfc95d7c982a48af3305f511a217101c272c13997a6d5
   requires:
   - CommunityScriptsUILibrary
 - id: tagger-img-res
@@ -5110,10 +5122,10 @@
   name: The Porn DB Markers
   metadata:
     description: Sync Markers from The Porn DB aka theporndb.net
-  version: 0.4.5-538b0ff
-  date: 2026-11-15 10:40:45
+  version: 0.4.5-90f78e8
+  date: 2026-12-28 19:16:25
   path: https://stashapp.github.io/CommunityScripts/stable/TPDBMarkers.zip
-  sha256: 897155d31cab271f47ef6ddc9fe79c5706c3c1b4cd94b248da62c2ca660ae1b3
+  sha256: 8c17f03472d17b1b746ce193c334d246803a263f02192deb741c710b86a6eaa1
 - id: TheaterMode
   name: Theater Mode
   metadata:
@@ -5130,7 +5142,7 @@
   version: 3.0.0-9e98f76
   date: 2026-10-15 21:59:47
   path: https://stashapp.github.io/CommunityScripts/stable/Theme-BlackHole.zip
-  sha256: ed052b4f811c79b3078b6d8ee11a93318efe8c1bfe024649cea0d8be59943d09
+  sha256: abdfafb73753e986ed5f1998b6039795716c1b2d7a6f6dc2d286c3d141cd1f55
 - id: Theme-CityPop
   name: Theme - City Pop
   metadata:
@@ -5149,7 +5161,7 @@
   version: 0.1-43feb59
   date: 2025-12-20 01:59:59
   path: https://stashapp.github.io/CommunityScripts/stable/Theme-ColorPalette.zip
-  sha256: 6e4242fabae05ee3ef59c39af288145feded5123ec28b0276f5d6de6467ee44a
+  sha256: b9b453e96da2b30e1e91c0f0698bf8a5b84506f514512b6fbba4d39ea425c501
 - id: Theme-Juicy
   name: Theme - Juicy
   metadata:
@@ -5176,7 +5188,7 @@
   version: 0.3.0-296b58d
   date: 2026-10-15 21:56:16
   path: https://stashapp.github.io/CommunityScripts/stable/Theme-Minimal.zip
-  sha256: 38fb60c42f9db7cb069b0c3abfb3a38b3cce77bbe75ba95a537f0f0e1022b126
+  sha256: 7a56ae98fb04a35469519e7700a409376d3a357ca04b32326309f28045909276
 - id: Theme-ModernDark
   name: Theme - ModernDark
   metadata:
@@ -5184,7 +5196,7 @@
   version: 1.3-c10e0d2
   date: 2025-12-24 20:34:07
   path: https://stashapp.github.io/CommunityScripts/stable/Theme-ModernDark.zip
-  sha256: a5012299f8679527f95489c73e1eb2c4012b8f5172da85b8390d59924875f0a4
+  sha256: d817cfed84f1154a549384ab0529bab3ac964e42d11553b7dae40d9fed5fb3fc
 - id: Theme-NeonDark
   name: Theme - NeonDark
   metadata:
@@ -5192,7 +5204,7 @@
   version: 2.0-541199c
   date: 2026-10-15 21:49:05
   path: https://stashapp.github.io/CommunityScripts/stable/Theme-NeonDark.zip
-  sha256: 88509b73bc6bdeb1119eae7155efc5163f474ead6a0d258a43c60cf61b8f6565
+  sha256: 58b8b35ddc42d7d88da5994f8326411756cff1fa139dea3133072a867db4502d
 - id: Theme-Night
   name: Theme - Night
   metadata:
@@ -5200,7 +5212,7 @@
   version: 0.1-43feb59
   date: 2025-12-20 01:59:59
   path: https://stashapp.github.io/CommunityScripts/stable/Theme-Night.zip
-  sha256: d4e60a6e0e6159659d6003fa9beea347fae4e16442519d2d535b1d44600eff45
+  sha256: 31c94796ceda23d04c4969f1f07bfdf479bb7333abe3f75cdec24ea3d8c595bc
 - id: Theme-Overclock
   name: Theme - Overclock
   metadata:
@@ -5226,7 +5238,7 @@
   version: 2.0.0-b3eb20b
   date: 2026-10-15 22:06:59
   path: https://stashapp.github.io/CommunityScripts/stable/Theme-Plex.zip
-  sha256: 51d87062b942d34a5682b3c4178d1606b68549e7bc7e4e24fb1945fe0d680227
+  sha256: 8833056a9a267e75789781505a636c0f0ca380f5fb4538cdcf6114c2d6c39719
 - id: Theme-PornHub
   name: Theme - Pornhub
   metadata:
@@ -5234,7 +5246,7 @@
   version: 2.0.0-8ae8205
   date: 2026-10-15 22:04:11
   path: https://stashapp.github.io/CommunityScripts/stable/Theme-PornHub.zip
-  sha256: 71d0d72ac2500ea689c77730ac05c8ec70fc1a024811dc36a5b8ebf70435dd4d
+  sha256: f0b7b4936e2fa8d898c1fd44fb0043eba1f25993046a025fb4794df9f33f01a9
 - id: Theme-Pulsar
   name: Theme - Pulsar
   metadata:
@@ -5242,7 +5254,7 @@
   version: 2.0-3e845f8
   date: 2026-10-15 21:45:21
   path: https://stashapp.github.io/CommunityScripts/stable/Theme-Pulsar.zip
-  sha256: c40b98581024a7d0f7e4d67783cae30a3875f8ffc6843a5bab4d0da0327f4ee6
+  sha256: 1ba533159b94b1b28f47c61583b5ceef03bfc9c7032f714f69948508e8c1bbc2
 - id: Theme-PulsarLight
   name: Theme - PulsarLight
   metadata:
@@ -5250,7 +5262,7 @@
   version: 1.0-9f63088
   date: 2026-10-15 22:01:46
   path: https://stashapp.github.io/CommunityScripts/stable/Theme-PulsarLight.zip
-  sha256: 10d498084017208f9b6c6617184748b8408f20488b5adfc00ab234f470a4c80b
+  sha256: 89d40a213db71e0a299d9d42ea116bcfa48214a07e7f93692de16dfe7cf456ba
 - id: Theme-RoundedYellow
   name: Theme - Rounded Yellow
   metadata:
@@ -5258,7 +5270,7 @@
   version: 2.0-f2c0ead
   date: 2026-10-15 22:08:47
   path: https://stashapp.github.io/CommunityScripts/stable/Theme-RoundedYellow.zip
-  sha256: 169a7d0a13439431606a000c931d143051d08f8434b5ff309b715c8ffcac7c12
+  sha256: 7bde1f0efbe56dcb7fce51a08f2a0de2f8d4c5a66fcb69fcffec3bae185f6b48
 - id: themeSwitch
   name: Theme Switch
   metadata:
@@ -5266,7 +5278,7 @@
   version: 2.1.3-c50978e
   date: 2026-10-15 22:14:55
   path: https://stashapp.github.io/CommunityScripts/stable/themeSwitch.zip
-  sha256: 428b851c3921ed3dd9639e523da4ffdbd7de80934090204444ac420ed7c7a47d
+  sha256: a609d5a16aafe346e35d75f533ff0a75c1a5dfd4180d7b205e295bd8d937676e
   requires:
   - CommunityScriptsUILibrary
 - id: ThumbPreviews
@@ -5277,7 +5289,7 @@
   version: 1.0-d431f73
   date: 2026-08-07 19:24:51
   path: https://stashapp.github.io/CommunityScripts/stable/ThumbPreviews.zip
-  sha256: 7545ca7b15c65f188e776ce4b0f1c6184c6d41801920446645c099bb64c81cbe
+  sha256: 755035a6f689d77d9f4b1451813efeff77bb5cc8ad88b76298319d421f58ca08
 - id: timestampTrade
   name: Timestamp Trade
   metadata:
@@ -5285,7 +5297,7 @@
   version: 0.8.2-43feb59
   date: 2025-12-20 01:59:59
   path: https://stashapp.github.io/CommunityScripts/stable/timestampTrade.zip
-  sha256: 281d531d52702b446701b023f581c36395cb426db77b7725517741cd8bde33a4
+  sha256: caf1f700fc9868d18795408a366b3a40a9d1aa2d2dbe5c87e277a928987b7ea6
 - id: TitleFormatter
   name: TitleFormatter
   metadata:
@@ -5305,7 +5317,7 @@
   version: 1.2-43feb59
   date: 2025-12-20 01:59:59
   path: https://stashapp.github.io/CommunityScripts/stable/titleFromFilename.zip
-  sha256: dafd445edbbbb51b9fda249f5c4f6389591a6c47a76dc4cb0ab172a55620ce30
+  sha256: 2a3f5316ba9cc998a131103808e4205047925fab1ec606f884154e7c98b4b636
 - id: titleobserver
   name: titleobserver
   metadata:
@@ -5434,7 +5446,7 @@
   version: 0.1.1-43feb59
   date: 2025-12-20 01:59:59
   path: https://stashapp.github.io/CommunityScripts/stable/VideoBanner.zip
-  sha256: 4f4319ffd8df1ce99c745e5343ee0359c147b234fe1c4623fcd809d20bdf231f
+  sha256: 528e14be1e3aef8cd2d50c0dfb78da7988eab57f30aaf616880d4e8dbf9069fa
 - id: videoChapterMarkers
   name: Video Chapter Markers
   metadata:
@@ -5442,7 +5454,7 @@
   version: 1.1-43feb59
   date: 2025-12-20 01:59:59
   path: https://stashapp.github.io/CommunityScripts/stable/videoChapterMarkers.zip
-  sha256: fd379ebf87cc4e6286846a8e2e23df66fc8400d81d40f7c690cf753a75d3e698
+  sha256: 0aa20c965f46f5be47a6e0ac7e2afb2de37cd31d24ddd1d219888877fd1aa120
 - id: VideoScrollWheel
   name: VideoScrollWheel
   metadata:
@@ -5453,7 +5465,7 @@
   version: 0.4-43feb59
   date: 2025-12-20 01:59:59
   path: https://stashapp.github.io/CommunityScripts/stable/VideoScrollWheel.zip
-  sha256: 8d38b4e7e97f28d2a6da4b1ff162b2fdf4fb1b4d6cea6821b8789e621a3885b5
+  sha256: fb970746d4757967beb5f0793dbaca9d8e023af3a359d90d07628f103773d751
   requires:
   - CommunityScriptsUILibrary
 - id: opie_vintageFilms
@@ -5471,7 +5483,7 @@
   version: 2.13.1-8a8855f
   date: 2026-11-29 00:02:31
   path: https://stashapp.github.io/CommunityScripts/stable/visage.zip
-  sha256: ecb421f52349a039afd65f59cdc705617603582164f06ba641a815b81aa409f2
+  sha256: b6addbf1ac19daa1d0364530dbd8b901e796ef8cb4022001bc8bc7e04f53d681
 - id: vjs-mmb-fullscreen
   name: vjs-mmb-fullscreen
   metadata:

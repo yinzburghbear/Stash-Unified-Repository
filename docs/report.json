@@ -1,7 +1,7 @@
 {
   "sources_total": 102,
-  "sources_working": 93,
-  "packages": 580,
+  "sources_working": 92,
+  "packages": 581,
   "failed": [
     {
       "url": "https://atreemandork.github.io/index.yml",
@@ -34,6 +34,10 @@
     {
       "url": "https://raw.githubusercontent.com/evolite/stashgifs/master/index.yml",
       "error": "404 Client Error: Not Found for url: https://raw.githubusercontent.com/evolite/stashgifs/master/index.yml"
+    },
+    {
+      "url": "https://surging9143.codeberg.page/index.yml",
+      "error": "502 Server Error: Bad Gateway for url: https://surging9143.codeberg.page/index.yml"
     },
     {
       "url": "https://thismanyboyfriends2.github.io/stash-plugins/main/index.yml",
@@ -171,18 +175,18 @@
     },
     {
       "id": "StashInteractiveTools",
-      "kept": "https://raw.githubusercontent.com/xtc1337/StashInteractiveTools/alpha/stash-alpha.yml",
-      "kept_version": "1.2.0-alpha.15",
-      "skipped": "https://raw.githubusercontent.com/xtc1337/StashInteractiveTools/next/stash-next.yml",
-      "skipped_version": "1.1.1-next.1",
+      "kept": "https://raw.githubusercontent.com/xtc1337/StashInteractiveTools/next/stash.yml",
+      "kept_version": "1.2.0",
+      "skipped": "https://raw.githubusercontent.com/xtc1337/StashInteractiveTools/alpha/stash-alpha.yml",
+      "skipped_version": "1.2.0-alpha.15",
       "selection_reason": "highest_version"
     },
     {
       "id": "StashInteractiveTools",
-      "kept": "https://raw.githubusercontent.com/xtc1337/StashInteractiveTools/alpha/stash-alpha.yml",
-      "kept_version": "1.2.0-alpha.15",
-      "skipped": "https://raw.githubusercontent.com/xtc1337/StashInteractiveTools/next/stash.yml",
-      "skipped_version": "1.1.0",
+      "kept": "https://raw.githubusercontent.com/xtc1337/StashInteractiveTools/next/stash.yml",
+      "kept_version": "1.2.0",
+      "skipped": "https://raw.githubusercontent.com/xtc1337/StashInteractiveTools/next/stash-next.yml",
+      "skipped_version": "1.2.0-next.1",
       "selection_reason": "highest_version"
     },
     {
