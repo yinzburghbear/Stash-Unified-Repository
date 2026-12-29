@@ -91,10 +91,10 @@
   sha256: bbc44e2b53afdf566d066682d8dbf321cbf33b2c72035be46217b3cc908a0a4a
 - id: ArchiveToolkit
   name: Archive Toolkit
-  version: 0.8.0
-  date: '2026-12-22 12:04:54'
+  version: 0.9.0
+  date: '2026-12-29 10:52:02'
   path: https://allisless0.gitlab.io/stash-plugins/main/ArchiveToolkit.zip
-  sha256: ea962ef5c9424ec40f8a70943ac4bf111cd0f5e0ba96ba26ca1a7f24cf6556c9
+  sha256: 895d36656cfde7216a166aef84189c2597eeb1c001077f16633a1fee32733d0b
   metadata:
     description: 'Which organized scenes are in their final archive format, and moves
       them there: a smarter Librarian. A scan (a Stash task that only reads, a page
@@ -291,9 +291,9 @@
   metadata:
     description: Scrapes many performers at once, with selectable scrapers and fields.
   version: 0.5.4
-  date: '2026-10-26 18:02:25'
+  date: '2026-12-29 12:53:19'
   path: https://jacksyy420.github.io/Stash-Plugins/BulkPerformerScraper.zip
-  sha256: 991954f5835335f34274ff592d494c4dc74b77835e7dae3c98662c8445f7062f
+  sha256: 10c5734b01b7f7d3331916093c3e58a378255e0634e396144052899486e9f454
 - id: card-eye-candy
   name: Card Eye Candy
   metadata:
@@ -405,16 +405,25 @@
   date: 2026-05-29 18:57:39
   path: https://jweno.github.io/stash-clips-source/main/clips.zip
   sha256: 542d3ff0bb188f7ecfbdaa7454879a223e90276dd4edda434bd5561ebda5c858
+- id: CloudMediaBackup
+  name: Cloud Media Backup
+  metadata:
+    description: Beta version. Backs up your scene and gallery files to Mega, chosen
+      by rules. Does not back up the Stash database or the generated files.
+  version: 0.1.0-df13305
+  date: 2026-12-29 17:12:58
+  path: https://pouki-dlb.github.io/stash-plugins/main/CloudMediaBackup.zip
+  sha256: 44f86dcacfe3c23d2dfd57add72b8afacfef2d4f2cebda35bca710104331e357
 - id: collapsible-plugin-settings
   name: Collapsable Plugin Settings
   metadata:
     description: Adds Collapse all / Expand all, a default state and sorting to the
       plugins in Settings â Plugins and Settings â Tasks â Plugin Tasks, plus an Enable/Disable
       slider.
-  version: 0.12.4
-  date: '2026-12-11 16:19:50'
+  version: 0.12.7
+  date: '2026-12-28 20:51:33'
   path: https://jacksyy420.github.io/Stash-Plugins/collapsible-plugin-settings.zip
-  sha256: 8261478ade901f38615f0ee85156b50605ebed9ea23c4e32d7dba11289839682
+  sha256: d2315c62661d84980081aab3d9339a330fd0bdb5bc4ac34f81b8894dcf47c431
 - id: CollapsablePluginSettingsI18n
   name: Collapsable Plugin Settings I18n
   metadata:
@@ -431,7 +440,7 @@
   version: 1.7.3
   date: '2026-12-22 12:04:54'
   path: https://allisless0.gitlab.io/stash-plugins/main/Collections.zip
-  sha256: 1a087b075c55d0edf68057352f2acff734faa6bcfe57325e127d38ca6603eef6
+  sha256: 2ddff273144f3eaf8264947ed542debf1be423deb5d2eb51626ea24a6ce9299e
   metadata:
     description: 'Give a studio its own tab in the top bar, sorted by O count, and
       keep it out of the main Scenes list. Optional round scores for Cock Hero videos:
@@ -571,6 +580,16 @@
   date: 2026-02-26 17:34:13
   path: https://pitaminvorn.github.io/stashapp-plugins-repo/main/DefaultCaption.zip
   sha256: 185b375bb7084513955b99bdfe94c19e600206ede85e88c1fe8bff20e11a342a
+- id: delete-from-player
+  name: Delete from Player
+  metadata:
+    description: Add a configurable trash button and video file size to the Stash
+      scene player. The button opens the built-in delete confirmation. Requires Stash
+      v0.28.0 or later.
+  version: 1.2.2-a459206
+  date: '2026-12-29 02:29:51'
+  path: https://plugvr-studio.github.io/stash-plugins/main/delete-from-player.zip
+  sha256: b77c12851bd1af5bf871923bfe59a66f6cdbc08b7b71008733bec6e83cb311b0
 - id: DetailsTagsOverhaul
   name: Details Tags Overhaul
   metadata:
@@ -771,10 +790,10 @@
   - cssThemeFontLoader
 - id: DownloadsToolkit
   name: Downloads Toolkit
-  version: 0.23.0
-  date: '2026-12-22 12:04:54'
+  version: 0.25.0
+  date: '2026-12-29 10:57:26'
   path: https://allisless0.gitlab.io/stash-plugins/main/DownloadsToolkit.zip
-  sha256: 742ed1e0442a3714fb8af10c3d1f5f1a633b787ecbe53d2bfebdd376d5375b47
+  sha256: 3b4cac116730f1310c2ce74afd9bbe391b85105507306244532ea29472f171c4
   metadata:
     description: 'Gets a scene a performer''s Catalog lists as missing, through Whisparr
       v3 and qBittorrent (and Prowlarr''s wider search, optional), and brings it into
@@ -782,14 +801,16 @@
       is scored against the scene (date, site, performers, title words), so a scene
       named differently on the indexers is still found; scene codes and part numbers
       are read and tag words count less; a sure match is taken by itself (1080p first),
-      likely ones are listed to choose from, with the best pick on top and the indexer
-      that offers each. A Get button on the Catalog''s cards, and its own page at
-      /downloadstoolkit: Downloads (scene cards: what needs you, what downloads, what
-      waits, what came in, each with the indexer it comes from; Find releases searches
-      ahead for all that need you), History, and Settings (the setup: addresses and
-      logins, Test connection, the setup checklist, the folder mapping, the limits).
-      Only the server part talks to Whisparr, Prowlarr and qBittorrent; the API keys
-      and the password are kept in a file on the Stash server, never in these settings.
+      with none a Get you press takes the likeliest and says so (Wrong scene picks
+      another), and all are listed to choose from, with the best pick on top and the
+      indexer that offers each. A Get button on the Catalog''s cards, with ticks to
+      get several at once, and its own page at /downloadstoolkit: Downloads (scene
+      cards: what needs you, what downloads, what waits, what is still looked for,
+      what came in, each with the indexer it comes from; Find releases searches ahead
+      for all that need you), History, and Settings (the setup: addresses and logins,
+      Test connection, the setup checklist, the folder mapping, the limits). Only
+      the server part talks to Whisparr, Prowlarr and qBittorrent; the API keys and
+      the password are kept in a file on the Stash server, never in these settings.
       Finished downloads come into Stash while the page is open, and with no page
       open whenever the task Check downloads runs (a Tasks Toolkit routine, daily
       at most today, or the server''s cron).'
@@ -1060,10 +1081,10 @@
   sha256: b74291fd2c382a898c2dec1a538ff9468239523bf18a46041f833d20b08844c6
 - id: Flexoki
   name: Flexoki Theme
-  version: 1.17.1
-  date: '2026-12-22 12:04:54'
+  version: 1.19.0
+  date: '2026-12-29 10:52:02'
   path: https://allisless0.gitlab.io/stash-plugins/main/Flexoki.zip
-  sha256: 3ad831ae31583f95da9ec87e6e7c9eead0ef886ca52d07b23172c3258d604cfa
+  sha256: 49707843d2d8eda3ef78983cea881d6e03139242aa3650f2c69119c456d3683b
   metadata:
     description: 'A warm ink-and-paper theme for Stash, built on Steph Ango''s Flexoki
       palette: every colour in Stash''s interface remapped, with depth (raised cards
@@ -1140,10 +1161,10 @@
   sha256: 03baa129ad76a0bcc4fa34db7eed77d21cb3eaa832acf012a541d769e6b01d54
 - id: IntifaceSync
   name: Funscript Toolkit
-  version: 1.113-vibe
-  date: '2026-12-22 12:04:54'
+  version: 1.114-vibe
+  date: '2026-12-29 11:07:51'
   path: https://allisless0.gitlab.io/stash-plugins/main/IntifaceSync.zip
-  sha256: df24148e14023154b767359d2ac3f47564b4a98fd7ab3e5370350c01073e37cc
+  sha256: 1c312898fa347130ae9d3cc313f1e56a80ec9d39e3fc5a231ffe9d86f3e27c2c
   metadata:
     description: 'Plays funscripts on your toy while you watch: strokers and vibrators
       through Intiface Central (Buttplug.io), or a Handy over WiFi. Manual patterns,
@@ -1153,7 +1174,7 @@
   version: 0.13.0
   date: '2026-12-22 12:04:54'
   path: https://allisless0.gitlab.io/stash-plugins/main/GalleriesToolkit.zip
-  sha256: bb5ec7469ee5c8ceef351454e1599e17b892add87d1ccd3abe1d982828aaf6c6
+  sha256: 83707dec9ae2220863f901e2fe0787661696c89af8d71ab4981ed702d9ee72d9
   metadata:
     description: Fills in image galleries downloaded as folders. A background scan
       reads each folder (site, post, title, the performers and studios you have, the
@@ -1618,10 +1639,10 @@
   - CommunityScriptsUILibrary
 - id: Insights
   name: Insights
-  version: 2.23.0
-  date: '2026-12-22 12:04:54'
+  version: 2.24.0
+  date: '2026-12-29 10:52:02'
   path: https://allisless0.gitlab.io/stash-plugins/main/Insights.zip
-  sha256: aa0820536aaae7bdb867081b1a847da41c236fae19dc5357c6a78d5d5672888b
+  sha256: c2de5621f9f84b60f3d31e321845877e6e4c62953aaee4628b39cc6d5c7dcb05
   metadata:
     description: 'A stats dashboard on Stash''s Stats page, in six tabs: You (O''s,
       streaks, a year calendar, watch time, what works for you by performer and scene
@@ -1747,7 +1768,7 @@
   version: 2.34.2
   date: '2026-12-22 12:04:54'
   path: https://allisless0.gitlab.io/stash-plugins/main/Lockdown.zip
-  sha256: 7604d235155836a2ce062c5a044095bf491122ee76eddde0f3ed643793930bf0
+  sha256: 19dc6520e8b53ad5db86543ad310495c1ecb3c94b08756c5668e493e5cf2dfc5
   metadata:
     description: 'Lock Stash to a performer (or 2 to 4 together), a studio, or one
       or more tags (on the scenes or on their performers) until you get out (cards
@@ -1762,10 +1783,10 @@
       on one; the leaderboard ranks the performers you watched most.'
 - id: Lockdown2
   name: Lockdown 2
-  version: 2.28.1
-  date: '2026-12-22 12:04:54'
+  version: 2.29.0
+  date: '2026-12-29 10:52:02'
   path: https://allisless0.gitlab.io/stash-plugins/main/Lockdown2.zip
-  sha256: af7fe040335f4a9f3efa5d4313d588938a470d0e83ac7eda95216b423445199b
+  sha256: c46662cbf36cf932c87c8dbd0e24401a7e68f6b2ed374782eda72cf1945613a9
   metadata:
     description: 'The next Lockdown, a card game: lock Stash to a performer (or 2
       to 4), a studio or a tag and fight your way out. Pick a way out (Finish, Timer,
@@ -1955,10 +1976,10 @@
   sha256: b0b6d939938cfdc0651fbe2399443669d965f2e22869a6bdb4e1ec401de45175
 - id: Movies
   name: Movies Toolkit
-  version: 1.13.0
-  date: '2026-12-22 12:04:54'
+  version: 1.14.0
+  date: '2026-12-29 10:52:02'
   path: https://allisless0.gitlab.io/stash-plugins/main/Movies.zip
-  sha256: 55e80b6f1745f054a925507c58539c9a98906954fbe08c337be7c056354e8973
+  sha256: bd5b39b0ca7d1ce8523fb4933a7994df951b0914c253b0e5c44ca7753162d15f
   metadata:
     description: 'Turns your scenes into movies. Scans for the movie each scene belongs
       to, then makes the ready ones in one go: covers, details, numbered scenes. Fills
@@ -2247,6 +2268,16 @@
   date: 2026-04-19 04:26:56
   path: https://feederbox826.github.io/plugins/main/overlay-info.zip
   sha256: c6ebe3b79601bcb428350b0f3c15b55b9c417c14f4b42e8d3596352d80d860e6
+- id: pair-qr
+  name: Pair QR
+  metadata:
+    description: Pair PlugVR or StashXR with this Stash server, or generate a QR code
+      from custom text. StashXR supports API key and password login. Find Pair QR
+      in Settings -> Security. Requires Stash v0.27.0 or later.
+  version: 1.6.1-80b87ce
+  date: '2026-12-29 16:12:51'
+  path: https://plugvr-studio.github.io/stash-plugins/main/pair-qr.zip
+  sha256: 704e6b7c6c60085eb76dca4e2325e369c081c8af530b71c8fa8d1e8280a580d5
 - id: PanicButton
   name: PanicButton!
   metadata:
@@ -2255,7 +2286,7 @@
   version: 2.1.0-8ad60c6
   date: 2026-08-04 01:07:52
   path: https://pouki-dlb.github.io/stash-plugins/main/PanicButton.zip
-  sha256: b640d22d62f38b09eafa6038f939ac2d373bc782fc01d95d34cbffc92cef1c39
+  sha256: c3026364af4a57c73afd252aa214e268538a659eb724576fb0740772a2842824
 - id: pathParser
   name: Path Parser
   metadata:
@@ -2347,12 +2378,13 @@
 - id: performerImageSearch
   name: Performer Image Search
   metadata:
-    description: Search multiple sources for performer images. Supports mainstream,
-      JAV, male, and trans performers with configurable sources.
-  version: 1.5.1-e5b566f
-  date: 2026-11-20 04:28:21
+    description: Search multiple sources for performer images, or set any image in
+      your library as one. Supports mainstream, JAV, male, and trans performers with
+      configurable sources.
+  version: 1.6.0-5df9fe4
+  date: 2026-12-28 20:19:57
   path: https://carrotwaxr.github.io/stash-plugins/stable/performerImageSearch.zip
-  sha256: 9af5f3bf7201dfbbe148ea021a825b64dd455b83b5459a71cf59af9ac876c76e
+  sha256: 5563e646a47830030fbf38fc06982a0fd26fb1c9184453548ed04be3093c0f68
 - id: performerMerge
   name: Performer Merge
   metadata:
@@ -2489,10 +2521,10 @@
   sha256: bf1678809cbfad70f23e7c99f33f35a924d92c45aa89e9b644230072bab4f0fa
 - id: PerformersToolkit
   name: Performers Toolkit
-  version: 0.70.0
-  date: '2026-12-22 12:04:54'
+  version: 0.73.0
+  date: '2026-12-29 10:52:02'
   path: https://allisless0.gitlab.io/stash-plugins/main/PerformersToolkit.zip
-  sha256: 45e552d8866785c76e27b2aaeee84eb68e225e8646c56bfecf17fdd8599079ca
+  sha256: 5eee764de1835affe737a93198501920db60221ff75d91bd17836eed4b4df160
   metadata:
     description: 'Your performers, complete. On each performer''s page: watch time,
       their rank among your performers and when you last watched them under the name,
@@ -2628,7 +2660,7 @@
   version: 1.0.0-8ad60c6
   date: 2026-08-04 01:07:52
   path: https://pouki-dlb.github.io/stash-plugins/main/QuickFolders.zip
-  sha256: 6a547be70e213fa9efabead23fb16231d0eee8a73d7b77a7046fc222f4ab296c
+  sha256: fbd469c4fea99d6b4f63426f55efc2c4d9bfa7711d7c235067f01d8cd941e090
 - id: quickMarkers
   name: Quick Markers
   metadata:
@@ -2648,22 +2680,23 @@
   sha256: 09749fa453b5a0edc6d591c7103c51c978f0ce42919c46693875d941ae497b09
 - id: QuickTools
   name: Quick Tools
-  version: 1.31.1
-  date: '2026-12-22 12:04:54'
+  version: 1.32.0
+  date: '2026-12-29 10:52:02'
   path: https://allisless0.gitlab.io/stash-plugins/main/QuickTools.zip
-  sha256: 9d7e3c7439bf1ae468e4544c5b20c10a3d41e18fa9f64aa4c7238c95c3258bca
+  sha256: 2ba9bd341371c2ad17addd679b1ff2026403bc7605645e9a615b55752717306f
   metadata:
     description: Keyboard and mouse shortcuts for the scene player and performer pages.
       R rates, M adds a marker (Shift+M a range, Z or U undoes), D marks the scene
       for delete, T adds and removes tags on scenes, performers, images and galleries
       (also the card under the mouse in any list, and the picture open in Stash's
-      image viewer), F switches, renames and deletes saved scene and performer filters,
+      image viewer); with items ticked in a list T and D act on all of them, with
+      one Undo; F switches, renames and deletes saved scene and performer filters,
       the mouse wheel seeks over the player (volume on its left half is a setting,
       off by default), double-click or middle-click jumps through the scene queue.
       With Ratings Toolkit installed, R on a performer's page or over a performer
       card, and Shift+R in the player, open its rating panel. On a phone or tablet
-      a Quick button in the scene's toolbar opens the same tools. Each feature can
-      be turned off.
+      a Quick button on scene, performer and image pages opens the tools that fit
+      there. Each feature can be turned off.
 - id: quickRating
   name: QuickRating
   metadata:
@@ -2753,27 +2786,28 @@
   sha256: ed89a7d1f0cfc4e4ee7114d289a4c6fe6327ade70b6f5416b7d76792efef9b80
 - id: RatingsToolkit
   name: Ratings Toolkit
-  version: 0.8.0
-  date: '2026-12-22 12:04:54'
+  version: 0.9.0
+  date: '2026-12-29 10:52:02'
   path: https://allisless0.gitlab.io/stash-plugins/main/RatingsToolkit.zip
-  sha256: 606e61a6ed2b105f1bf4a698df0a46dcaf1cb834667484864871f944a0e44ef9
+  sha256: 2a49f319b32431d2ac327a2355d8c451a5681409401161007a1edadf36d17429
   metadata:
-    description: 'Rate performers on a few criteria of your own (Face, Body, Passion,
-      Charisma, Consistency, Range by default; groups, weights and what each level
-      means are yours to change), 1 to 5 against the rest of your library, with "not
-      sure" when you are not. The overall score goes to Stash''s own rating, so sorting
-      and filters keep working. R on a performer''s page or over a performer card
-      (with Quick Tools), Shift+R in the player for the performer on screen. Shows
-      what your watching says, who else you gave the same score, and when a rating
-      has gone stale. Compare mode: two performers side by side, pick the one higher
-      on a criterion (arrow keys or a tap); rounds mostly among performers with the
-      same score, and suggested changes at the end to accept or skip; the answers
-      also set a finer order inside a level (many 5s no longer all rate 10), and a
-      top-tier round orders everyone rated 9 or more. A Rate queue of unrated and
-      stale performers, a criteria editor that keeps old scores attached when you
-      rename, split or merge, a one-time import from the Advanced Rating plugin''s
-      star tags (nothing deleted), and History with undo. Scores are kept by Suite
-      Data when it is installed.'
+    description: 'Rate performers with one number, or your favourites on a few criteria
+      of your own (Face, Body, Passion, Charisma, Consistency, Range by default; groups,
+      weights and what each level means are yours to change), 1 to 5 against the rest
+      of your library, with "not sure" when you are not. The overall score goes to
+      Stash''s own rating, so sorting and filters keep working. R on a performer''s
+      page or over a performer card (with Quick Tools), Shift+R in the player for
+      the performer on screen. Shows what your watching says, who else you gave the
+      same score, and when a rating has gone stale. Compare mode: two performers side
+      by side, pick the one higher on a criterion (arrow keys or a tap); rounds mostly
+      among performers with the same score, and suggested changes at the end to accept
+      or skip; the answers also set a finer order inside a level (many 5s no longer
+      all rate 10), and a top-tier round orders everyone rated 9 or more. Lists of
+      who was never rated (the ones you play most first), who has gone stale, and
+      whose rating is at odds with their scenes or your watching, a criteria editor
+      that keeps old scores attached when you rename, split or merge, a one-time import
+      from the Advanced Rating plugin''s star tags (nothing deleted), and History
+      with undo. Scores are kept by Suite Data when it is installed.'
 - id: rebrand
   name: Rebrand
   metadata:
@@ -2881,6 +2915,16 @@
   date: 2025-08-04 09:25:07
   path: https://f4bio.github.io/stash-plugins/main/renamerOnUpdateDevelop.zip
   sha256: 656c21e61b914999c207dd6bd9981b6136f63447e2a38c4b92756a3eac6ab37b
+- id: reset-resume
+  name: Reset resume time and play count
+  metadata:
+    description: Set Resume Time, Play Count or both to 0 for every scene, or only
+      for scenes with chosen tags. Resetting Play Count also clears the play history.
+      Play Duration stays unchanged. Requires Stash v0.27.0 or later.
+  version: 2.4.0-a459206
+  date: '2026-12-29 02:29:51'
+  path: https://plugvr-studio.github.io/stash-plugins/main/reset-resume.zip
+  sha256: 829876d75414090486dfb210bd18d57d8f16889dac2a2102783200c7be614e98
 - id: restash
   name: Restash
   metadata:
@@ -2997,12 +3041,12 @@
 - id: SceneSnapshot
   name: Scene Snapshots
   metadata:
-    description: Screenshot suggestions in the scene player, save them as images in
-      the library path, set cover
-  version: 1.0.1
-  date: '2026-10-09 22:17:36'
+    description: Suggests screenshots from the scene player. Save them as images in
+      your library or set one as the scene cover image.
+  version: 1.0.3
+  date: '2026-12-28 21:26:27'
   path: https://jacksyy420.github.io/Stash-Plugins/SceneSnapshot.zip
-  sha256: 04c9ee4e193baf9d818f19f3e93e0efb35f1435ffd77386cddedce42c7a95c95
+  sha256: 204016d2f2d38f9e7e21390c9ab66c0aa5180624ea40dd5fb5f785b0935b4e90
 - id: sceneTagCleaner
   name: Scene Tag Cleaner
   metadata:
@@ -3113,10 +3157,10 @@
   sha256: bf6089e5204a5e8290f21e9206b7a0ac5635fd6d3960d606307f05e21f5315f9
 - id: SceneToolkit
   name: Scenes Toolkit
-  version: 0.34.0
-  date: '2026-12-22 12:04:54'
+  version: 0.38.0
+  date: '2026-12-29 10:52:02'
   path: https://allisless0.gitlab.io/stash-plugins/main/SceneToolkit.zip
-  sha256: d08db12a7e8211d9e0056772975ee9f9d6801cef564539c92fea2eea2705a4bf
+  sha256: 76e609a938c0c636435f334b4683fbb98d39b90eeda9ed069751fc92dd9e9e6a
   metadata:
     description: 'Finds details for scenes without a match (the Unmatched tab): by
       fingerprint first, then by what the file name says. Scan in the background,
@@ -3291,6 +3335,15 @@
   date: null
   path: https://misofist.github.io/misofist-stash-plugins/showMarkersOnScenes.zip
   sha256: 9aaf74838ec5f67ab70ceba950801b11b65797ccb96374cb756d04f7d2de93e2
+- id: similarjavLookup
+  name: SimilarJAV Quick Lookup
+  metadata:
+    description: Adds a "Find Similar on SimilarJAV" button on Performer pages to
+      discover similar JAV actresses on similarjav.com.
+  version: 1.0.0-91a0b98
+  date: 2026-12-25 23:29:54
+  path: https://similarjav.github.io/similarjav-stash-plugin/main/similarjavLookup.zip
+  sha256: b7b8ffbd8c1f4b67b0d110817705528f463a7da228eb10806d5aad2f53932805
 - id: SimpleImageCrop
   name: Simple Image Crop
   metadata:
@@ -3646,7 +3699,7 @@
   version: 0.14.0
   date: '2026-12-22 12:04:54'
   path: https://allisless0.gitlab.io/stash-plugins/main/Slideshow.zip
-  sha256: 8f3708424d45ee61c9e376bf0aa85a0eff819ac62fd9825ca6a21b3d8f37e583
+  sha256: 269e625a5d152afbc7cb749ff60256365759b8c12d5dd55d41855ba1d3144c3e
   metadata:
     description: 'Plays pictures full screen, one at a time, on a timer (3, 5, 8 or
       12 seconds, or by hand) with a quick dissolve between them: a Play pictures
@@ -3760,10 +3813,10 @@
   metadata:
     description: Sets performer, studio, group, and gallery ratings to the Bayesian
       average of their rated scenes and images
-  version: 1.0.6
-  date: '2026-10-09 21:04:02'
-  path: https://codeberg.org/surging9143/stashAutoRater/releases/download/v1.0.6/stashAutoRater.zip
-  sha256: c82b7a89dcb7532b937ca2555e509c960da209442e5e25b8c7416c3fdaaa1244
+  version: 1.1.1
+  date: '2026-12-27 22:30:00'
+  path: https://github.com/evolite/stashAutoRater/releases/download/v1.1.1/stashAutoRater.zip
+  sha256: 880f6a3e8e5c8a8da039141ed807a106e732d10f4d96e4a460d78af06efd1e13
 - id: stashBatchCreateAll
   name: Stash Batch Create All
   metadata:
@@ -4572,12 +4625,12 @@
       persistent queue, automatic retry with exponential backoff, circuit breaker
       with outage recovery, health monitoring, selective field sync toggles, and multi-library
       support.
-  version: 1.7.2
-  date: '2026-12-14 13:06:26'
+  version: 1.7.3
+  date: '2026-12-29 03:05:32'
   path: https://raw.githubusercontent.com/trek-e/Stash2Plex/main/Stash2Plex.zip
-  sha256: baad14ff87fcf596d6e193e1570e8ed4f55334756bdeaf67220cb5f8dadff30d
+  sha256: ffce2a33ca133b4c7e9ab050548c4fd1b9cc71c06153bb9b9afb41c1b5522ce7
   source_branch: v1.x.x
-  source_commit: 63fe8b29d116c8c1032cca7c4087119ef6bcb0e0
+  source_commit: a03dc27cca9dd045d6a14b7d4a8a64fb4a27f7d3
   requires:
   - PythonDepManager
 - id: stashAnnotate
@@ -4682,10 +4735,10 @@
   name: StashGifs
   metadata:
     description: Social Media style browsing experience
-  version: 11.25.0
-  date: '2026-12-22 08:58:34'
-  path: https://github.com/evolite/stashgifs/releases/download/v11.25.0/stashgifs.zip
-  sha256: 5efe50bd47b897731bc5bb121a4991d1a22b70cde482b86246e59c2c770cf395
+  version: 11.26.3
+  date: '2026-12-28 20:38:25'
+  path: https://github.com/evolite/stashgifs/releases/download/v11.26.3/stashgifs.zip
+  sha256: dda1182dab538f0948ad1480de850e0a0d824e978f27ab8c3a2701f34676c2b4
 - id: StashGraphs
   name: StashGraphs
   version: 1.1.0
@@ -4707,10 +4760,10 @@
   metadata:
     description: Performer suggestions, visual search, text reading, similar items
       and duplicates for your Stash library (used by StashGifs)
-  version: 0.41.0
-  date: '2026-12-22 21:52:55'
-  path: https://github.com/evolite/stashnet/releases/download/v0.41.0/stashnet.zip
-  sha256: 37f38a31d42701b489f4c93636b75ceed6051f738554ba7e7eea259d27e8680a
+  version: 0.42.1
+  date: '2026-12-28 19:16:22'
+  path: https://github.com/evolite/stashnet/releases/download/v0.42.1/stashnet.zip
+  sha256: 847968f82ea16f9ce4e573ffa0801784b6b610aac8610ad812e9fb42649f1bdf
 - id: stashNewPerformerScenes
   name: stashNewPerformerScenes
   metadata:
@@ -4829,10 +4882,10 @@
   sha256: 979cc6f1c7b8ec1c3242ec10992d461e69775b29f908ec733d5a0b2ac1c75ed7
 - id: StudiosToolkit
   name: Studios Toolkit
-  version: 0.14.0
-  date: '2026-12-22 12:04:54'
+  version: 0.15.0
+  date: '2026-12-29 10:52:02'
   path: https://allisless0.gitlab.io/stash-plugins/main/StudiosToolkit.zip
-  sha256: 79a867334bdee6d30ec4a98148450afcd718b94df7af4345f033e420648193ae
+  sha256: 92fa99e87f991dc144bc28b29e7e28980e45a9f47d80e863372a01e308942c52
   metadata:
     description: 'Your studios, complete. On each studio''s page: its scenes, watch
       time, O''s and its rank among your studios under the name, and a Catalog tab
@@ -4844,10 +4897,10 @@
       Everything can be undone, except merging and deleting, which ask twice.'
 - id: SuiteData
   name: Suite Data
-  version: 1.3.0
-  date: '2026-12-22 12:04:54'
+  version: 1.3.1
+  date: '2026-12-29 10:52:02'
   path: https://allisless0.gitlab.io/stash-plugins/main/SuiteData.zip
-  sha256: 4ac182f36c7aa271b6ab284c9f2102d97e7c9a7c875e501f19805faa4d469810
+  sha256: 71074c30ae62d6469050428b3d995e64d9749ec59f9abed377f500f4f0c90766
   metadata:
     description: 'One safe place for what the suite''s plugins remember: Todo''s tasks,
       Lockdown''s history, watch time, toolkit histories and undo logs, hidden lists,
@@ -5088,7 +5141,7 @@
   version: 1.14.0
   date: '2026-12-22 12:04:54'
   path: https://allisless0.gitlab.io/stash-plugins/main/TagAtlas.zip
-  sha256: 2239848b3aee145380b9cbffecd75d220ed734315ed2d458017b30ef4c8f2b02
+  sha256: 45402009976e9faa9f72a4adea9235d835e15b14e9cabd7706fab4a419f0a1b0
   metadata:
     description: 'Makes a messy tag list usable again. A background scan asks StashDB
       what each tag means; then you fill in the sure ones in one go (description,
@@ -5104,10 +5157,10 @@
       can be undone. Opens from a button on the Tags page.'
 - id: TasksToolkit
   name: Tasks Toolkit
-  version: 0.11.1
-  date: '2026-12-22 12:04:54'
+  version: 0.12.1
+  date: '2026-12-29 10:52:02'
   path: https://allisless0.gitlab.io/stash-plugins/main/TasksToolkit.zip
-  sha256: e66431bcc69c01fbdeb8147766621e38632ac611c53896b91eb694b10904c4a3
+  sha256: e993ce4f5b9c0bb56ce5018c9491feb1ddad59b289da03dac0b195a3fd75e12b
   metadata:
     description: 'Keeps Stash maintained for you. Routines run exactly the steps you
       set, at your times, and always go first. Autopilot (the Auto switch beside the
@@ -5230,7 +5283,7 @@
   version: 1.0.3-8cf95f7
   date: 2026-08-03 23:41:25
   path: https://pouki-dlb.github.io/stash-plugins/main/PinkNeon.zip
-  sha256: 997532d89e11327c65df460519c3b716f5159ae3f2724775f321709b7baec9aa
+  sha256: 02468f52dd51de266fbe795ac28c8d823fda1bc98436b87275a4595fe33f2112
 - id: Theme-Plex
   name: Theme - Plex
   metadata:
@@ -5336,10 +5389,10 @@
   sha256: 693bf92cf8aa46e63b1f11f247700d8a01434b30a19ec7ee5255515fc234bb5e
 - id: Todo
   name: Todo
-  version: 1.11.1
-  date: '2026-12-22 12:04:54'
+  version: 1.12.0
+  date: '2026-12-29 10:52:02'
   path: https://allisless0.gitlab.io/stash-plugins/main/Todo.zip
-  sha256: 67e812278c722a67d88316c7481b4d462abfda67e519fb28ca50c89fd0a1a734
+  sha256: 0318e0c42c951167f80bd74bd6008e35ae3a8cba223a7e85016d06da6ac326af
   metadata:
     description: A simple task list behind a Todo button in the top bar. Tasks link
       to the scene, performer, studio, tag, gallery or group (movie) page you wrote

@@ -1,7 +1,7 @@
 {
-  "sources_total": 102,
-  "sources_working": 92,
-  "packages": 581,
+  "sources_total": 104,
+  "sources_working": 95,
+  "packages": 586,
   "failed": [
     {
       "url": "https://atreemandork.github.io/index.yml",
@@ -34,10 +34,6 @@
     {
       "url": "https://raw.githubusercontent.com/evolite/stashgifs/master/index.yml",
       "error": "404 Client Error: Not Found for url: https://raw.githubusercontent.com/evolite/stashgifs/master/index.yml"
-    },
-    {
-      "url": "https://surging9143.codeberg.page/index.yml",
-      "error": "502 Server Error: Bad Gateway for url: https://surging9143.codeberg.page/index.yml"
     },
     {
       "url": "https://thismanyboyfriends2.github.io/stash-plugins/main/index.yml",
