@@ -1976,20 +1976,20 @@
       and the folder to store. Sync uploads new and changed files and downloads files
       from the storage, compressed. On the NAS everything is encrypted and under opaque
       names. An encrypted ZFS dataset on the Stash host works too (Advanced).
-  version: 1.1.0-b250cc1
-  date: 2026-12-24 05:46:54
+  version: 1.1.0-e27e3cf
+  date: 2026-12-24 07:37:52
   path: https://mrtoadx.github.io/MRStashRepository/main/MRStashColdStorage.zip
-  sha256: 5fc8ee9be78b551b3732c6a4d23c33d396a76850dbee49ee9011da7115ce5508
+  sha256: 61ede6fe6fe0404d3daec351c00b2865059251b184fe53e6ca63f96e568a3fff
 - id: MRStashDeviceAuth
   name: MRStashDeviceAuth
   metadata:
     description: VR headset device pairing and authenticated stream proxy for Stash.
       Pairs headsets via a short-lived numeric code, issues UUID device tokens, and
       proxies both GraphQL and video streams so your API key never leaves the server.
-  version: 0.14.0-4d7512f
-  date: 2026-12-22 13:50:30
+  version: 0.15.0-d5bef28
+  date: 2026-12-31 03:51:16
   path: https://mrtoadx.github.io/MRStashRepository/main/MRStashDeviceAuth.zip
-  sha256: d0c181a03af58aaefb03d2b18f3b548895f03c7fba655784eabb6bc49cfc10ab
+  sha256: 93b7e1912a0d01bf7b211194e6fbcfe49a0dd7211cab675ab410cf4170f48f75
 - id: MRStashDupManager
   name: MRStashDupManager
   metadata:
@@ -1999,7 +1999,7 @@
   version: 1.2.0-60d7c12
   date: 2026-12-19 17:48:07
   path: https://mrtoadx.github.io/MRStashRepository/main/MRStashDupManager.zip
-  sha256: e809a5825d2c20db96f49a73e193c1ac9010ec534742853cd48f74bf083e4bde
+  sha256: 2782e90886fc45e4d843be1ecb16e6bf509ebce4da3b2e38e20b67625b429f18
 - id: MRStashHub
   name: MRStashHub
   metadata:
@@ -2010,7 +2010,7 @@
   version: 1.0.1-8e72e8a
   date: 2026-12-24 05:31:50
   path: https://mrtoadx.github.io/MRStashRepository/main/MRStashHub.zip
-  sha256: b7edded29a758713961437f2b0130db5531798a76dc03545158054005d5c37c5
+  sha256: e4e45431c0e5e4cb6bbe67c53e450a9dcff39aa11c5a4273caa1f2ad463e2e97
 - id: MRStashSanitize
   name: MRStashSanitize
   metadata:
@@ -2022,7 +2022,7 @@
   version: 1.2.1-ee42ae9
   date: 2026-12-19 20:00:35
   path: https://mrtoadx.github.io/MRStashRepository/main/MRStashSanitize.zip
-  sha256: a9d42fbd3443e434f2e7a14ac6bb7d897dfb69c844c73138d0a686a48cfa7a38
+  sha256: 57a1a85fcc24f811acc9c4b5226611c1fba9b447d7765102694e38d6f148d479
 - id: MRStashSourcerer
   name: MRStashSourcerer
   metadata:
@@ -2037,7 +2037,7 @@
   version: 2.8.0-bf6adef
   date: 2026-12-24 02:27:08
   path: https://mrtoadx.github.io/MRStashRepository/main/MRStashSourcerer.zip
-  sha256: a3b9ba57356ccf6bc000123e48ad3179723035ff1dc6da92634b11bf2058b314
+  sha256: 26758d95582e38c2c275cdac26f07b0227cf2a1a0bf195aec2bf3dbad1f376fc
 - id: MRStashTranscode
   name: MRStashTranscode
   metadata:
@@ -2046,7 +2046,7 @@
   version: 1.5.0-77f61c9
   date: 2026-12-19 21:02:10
   path: https://mrtoadx.github.io/MRStashRepository/main/MRStashTranscode.zip
-  sha256: 6bc21a58ff565e89b5711ee457564f03e12b412a518a5c20f234d6a792c8b1b6
+  sha256: 4295c10850af0d71c8f08cb0e0a52baff561b0cb47743f3fc29118365f01830d
 - id: MRStashVRTagger
   name: MRStashVRTagger
   metadata:
@@ -2058,7 +2058,7 @@
   version: 1.2.0-60d7c12
   date: 2026-12-19 17:48:07
   path: https://mrtoadx.github.io/MRStashRepository/main/MRStashVRTagger.zip
-  sha256: 8e4658b837d7fb6632a11c2ca09de6e513fd12fa5ff1adb489b9990ea3cd9ba1
+  sha256: e7bba2a727daee870a4d837cfd06db20203a3eb1c107c4c45c41b37656a74859
 - id: MyStashTheme
   name: My Stash Theme
   metadata:
