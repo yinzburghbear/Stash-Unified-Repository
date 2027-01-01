@@ -1,7 +1,7 @@
 {
   "sources_total": 104,
-  "sources_working": 95,
-  "packages": 586,
+  "sources_working": 94,
+  "packages": 587,
   "failed": [
     {
       "url": "https://atreemandork.github.io/index.yml",
@@ -30,6 +30,10 @@
     {
       "url": "https://raw.githubusercontent.com/Servbot91/DiceR/refs/heads/main/plugins/manifest.yml",
       "error": "404 Client Error: Not Found for url: https://raw.githubusercontent.com/Servbot91/DiceR/refs/heads/main/plugins/manifest.yml"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/dav-idka-j/stash-plugins/refs/heads/main/index.yml",
+      "error": "404 Client Error: Not Found for url: https://raw.githubusercontent.com/dav-idka-j/stash-plugins/refs/heads/main/index.yml"
     },
     {
       "url": "https://raw.githubusercontent.com/evolite/stashgifs/master/index.yml",
@@ -159,14 +163,6 @@
       "kept_version": "1.1-43feb59",
       "skipped": "https://qxxxgit.github.io/stash-plugins/index.yml",
       "skipped_version": "1.1-50bf88c",
-      "selection_reason": "source_priority"
-    },
-    {
-      "id": "CommunityScriptsUILibrary",
-      "kept": "https://stashapp.github.io/CommunityScripts/stable/index.yml",
-      "kept_version": "1.0.0-512fbb8",
-      "skipped": "https://raw.githubusercontent.com/dav-idka-j/stash-plugins/refs/heads/main/index.yml",
-      "skipped_version": "1.0.0",
       "selection_reason": "source_priority"
     },
     {
